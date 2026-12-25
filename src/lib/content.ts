@@ -1,0 +1,38 @@
+import articlesJson from "./data/articles.json";
+import investigationsJson from "./data/investigations.json";
+import glossaryJson from "./data/glossary.json";
+import timelineJson from "./data/timeline.json";
+
+export type Article = {
+  slug: string; title: string; category: string; dek: string; readMins: number;
+  sections: { heading: string; paragraphs: string[] }[];
+  faqs: { q: string; a: string }[]; keyTakeaways: string[];
+};
+export type Theory = { name: string; explanation: string; support: string; against: string; status: string };
+export type Investigation = {
+  slug: string; title: string; subject: string; question: string; dek: string;
+  status: string; evidenceLabel: string; background: string; confirmedFacts: string[];
+  evidence: { label: string; text: string }[]; theories: Theory[]; unanswered: string[];
+  currentUnderstanding: string; timeline: { year: string; event: string }[]; lastVerified: string;
+};
+export type GlossaryTerm = { slug: string; term: string; definition: string; detail: string; level: string; related: string[] };
+export type TimelineEvent = { slug: string; year: string; title: string; subject: string; summary: string };
+
+export const articles = articlesJson as Article[];
+export const investigations = investigationsJson as Investigation[];
+export const glossary = glossaryJson as GlossaryTerm[];
+export const timeline = timelineJson as TimelineEvent[];
+
+// Discoveries and research detail pages are editorial selections drawn from
+// published articles and investigations, never invented findings.
+export const discoveries = articles.slice(0, 8).map((a) => ({
+  slug: a.slug, title: a.title, dek: a.dek, sourcePath: `/articles/${a.slug}/`,
+}));
+export const researchItems = investigations.slice(0, 8).map((i) => ({
+  slug: i.slug, title: i.title, dek: i.dek, sourcePath: `/investigations/${i.slug}/`,
+}));
+
+export const articleBySlug = (s: string) => articles.find((a) => a.slug === s);
+export const investigationBySlug = (s: string) => investigations.find((i) => i.slug === s);
+export const glossaryBySlug = (s: string) => glossary.find((g) => g.slug === s);
+export const timelineBySlug = (s: string) => timeline.find((t) => t.slug === s);
