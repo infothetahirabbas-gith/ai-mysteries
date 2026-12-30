@@ -20,11 +20,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const path = `/${slug.join("/")}/`;
   const route = allRoutes().find((r) => r.path === path);
   if (!route) return {};
+  const art = slug[0] === "articles" && slug.length === 2 ? articleBySlug(slug[1]) : undefined;
+  const ogImg = art?.thumbnail || "/og-image.png";
   return {
     title: route.title, description: route.desc,
     alternates: { canonical: path },
-    openGraph: { title: route.title, description: route.desc, url: `${site.url}${path}`, siteName: site.name, type: route.type === "article" || route.type === "investigation" ? "article" : "website", images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "AI + Mysteries" }] },
-    twitter: { card: "summary_large_image", title: route.title, description: route.desc, images: ["/og-image.png"] },
+    openGraph: { title: route.title, description: route.desc, url: `${site.url}${path}`, siteName: site.name, type: route.type === "article" || route.type === "investigation" ? "article" : "website", images: [{ url: ogImg, width: 1200, height: 630, alt: art?.thumbnailAlt || "AI + Mysteries" }] },
+    twitter: { card: "summary_large_image", title: route.title, description: route.desc, images: [ogImg] },
     robots: route.index ? { index: true, follow: true } : { index: false, follow: true },
   };
 }
@@ -62,7 +64,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
     return (
       <div className="max-w-7xl mx-auto px-4 py-10">
         <ReadingProgress />
-        <JsonLd data={{ "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.dek, author: { "@type": "Organization", name: "AI + Mysteries Editorial Team" }, publisher: { "@type": "Organization", name: site.name, logo: `${site.url}/logo-mark.png` }, mainEntityOfPage: `${site.url}${path}` }} />
+        <JsonLd data={{ "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.dek, author: { "@type": "Organization", name: "AI + Mysteries Editorial Team" }, publisher: { "@type": "Organization", name: site.name, logo: `${site.url}/logo-mark.png` }, mainEntityOfPage: `${site.url}${path}`, ...(a.publishedAt ? { datePublished: a.publishedAt } : {}), ...(a.thumbnail ? { image: `${site.url}${a.thumbnail}` } : {}) }} />
         <JsonLd data={breadcrumbLd([[hub?.name || "Articles", hub ? `/${hub.slug}/` : "/"], [a.title, path]])} />
         {a.faqs.length > 0 && <JsonLd data={{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: a.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }} />}
         <Breadcrumbs trail={[[hub?.name || "Articles", hub ? `/${hub.slug}/` : "/"], [a.title, path]]} />
@@ -72,8 +74,13 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
             <h1 className="font-display text-4xl sm:text-5xl font-bold leading-tight mt-2">{a.title}</h1>
             <p className="text-lg mt-4 leading-relaxed" style={{ color: "var(--muted)" }}>{a.dek}</p>
             <p className="text-xs mono mt-4 flex flex-wrap gap-3 items-center" style={{ color: "var(--muted)" }}>
-              <span>By <Link href="/authors/editorial-team/" className="underline">Editorial Team</Link></span><span>{a.readMins} min read</span><CopyLink />
+              <span>By <Link href="/authors/editorial-team/" className="underline">Editorial Team</Link></span><span>{a.readMins} min read</span>{a.publishedAt && <span>Published {a.publishedAt}</span>}<CopyLink />
             </p>
+            {a.evidenceLabel && <p className="mt-3"><EvidenceChip label={a.evidenceLabel} /></p>}
+            {a.thumbnail && (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={a.thumbnail} alt={a.thumbnailAlt || a.title} width={1200} height={630} className="w-full h-auto rounded-2xl mt-6" />
+            )}
             <div className="card p-5 my-7">
               <h2 className="font-display font-bold">Key takeaways</h2>
               <ul className="grid gap-2 mt-2 text-sm" style={{ color: "var(--muted)" }}>{a.keyTakeaways.map((t) => <li key={t}>• {t}</li>)}</ul>
@@ -86,6 +93,14 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
                 </section>
               ))}
             </div>
+            {a.sources && a.sources.length > 0 && (
+              <section aria-label="Sources" className="card p-5 my-7">
+                <h2 className="font-display font-bold">Sources</h2>
+                <ul className="grid gap-2 mt-2 text-sm" style={{ color: "var(--muted)" }}>
+                  {a.sources.map((x) => <li key={x.url}><a href={x.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-[#38C9D9]">{x.label}</a></li>)}
+                </ul>
+              </section>
+            )}
             <Faqs faqs={a.faqs} />
             <div className="card p-5 flex gap-4 items-start">
               {/* eslint-disable-next-line @next/next/no-img-element */}

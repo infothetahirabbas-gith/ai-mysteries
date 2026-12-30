@@ -24,6 +24,12 @@ export function Breadcrumbs({ trail }: { trail: [string, string][] }) {
 export function ArticleCard({ a }: { a: Article }) {
   return (
     <article className="card p-5 reveal">
+      {a.thumbnail && (
+        <Link href={`/articles/${a.slug}/`} aria-label={a.title}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={a.thumbnail} alt={a.thumbnailAlt || a.title} width={1200} height={630} loading="lazy" className="w-full h-auto rounded-xl mb-4" />
+        </Link>
+      )}
       <span className="eyebrow">{a.category.replace(/-/g, " ")}</span>
       <h3 className="font-display font-semibold text-lg mt-2 leading-snug"><Link href={`/articles/${a.slug}/`} className="hover:text-[#38C9D9]">{a.title}</Link></h3>
       <p className="text-sm mt-2 leading-relaxed" style={{ color: "var(--muted)" }}>{a.dek}</p>

@@ -7,6 +7,8 @@ export type Article = {
   slug: string; title: string; category: string; dek: string; readMins: number;
   sections: { heading: string; paragraphs: string[] }[];
   faqs: { q: string; a: string }[]; keyTakeaways: string[];
+  thumbnail?: string; thumbnailAlt?: string; publishedAt?: string;
+  evidenceLabel?: string; sources?: { label: string; url: string }[];
 };
 export type Theory = { name: string; explanation: string; support: string; against: string; status: string };
 export type Investigation = {
