@@ -2,7 +2,7 @@
 export const site = {
   name: "AI + Mysteries",
   tagline: "Explore What We Know. Investigate What We Don't.",
-  description: "A premium knowledge platform exploring how artificial intelligence works and the greatest unsolved mysteries in science, technology and history, with evidence status labelled on every claim.",
+  description: "How artificial intelligence works and the greatest unsolved mysteries in science, technology and history, with evidence status labelled on every claim.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://ai-mysteries.vercel.app",
   email: "",
 };

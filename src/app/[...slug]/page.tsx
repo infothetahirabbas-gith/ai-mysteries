@@ -82,7 +82,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
             {a.evidenceLabel && <p className="mt-3"><EvidenceChip label={a.evidenceLabel} /></p>}
             {a.thumbnail && (
               // eslint-disable-next-line @next/next/no-img-element
-              <img src={a.thumbnail} alt={a.thumbnailAlt || a.title} width={1200} height={630} className="w-full h-auto rounded-2xl mt-6" />
+              <img src={a.thumbnail} alt={a.thumbnailAlt || a.title} width={1200} height={630} fetchPriority="high" className="w-full h-auto rounded-2xl mt-6" />
             )}
             <div className="card p-5 my-7">
               <h2 className="font-display font-bold">Key takeaways</h2>
@@ -225,7 +225,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
             <h2>Read the full piece</h2>
             <p>The complete analysis, with evidence status and unanswered questions, is in the linked article or investigation.</p>
           </div>
-          <Link href={item.sourcePath} className="btn btn-primary mt-4">Open the full piece</Link>
+          <Link href={item.sourcePath} className="btn btn-primary mt-4">Open the full piece: {item.title}</Link>
         </div>
       );
     }
@@ -345,7 +345,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {hub.subs.map((s) => (
               <article key={s.slug} className="card p-5 reveal">
-                <h3 className="font-display font-semibold text-lg"><Link href={`/${hub.slug}/${s.slug}/`} className="hover:text-[#38C9D9]">{s.name}</Link></h3>
+                <h2 className="font-display font-semibold text-lg"><Link href={`/${hub.slug}/${s.slug}/`} className="hover:text-[#38C9D9]">{s.name}</Link></h2>
                 <p className="text-sm mt-2 leading-relaxed" style={{ color: "var(--muted)" }}>{s.desc}</p>
               </article>
             ))}

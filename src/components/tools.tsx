@@ -99,7 +99,7 @@ export function TimelineTool() {
             <span className="absolute -left-[7px] top-1.5 w-3.5 h-3.5 rounded-full" style={{ background: "var(--secondary)" }} aria-hidden />
             <span className="mono text-sm" style={{ color: "var(--secondary)" }}>{t.year}</span>{" "}
             <span className="chip">{t.subject}</span>
-            <h3 className="font-display font-semibold text-lg mt-1"><Link href={`/tools/scientific-timeline/${t.slug}/`} className="hover:text-[#38C9D9]">{t.title}</Link></h3>
+            <h2 className="font-display font-semibold text-lg mt-1"><Link href={`/tools/scientific-timeline/${t.slug}/`} className="hover:text-[#38C9D9]">{t.title}</Link></h2>
             <p className="text-sm mt-1 max-w-3xl leading-relaxed" style={{ color: "var(--muted)" }}>{t.summary}</p>
           </li>
         ))}
@@ -125,7 +125,7 @@ export function ConceptExplainer() {
       </div>
       {term && (
         <div>
-          <h3 className="font-display text-2xl font-bold">{term.term}</h3>
+          <h2 className="font-display text-2xl font-bold">{term.term}</h2>
           <p className="mt-2 leading-relaxed">{level === "Beginner" ? term.definition : term.detail}</p>
           {level === "Advanced" && <p className="mt-2 text-sm leading-relaxed" style={{ color: "var(--muted)" }}>Advanced note: treat any single definition as a working model. Check the linked glossary page and related investigations for evidence status and open questions before citing a claim.</p>}
           <p className="mt-4 text-sm">Related: {term.related.map((r) => {
@@ -226,7 +226,7 @@ export function ResearchAssistant() {
           {hits.length ? hits.map((h) => (
             <div key={h.href} className="border rounded-xl p-4" style={{ borderColor: "var(--border)" }}>
               <span className="chip">{h.kind}</span> <span className="chip">{h.note}</span>
-              <h3 className="font-display font-semibold mt-2"><Link href={h.href} className="hover:text-[#38C9D9]">{h.title}</Link></h3>
+              <h2 className="font-display font-semibold mt-2"><Link href={h.href} className="hover:text-[#38C9D9]">{h.title}</Link></h2>
             </div>
           )) : <p>No archive content matches that question yet. Try terms like consciousness, hallucination, dark matter or cipher, or <Link href="/suggest-a-mystery/" className="underline" style={{ color: "var(--secondary)" }}>suggest this mystery</Link>.</p>}
           <p className="text-xs" style={{ color: "var(--muted)" }}>Limitations: results cover only published platform content. Absence of a result is not evidence about the question itself.</p>

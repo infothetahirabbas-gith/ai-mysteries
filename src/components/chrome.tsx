@@ -86,7 +86,7 @@ export function Header() {
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="11" cy="11" r="7" /><path d="m21 21-4.3-4.3" /></svg>
             </Link>
             <Link href="/newsletter/" className="btn btn-ghost hidden md:inline-flex !py-2 !px-4 text-sm">Newsletter</Link>
-            <Link href="/investigations/" className="btn btn-primary hidden sm:inline-flex !py-2 !px-4 text-sm">Explore</Link>
+            <Link href="/investigations/" className="btn btn-primary hidden sm:inline-flex !py-2 !px-4 text-sm" aria-label="Explore investigations">Explore</Link>
             <button className="xl:hidden p-2" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} onClick={() => setOpen(!open)}>
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
             </button>
@@ -129,7 +129,7 @@ export function Footer() {
         </div>
         {footCols.map(([title, links]) => (
           <nav key={title} aria-label={title}>
-            <h3 className="font-display font-semibold mb-3">{title}</h3>
+            <p className="font-display font-semibold mb-3">{title}</p>
             <ul className="grid gap-2 text-sm" style={{ color: "var(--muted)" }}>
               {links.map(([label, href]) => <li key={href}><Link href={href} className="hover:text-[#38C9D9]">{label}</Link></li>)}
             </ul>

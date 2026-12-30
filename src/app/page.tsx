@@ -18,7 +18,7 @@ function OrbitArt() {
       </svg>
       <div className="absolute inset-0 grid place-items-center">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/logo-mark.png" alt="" width={190} height={190} className="rounded-[42px] animate-floaty animate-pulse-glow" />
+        <img src="/logo-mark.png" alt="AI + Mysteries logo: neural core inside orbiting rings" fetchPriority="high" width={190} height={190} className="rounded-[42px] animate-floaty animate-pulse-glow" />
       </div>
     </div>
   );

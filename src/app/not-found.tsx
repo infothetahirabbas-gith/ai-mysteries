@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-export const metadata: Metadata = { title: "Page Not Found" };
+export const metadata: Metadata = { title: "Page Not Found", description: "This page does not exist in the AI + Mysteries archive. Try search, investigations or the homepage instead.", robots: { index: false, follow: true } };
 export default function NotFound() {
   return (
     <div className="max-w-3xl mx-auto px-4 py-24 text-center">

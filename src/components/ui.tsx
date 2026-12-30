@@ -35,7 +35,7 @@ export function ArticleCard({ a }: { a: Article }) {
         </Link>
       )}
       <span className="eyebrow">{a.category.replace(/-/g, " ")}</span>
-      <h3 className="font-display font-semibold text-lg mt-2 leading-snug"><Link href={`/articles/${a.slug}/`} className="hover:text-[#38C9D9]">{a.title}</Link></h3>
+      <h2 className="font-display font-semibold text-lg mt-2 leading-snug"><Link href={`/articles/${a.slug}/`} className="hover:text-[#38C9D9]">{a.title}</Link></h2>
       <p className="text-sm mt-2 leading-relaxed" style={{ color: "var(--muted)" }}>{a.dek}</p>
       <p className="text-xs mono mt-3" style={{ color: "var(--muted)" }}>{a.readMins} min read · Editorial Team</p>
     </article>
@@ -45,7 +45,7 @@ export function InvestigationCard({ i }: { i: Investigation }) {
   return (
     <article className="card p-5 reveal">
       <div className="flex flex-wrap gap-2"><span className="chip">{i.subject}</span><span className="chip">{i.status}</span></div>
-      <h3 className="font-display font-semibold text-lg mt-3 leading-snug"><Link href={`/investigations/${i.slug}/`} className="hover:text-[#38C9D9]">{i.title}</Link></h3>
+      <h2 className="font-display font-semibold text-lg mt-3 leading-snug"><Link href={`/investigations/${i.slug}/`} className="hover:text-[#38C9D9]">{i.title}</Link></h2>
       <p className="text-sm mt-2 leading-relaxed" style={{ color: "var(--muted)" }}>{i.dek}</p>
       <div className="mt-3"><EvidenceChip label={i.evidenceLabel} /></div>
     </article>
@@ -55,7 +55,7 @@ export function GlossaryCard({ g }: { g: GlossaryTerm }) {
   return (
     <article className="card p-5 reveal">
       <span className="chip">{g.level}</span>
-      <h3 className="font-display font-semibold text-lg mt-2"><Link href={`/research-library/glossary/${g.slug}/`} className="hover:text-[#38C9D9]">{g.term}</Link></h3>
+      <h2 className="font-display font-semibold text-lg mt-2"><Link href={`/research-library/glossary/${g.slug}/`} className="hover:text-[#38C9D9]">{g.term}</Link></h2>
       <p className="text-sm mt-2 leading-relaxed" style={{ color: "var(--muted)" }}>{g.definition}</p>
     </article>
   );
@@ -96,7 +96,7 @@ export function Faqs({ faqs }: { faqs: { q: string; a: string }[] }) {
       <div className="grid gap-3">
         {faqs.map((f) => (
           <details key={f.q} id={headingId(f.q)} className="faq card p-5">
-            <summary className="font-display font-semibold flex justify-between gap-4">{f.q}<span className="faq-plus" aria-hidden>+</span></summary>
+            <summary className="font-display font-semibold flex justify-between gap-4 cursor-pointer" aria-label={`Toggle answer: ${f.q}`}>{f.q}<span className="faq-plus" aria-hidden>+</span></summary>
             <p className="text-sm mt-3 leading-relaxed" style={{ color: "var(--muted)" }}>{f.a}</p>
           </details>
         ))}
