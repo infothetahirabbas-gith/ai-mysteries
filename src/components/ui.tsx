@@ -7,6 +7,10 @@ export const labelColor: Record<string, string> = {
   "Plausible hypothesis": "#8B7CFF", "Disputed interpretation": "#E6AA55",
   "Speculation": "#E46C78", "Unresolved": "#A5B0C0",
 };
+function headingId(text: string) {
+  return text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "section";
+}
+
 export function EvidenceChip({ label }: { label: string }) {
   const c = labelColor[label] || "#A5B0C0";
   return <span className="chip" style={{ borderColor: c, color: c }}>{label} · {evidenceShort[label] || label}</span>;
@@ -87,11 +91,11 @@ export function EvidencePanel({ i }: { i: Investigation }) {
 export function Faqs({ faqs }: { faqs: { q: string; a: string }[] }) {
   if (!faqs.length) return null;
   return (
-    <section aria-label="Frequently asked questions" className="my-10">
+    <section id="frequently-asked-questions" aria-label="Frequently asked questions" className="my-10">
       <h2 className="font-display text-2xl font-bold mb-4">Frequently asked questions</h2>
       <div className="grid gap-3">
         {faqs.map((f) => (
-          <details key={f.q} className="faq card p-5">
+          <details key={f.q} id={headingId(f.q)} className="faq card p-5">
             <summary className="font-display font-semibold flex justify-between gap-4">{f.q}<span className="faq-plus" aria-hidden>+</span></summary>
             <p className="text-sm mt-3 leading-relaxed" style={{ color: "var(--muted)" }}>{f.a}</p>
           </details>

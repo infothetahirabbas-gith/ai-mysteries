@@ -34,6 +34,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 function JsonLd({ data }: { data: object }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
 }
+function headingId(text: string) {
+  return text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "section";
+}
 function breadcrumbLd(trail: [string, string][]) {
   return { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [["Home", "/"], ...trail].map(([name, href], i) => ({ "@type": "ListItem", position: i + 1, name, item: `${site.url}${href}` })) };
 }
@@ -68,7 +71,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
         <JsonLd data={breadcrumbLd([[hub?.name || "Articles", hub ? `/${hub.slug}/` : "/"], [a.title, path]])} />
         {a.faqs.length > 0 && <JsonLd data={{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: a.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }} />}
         <Breadcrumbs trail={[[hub?.name || "Articles", hub ? `/${hub.slug}/` : "/"], [a.title, path]]} />
-        <div className="grid lg:grid-cols-[1fr_280px] gap-10">
+        <div className="max-w-4xl">
           <article>
             <p className="eyebrow">{a.category.replace(/-/g, " ")}</p>
             <h1 className="font-display text-4xl sm:text-5xl font-bold leading-tight mt-2">{a.title}</h1>
@@ -85,9 +88,28 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
               <h2 className="font-display font-bold">Key takeaways</h2>
               <ul className="grid gap-2 mt-2 text-sm" style={{ color: "var(--muted)" }}>{a.keyTakeaways.map((t) => <li key={t}>• {t}</li>)}</ul>
             </div>
+            <nav aria-label="Table of Contents" className="my-7">
+              <details className="toc-dropdown card p-5">
+                <summary>
+                  <span className="font-display font-bold">Table of Contents</span>
+                  <span className="toc-arrow" aria-hidden="true">&#9662;</span>
+                </summary>
+                <ol className="grid gap-2 mt-3 text-sm" style={{ color: "var(--muted)" }}>
+                  {a.sections.map((sec) => <li key={sec.heading}><a href={`#${headingId(sec.heading)}`} className="hover:text-[#38C9D9]">{sec.heading}</a></li>)}
+                  {a.faqs.length > 0 && (
+                    <li>
+                      <a href="#frequently-asked-questions" className="hover:text-[#38C9D9]">Frequently asked questions</a>
+                      <ul className="grid gap-1 mt-2 pl-5 list-disc">
+                        {a.faqs.map((f) => <li key={f.q}><a href={`#${headingId(f.q)}`} className="hover:text-[#38C9D9]">{f.q}</a></li>)}
+                      </ul>
+                    </li>
+                  )}
+                </ol>
+              </details>
+            </nav>
             <div className="prose-am">
               {a.sections.map((s) => (
-                <section key={s.heading} id={s.heading.toLowerCase().replace(/[^a-z0-9]+/g, "-")}>
+                <section key={s.heading} id={headingId(s.heading)}>
                   <h2>{s.heading}</h2>
                   {s.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
                 </section>
@@ -111,14 +133,6 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
               </div>
             </div>
           </article>
-          <aside className="hidden lg:block">
-            <div className="sticky top-24 card p-5">
-              <h2 className="font-display font-bold mb-3">On this page</h2>
-              <ul className="grid gap-2 text-sm" style={{ color: "var(--muted)" }}>
-                {a.sections.map((s) => <li key={s.heading}><a href={`#${s.heading.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`} className="hover:text-[#38C9D9]">{s.heading}</a></li>)}
-              </ul>
-            </div>
-          </aside>
         </div>
         <section className="mt-14"><SectionHead eyebrow="Related" title="Keep investigating" />
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">{related.map((x) => <ArticleCard key={x.slug} a={x} />)}</div>
