@@ -6,7 +6,7 @@ import { investigations } from "@/lib/content";
 
 export function Logo({ size = 38 }: { size?: number }) {
   return (
-    <span className="inline-flex items-center gap-2.5">
+    <span className="inline-flex items-center gap-2.5 whitespace-nowrap shrink-0">
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src="/logo-mark.png" alt="AI + Mysteries logo: neural core inside orbiting rings" width={size} height={size} className="rounded-xl" />
       <span className="font-display font-bold text-lg leading-none">AI <span style={{ color: "var(--primary)" }}>+</span> Mysteries</span>
