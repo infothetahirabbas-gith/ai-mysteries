@@ -294,7 +294,7 @@
   "title": "Computer Vision: How Machines See",
   "category": "artificial-intelligence",
   "dek": "Computer vision turns pixels into decisions about objects, scenes, and movement, without giving machines human visual experience.",
-  "readMins": 9,
+  "readMins": 3,
   "sections": [
    {
     "heading": "From pixels to patterns",
@@ -323,6 +323,62 @@
      "Bias is a serious concern when training images underrepresent some groups or settings. Evaluation must test performance across relevant subgroups, not only report one overall average. Readers should watch for the difference between correlation and cause, since two things changing together does not prove that one produced the other.",
      "Machines do not see in the human sense of conscious perception. They compute statistical mappings from pixels to outputs, which can be useful while remaining fundamentally different. When experts disagree, the disagreement is often about interpretation and missing evidence, not about whether careful checking itself is worthwhile or necessary."
     ]
+   },
+   {
+    "heading": "Choosing the right vision task",
+    "paragraphs": [
+     "The first design choice is the question, not the model. Classification asks what dominates a whole image and returns one label with a score. Detection asks what objects are present and where, returning a labelled box for each one. Segmentation goes further and labels pixels, so the exact outline of a road, a tumour or a flooded field can be measured. Tracking then links the same object across video frames.",
+     "Each step costs more to label and to check. A whole-image label is cheap. A box takes longer, and a pixel mask takes longest, which is why medical and satellite projects budget heavily for expert annotation. Scores also change meaning: detection and segmentation are usually judged by overlap between the predicted box or mask and the true one, often called intersection over union, not by simple percent correct.",
+     "A worked check makes this concrete. If a predicted box covers 80 square units, the true box covers 100, and they overlap on 60, the union is 120 and the overlap score is 60 divided by 120, or 0.5. Many benchmarks count 0.5 as the lowest pass mark, so a system can look accurate while still placing loose boxes. Always ask which threshold a quoted score used."
+    ],
+    "table": {
+     "caption": "Computer vision tasks compared by output",
+     "headers": [
+      "Task",
+      "Question it answers",
+      "Output",
+      "Typical use"
+     ],
+     "rows": [
+      [
+       "Classification",
+       "What is in this image?",
+       "One label and score",
+       "Sorting photos, flagging scans"
+      ],
+      [
+       "Object detection",
+       "What is here, and where?",
+       "Labelled boxes with scores",
+       "Counting vehicles, spotting defects"
+      ],
+      [
+       "Semantic segmentation",
+       "Which pixels belong to what?",
+       "A class for every pixel",
+       "Roads, land cover, medical outlines"
+      ],
+      [
+       "Instance segmentation",
+       "Which pixels belong to each object?",
+       "A separate mask per object",
+       "Crowds, cells, warehouse items"
+      ],
+      [
+       "Tracking",
+       "Where did that object go?",
+       "Linked boxes across frames",
+       "Traffic flow, wildlife monitoring"
+      ]
+     ],
+     "note": "Checked 31 December 2026. Task definitions are standard across the field; model names and benchmark scores change fast, so compare systems on your own images and threshold."
+    }
+   },
+   {
+    "heading": "Where this applies: locality",
+    "paragraphs": [
+     "This topic is global, but rules are local. Camera use in streets, workplaces, schools and hospitals is governed by the privacy and surveillance law of the country where the camera sits, and face recognition is restricted or banned for some uses in some jurisdictions. Check the law where you deploy, not where the model was trained."
+    ]
    }
   ],
   "faqs": [
@@ -337,15 +393,30 @@
    {
     "q": "Do they understand scenes like people?",
     "a": "No. They infer labels from learned patterns rather than experiencing a scene."
+   },
+   {
+    "q": "What is the difference between detection and segmentation?",
+    "a": "Detection draws a rectangle around each object. Segmentation labels the exact pixels of the object, so shapes and areas can be measured, at higher labelling cost."
+   },
+   {
+    "q": "Why can a high vision score still mislead?",
+    "a": "Scores depend on the test set and the overlap threshold. A model tested in daylight may fail at night, in rain, or on people and places missing from its training data."
    }
   ],
   "keyTakeaways": [
    "Vision models map pixel patterns to labels and locations.",
    "Different tasks need classification, detection, or segmentation.",
-   "Real world conditions can expose brittle performance."
+   "Real world conditions can expose brittle performance.",
+   "Match the vision task to the question: label, box, pixels, or movement over time."
   ],
   "thumbnail": "/thumbnails/computer-vision-how-machines-see.svg",
-  "thumbnailAlt": "Brand illustration for Computer Vision: How Machines See, glowing orbit and path motif on a dark background"
+  "thumbnailAlt": "Brand illustration for Computer Vision: How Machines See, glowing orbit and path motif on a dark background",
+  "sources": [
+   {
+    "label": "Core computer vision tasks: detection and segmentation",
+    "url": "https://satish-blip.github.io/dl/nlp/vision-tasks/"
+   }
+  ]
  },
  {
   "slug": "reinforcement-learning-and-reward",
@@ -468,7 +539,7 @@
   "title": "Why AI Hallucinates",
   "category": "ai-mysteries",
   "dek": "AI hallucination is fluent output that is false or unsupported, produced because prediction rewards plausibility rather than verified truth.",
-  "readMins": 6,
+  "readMins": 3,
   "sections": [
    {
     "heading": "Plausible is not true",
@@ -497,6 +568,56 @@
      "Retrieval systems help by supplying source documents before generation. Grounding answers in retrieved text, with citations users can inspect, reduces but does not eliminate hallucination risk. That is why specialists prefer documented evidence over anecdotes, and why they keep asking what observation would prove a favoured idea wrong.",
      "For high stakes uses, verification remains non negotiable. Treat model output as a draft to check, especially for medical, legal, financial, or safety related decisions. Progress usually comes in small verified steps: a measurement repeated, a record re-examined, a model improved, and an old assumption quietly retired."
     ]
+   },
+   {
+    "heading": "What regulators and engineers actually do about it",
+    "paragraphs": [
+     "Hallucination now has an official name in risk guidance. The US National Institute of Standards and Technology, NIST, calls it confabulation in its July 2024 Generative AI Profile: confidently stated but erroneous or false content. NIST lists it among the core risks of generative AI, which tells you this is treated as a system property to manage, not a rare glitch.",
+     "The practical defences stack in layers. Retrieval grounds answers in documents the user can open. Citations must point to real passages, not just look like references. Lower randomness settings reduce drift for factual tasks. Evaluation sets with known answers measure error rates before launch. Human review stays in the loop where a wrong answer costs money, health or legal standing.",
+     "As a reader, use a simple check. Ask for the source, then open it and find the exact claim. If the claim is a number, a date, a quote or a citation, verify it outside the chatbot. Treat fluent confidence as style, not evidence, especially on rare, recent or very specific topics."
+    ],
+    "table": {
+     "caption": "Hallucination defences and their limits",
+     "headers": [
+      "Defence",
+      "How it helps",
+      "Limit"
+     ],
+     "rows": [
+      [
+       "Retrieval from documents",
+       "Answers cite text the model was given",
+       "Retrieved text can be wrong or off topic"
+      ],
+      [
+       "Inspectable citations",
+       "Readers can check each claim",
+       "Citations can be real but not support the claim"
+      ],
+      [
+       "Lower randomness",
+       "Less drift on factual tasks",
+       "Can still repeat learned errors"
+      ],
+      [
+       "Evaluation with known answers",
+       "Measures error rate before launch",
+       "Test questions may miss real user questions"
+      ],
+      [
+       "Human review",
+       "Catches costly errors",
+       "Slow, and reviewers can be fooled by fluency"
+      ]
+     ],
+     "note": "Checked 31 December 2026 against NIST AI 600-1, July 2024. No defence removes confabulation risk completely."
+    }
+   },
+   {
+    "heading": "Where this applies: locality",
+    "paragraphs": [
+     "Risk rules differ by place. The European Union's AI Act, US agency guidance and other national rules set different duties for disclosure, testing and human oversight. If you deploy a chatbot for customers, patients or students, check the AI and consumer rules of the country your users live in."
+    ]
    }
   ],
   "faqs": [
@@ -511,15 +632,30 @@
    {
     "q": "How can users protect themselves?",
     "a": "Ask for sources, verify key claims independently, and be wary of very specific details."
+   },
+   {
+    "q": "What does NIST call AI hallucination?",
+    "a": "Confabulation: confidently stated but erroneous or false content. NIST defined it in its Generative AI Profile, NIST AI 600-1, published in July 2024."
+   },
+   {
+    "q": "Can hallucination be removed completely?",
+    "a": "No known method removes it completely. Retrieval, citations, testing and human review reduce the rate and the damage, which is why high-stakes uses keep a person in charge."
    }
   ],
   "keyTakeaways": [
    "Prediction optimises plausibility, not verified truth.",
    "Confident tone is not calibrated certainty.",
-   "Retrieval and human checking reduce risk."
+   "Retrieval and human checking reduce risk.",
+   "Confabulation is a managed risk, not a solved bug: ground, cite, test, review."
   ],
   "thumbnail": "/thumbnails/why-ai-hallucinates.svg",
-  "thumbnailAlt": "Brand illustration for Why AI Hallucinates, glowing orbit and path motif on a dark background"
+  "thumbnailAlt": "Brand illustration for Why AI Hallucinates, glowing orbit and path motif on a dark background",
+  "sources": [
+   {
+    "label": "NIST AI 600-1, Generative AI Profile, July 2024",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+   }
+  ]
  },
  {
   "slug": "the-black-box-problem",
@@ -700,7 +836,7 @@
   "title": "Quantum Computing Basics",
   "category": "future-technology",
   "dek": "Quantum computers use superposition and entanglement to solve certain problems far faster than classical machines, while remaining useless for most everyday tasks.",
-  "readMins": 4,
+  "readMins": 3,
   "sections": [
    {
     "heading": "Bits versus qubits",
@@ -729,6 +865,56 @@
      "Quantum computers are extremely sensitive to noise, heat, and vibration. Error correction requires many physical qubits to protect each reliable logical qubit used in computation. That is why specialists prefer documented evidence over anecdotes, and why they keep asking what observation would prove a favoured idea wrong.",
      "They will not replace ordinary computers for email or spreadsheets. Their promise lies in specific problems, such as simulating molecules, where classical machines struggle badly. Progress usually comes in small verified steps: a measurement repeated, a record re-examined, a model improved, and an old assumption quietly retired."
     ]
+   },
+   {
+    "heading": "Why error correction is the real bottleneck",
+    "paragraphs": [
+     "A classical bit is 0 or 1 and stays put. A qubit can sit in a superposition of both, and qubits can be entangled so their outcomes are linked. Quantum algorithms arrange interference so wrong answers cancel and right answers reinforce. They do not simply try every answer and read them all out, which is the most common misunderstanding.",
+     "The catch is fragility. Heat, vibration and stray fields disturb qubits, an effect called decoherence, and errors pile up fast. Error correction spreads one reliable logical qubit across many physical qubits and checks for errors without directly measuring the data. NIST demonstrated the full error correction cycle with trapped ions back in 2004, but scaling it remains the central engineering problem.",
+     "So judge claims by logical qubits and error rates, not headline physical qubit counts. A machine with many noisy qubits may solve nothing useful. A smaller machine with corrected, logical qubits is the milestone that matters for chemistry, materials and cryptography scale problems."
+    ],
+    "table": {
+     "caption": "Classical bits versus qubits",
+     "headers": [
+      "Feature",
+      "Classical bit",
+      "Qubit"
+     ],
+     "rows": [
+      [
+       "State",
+       "0 or 1",
+       "Superposition of 0 and 1 until measured"
+      ],
+      [
+       "Linking",
+       "Independent",
+       "Can be entangled with other qubits"
+      ],
+      [
+       "Error behaviour",
+       "Rare, easy to copy and check",
+       "Frequent, cannot be copied directly"
+      ],
+      [
+       "Correction",
+       "Redundant copies and checks",
+       "One logical qubit spread over many physical qubits"
+      ],
+      [
+       "Best at",
+       "Almost all everyday computing",
+       "Specific problems with quantum structure"
+      ]
+     ],
+     "note": "Checked 31 December 2026. Physical qubit counts alone do not show useful power; logical qubits and error rates do."
+    }
+   },
+   {
+    "heading": "Where this applies: locality",
+    "paragraphs": [
+     "Access is global but uneven. Cloud quantum services are offered from data centres in a few countries, and export controls in the United States and allied states restrict some quantum technology transfers. For most readers the practical point is local: your bank and browser security planning already assumes these machines will mature."
+    ]
    }
   ],
   "faqs": [
@@ -743,22 +929,37 @@
    {
     "q": "Should we worry about cryptography now?",
     "a": "Experts are migrating to post quantum cryptography because future machines may break some current schemes."
+   },
+   {
+    "q": "Do quantum computers try every answer at once?",
+    "a": "No. They use interference so that paths to wrong answers cancel and paths to right answers reinforce. Measurement then gives one answer with high probability."
+   },
+   {
+    "q": "What is a logical qubit?",
+    "a": "A reliable unit of quantum information built from many physical qubits with error correction, so errors can be detected and fixed during a calculation."
    }
   ],
   "keyTakeaways": [
    "Qubits use superposition and entanglement.",
    "Interference amplifies right answers and cancels wrong ones.",
-   "Noise and error correction remain major hurdles."
+   "Noise and error correction remain major hurdles.",
+   "Interference, not brute force, is the engine; error correction is the bottleneck."
   ],
   "thumbnail": "/thumbnails/quantum-computing-basics.svg",
-  "thumbnailAlt": "Brand illustration for Quantum Computing Basics, glowing orbit and path motif on a dark background"
+  "thumbnailAlt": "Brand illustration for Quantum Computing Basics, glowing orbit and path motif on a dark background",
+  "sources": [
+   {
+    "label": "NIST quantum error correction demonstration",
+    "url": "https://www.nist.gov/news-events/news/2004/12/nist-demonstrates-data-repair-kit-quantum-computers"
+   }
+  ]
  },
  {
   "slug": "cryptography-and-secret-codes",
   "title": "Cryptography and Secret Codes",
   "category": "technology-mysteries",
   "dek": "Cryptography protects information by transforming it so only authorised parties can read it, from ancient ciphers to modern public key systems.",
-  "readMins": 5,
+  "readMins": 3,
   "sections": [
    {
     "heading": "Ciphers through history",
@@ -787,6 +988,50 @@
      "Most real failures come from implementation mistakes, weak passwords, or stolen keys rather than broken mathematics. Side channels, such as timing leaks, can expose secrets indirectly. Readers should watch for the difference between correlation and cause, since two things changing together does not prove that one produced the other.",
      "Quantum computers threaten some public key schemes, prompting migration to post quantum algorithms. Cryptography is thus an evolving contest between protection methods and attack techniques. When experts disagree, the disagreement is often about interpretation and missing evidence, not about whether careful checking itself is worthwhile or necessary."
     ]
+   },
+   {
+    "heading": "The post-quantum change already under way",
+    "paragraphs": [
+     "Most internet security rests on two jobs: agreeing a secret key with a stranger, and proving who sent a message. Both jobs currently use mathematics that a large quantum computer could break. That is why, in August 2024, NIST published three post-quantum standards: FIPS 203 for key establishment, and FIPS 204 and FIPS 205 for digital signatures.",
+     "The names matter when you read product claims. ML-KEM, in FIPS 203, establishes shared secrets and replaces older key exchange. ML-DSA, in FIPS 204, is the general purpose signature. SLH-DSA, in FIPS 205, is a hash based signature kept as a conservative backup, with much larger signatures. A product that says quantum safe should say which standard, and which parameter set, it uses.",
+     "Migration is slow because cryptography hides everywhere: browsers, banking apps, smart cards, signed software and archived documents. Data recorded today can be stored and decrypted later, so long lived secrets need the new methods first. This is an engineering programme measured in years, not a single update."
+    ],
+    "table": {
+     "caption": "NIST post-quantum standards, August 2024",
+     "headers": [
+      "Standard",
+      "Algorithm",
+      "Job",
+      "Replaces"
+     ],
+     "rows": [
+      [
+       "FIPS 203",
+       "ML-KEM",
+       "Agreeing a shared secret key",
+       "RSA key transport, older key exchange"
+      ],
+      [
+       "FIPS 204",
+       "ML-DSA",
+       "Digital signatures",
+       "RSA and elliptic curve signatures"
+      ],
+      [
+       "FIPS 205",
+       "SLH-DSA",
+       "Digital signatures, hash based backup",
+       "RSA and elliptic curve signatures"
+      ]
+     ],
+     "note": "Checked 31 December 2026. All three standards were published by NIST on 13 August 2024 after a public selection process."
+    }
+   },
+   {
+    "heading": "Where this applies: locality",
+    "paragraphs": [
+     "Cryptography rules are national. Export controls, government procurement rules and sector regulators differ between the United States, the European Union, the United Kingdom and other countries, and some states restrict strong encryption. Follow the rules of the country where the system operates and where its users are."
+    ]
    }
   ],
   "faqs": [
@@ -801,15 +1046,30 @@
    {
     "q": "What usually breaks encryption in practice?",
     "a": "Stolen keys, weak passwords, and implementation errors cause most real world failures."
+   },
+   {
+    "q": "What are the NIST post-quantum standards?",
+    "a": "FIPS 203 (ML-KEM) for key establishment, FIPS 204 (ML-DSA) and FIPS 205 (SLH-DSA) for signatures, all published in August 2024."
+   },
+   {
+    "q": "Why migrate before quantum computers can break encryption?",
+    "a": "Attackers can record encrypted data now and decrypt it later. Secrets that must stay secret for years need post-quantum protection before the machines arrive."
    }
   ],
   "keyTakeaways": [
    "Ciphers transform messages using secret keys.",
    "Public key methods let strangers communicate securely.",
-   "Implementation errors cause most practical failures."
+   "Implementation errors cause most practical failures.",
+   "Post-quantum standards are final: ML-KEM for keys, ML-DSA and SLH-DSA for signatures."
   ],
   "thumbnail": "/thumbnails/cryptography-and-secret-codes.svg",
-  "thumbnailAlt": "Brand illustration for Cryptography and Secret Codes, glowing orbit and path motif on a dark background"
+  "thumbnailAlt": "Brand illustration for Cryptography and Secret Codes, glowing orbit and path motif on a dark background",
+  "sources": [
+   {
+    "label": "NIST post-quantum standards explained",
+    "url": "https://www.ciphersound.com/nist-pqc-standards-fips-203-204-205/"
+   }
+  ]
  },
  {
   "slug": "the-fermi-paradox",
@@ -990,7 +1250,7 @@
   "title": "Voynich Manuscript: The Undeciphered Book",
   "category": "science-mysteries",
   "dek": "The Voynich manuscript is an illustrated medieval book in an unknown script that has resisted every serious decipherment attempt for a century.",
-  "readMins": 9,
+  "readMins": 3,
   "sections": [
    {
     "heading": "A strange illustrated book",
@@ -1019,6 +1279,56 @@
      "Decipherment claims appear regularly in headlines. They fail when independent experts test them, because a real solution must translate the whole text consistently, not just selected words. Readers should watch for the difference between correlation and cause, since two things changing together does not prove that one produced the other.",
      "The manuscript, now held at Yale University, remains an open problem. It is a reminder that a genuine mystery needs no supernatural dressing to stay fascinating. When experts disagree, the disagreement is often about interpretation and missing evidence, not about whether careful checking itself is worthwhile or necessary."
     ]
+   },
+   {
+    "heading": "What the radiocarbon date does and does not prove",
+    "paragraphs": [
+     "The strongest hard fact about the manuscript is material, not linguistic. In 2009, four small parchment samples were radiocarbon dated at the University of Arizona. The combined result put the parchment at 1404 to 1438, with about 95 percent probability. The book is held by Yale University's Beinecke Library as MS 408, and Yale has published the full manuscript online.",
+     "That date rules out some famous claims. It is more than a century after Roger Bacon died in 1292, so Bacon cannot have written on this parchment. It also rules out a modern forgery on new material. But it dates the animal skin, not the ink. In principle, old parchment can be written on later, so the date is a floor for the writing, not a timestamp on every page.",
+     "A real decipherment would need to pass tests that claimed solutions keep failing. It should decode unseen pages, not just selected lines. It should produce consistent grammar and word patterns. Independent researchers should get the same reading from the same rules. Until a claim passes those checks, the honest label stays undeciphered."
+    ],
+    "table": {
+     "caption": "Voynich manuscript: established facts and open claims",
+     "headers": [
+      "Item",
+      "Status",
+      "Evidence"
+     ],
+     "rows": [
+      [
+       "Parchment date",
+       "Established, 1404 to 1438",
+       "Radiocarbon dating of four samples, University of Arizona, 2009"
+      ],
+      [
+       "Present home",
+       "Established",
+       "Beinecke Library, Yale University, MS 408"
+      ],
+      [
+       "Roger Bacon authorship",
+       "Ruled out by dates",
+       "Bacon died in 1292, before the parchment existed"
+      ],
+      [
+       "Language and meaning",
+       "Unresolved",
+       "No proposed reading has passed independent replication"
+      ],
+      [
+       "Purpose of the book",
+       "Unresolved",
+       "Plant, astronomical and bathing drawings suggest, but do not prove, a subject"
+      ]
+     ],
+     "note": "Checked 31 December 2026 against Yale holdings information and the 2009 radiocarbon result. The date applies to parchment, not directly to ink."
+    }
+   },
+   {
+    "heading": "Where this applies: locality",
+    "paragraphs": [
+     "Locality matters for provenance claims. The manuscript's documented trail runs through Prague and Rome in the 1600s, then to a dealer sale in 1912 and Yale in the United States in 1969. Any origin story must fit those places and dates, and the full text is freely viewable online from Yale, wherever you read from."
+    ]
    }
   ],
   "faqs": [
@@ -1033,22 +1343,37 @@
    {
     "q": "Is it a hoax?",
     "a": "Possibly, but its language like statistics and medieval materials complicate that theory."
+   },
+   {
+    "q": "How old is the Voynich manuscript?",
+    "a": "Its parchment was radiocarbon dated in 2009 to 1404 to 1438 at about 95 percent probability. That dates the skin, so the writing cannot be older, but could in principle be later."
+   },
+   {
+    "q": "Has anyone decoded the Voynich manuscript?",
+    "a": "No reading has been independently replicated. Claims appear regularly, but none has decoded unseen pages with consistent grammar that other researchers can reproduce."
    }
   ],
   "keyTakeaways": [
    "The parchment dates to the early 1400s.",
    "Text statistics resemble language but resist reading.",
-   "No decipherment claim has been verified."
+   "No decipherment claim has been verified.",
+   "The parchment date is solid science; the meaning of the text is still open."
   ],
   "thumbnail": "/thumbnails/voynich-manuscript-undeciphered-book.svg",
-  "thumbnailAlt": "Brand illustration for Voynich Manuscript: The Undeciphered Book, glowing orbit and path motif on a dark background"
+  "thumbnailAlt": "Brand illustration for Voynich Manuscript: The Undeciphered Book, glowing orbit and path motif on a dark background",
+  "sources": [
+   {
+    "label": "Voynich manuscript overview and parchment dating",
+    "url": "https://en.wikipedia.org/wiki/Voynich_manuscript"
+   }
+  ]
  },
  {
   "slug": "antikythera-mechanism-ancient-computer",
   "title": "Antikythera Mechanism: Ancient Computer",
   "category": "technology-mysteries",
   "dek": "Recovered from a Roman era shipwreck, the Antikythera mechanism is a geared bronze device that predicted astronomical cycles with remarkable sophistication.",
-  "readMins": 4,
+  "readMins": 3,
   "sections": [
    {
     "heading": "Found in a shipwreck",
@@ -1077,6 +1402,56 @@
      "The mechanism shows that Hellenistic engineers achieved mechanical complexity unmatched in surviving artefacts for over a thousand years. Knowledge like this could be lost when traditions and workshops disappeared. Researchers test claims like these against observations, simpler explanations, and new data, then revise the account when the evidence points in a different direction.",
      "It is often called the first known analogue computer. That label captures its function: gears performed calculations about the heavens in physical, mechanical form. A careful reading separates what was directly observed from later interpretation, because dramatic retellings often add certainty that the original records do not actually support."
     ]
+   },
+   {
+    "heading": "What the scans proved, and what is still reconstruction",
+    "paragraphs": [
+     "The mechanism was recovered from a shipwreck off the Greek island of Antikythera in 1901, in corroded bronze fragments. For decades it looked like a lump with gears. Computer X-ray tomography in the 2000s imaged inside the fragments and read inscriptions on the casing. The 2006 Nature study concluded the device had 37 gear wheels and was built between about 150 and 100 BCE.",
+     "With those gears, the device followed the Sun and Moon through the zodiac, modelled the Moon's uneven speed, predicted eclipses, and tracked calendar cycles. That is analogue computing: the answer is produced by physical motion, not by stored instructions. Nothing of comparable complexity is known from the ancient world, which is why the find changed histories of technology.",
+     "Honest limits remain. Parts of the gear train are missing, so some functions, including how planets were shown, are reconstruction rather than direct evidence. Dating estimates also vary between studies. The fragments themselves are held by the National Archaeological Museum in Athens, Greece, and new imaging keeps refining the model."
+    ],
+    "table": {
+     "caption": "Antikythera mechanism: evidence status",
+     "headers": [
+      "Claim",
+      "Status",
+      "Basis"
+     ],
+     "rows": [
+      [
+       "37 gear wheels",
+       "Supported by scans",
+       "X-ray tomography, reported in Nature, 2006"
+      ],
+      [
+       "Built about 150 to 100 BCE",
+       "Supported, estimates vary",
+       "Inscription lettering and calendar evidence"
+      ],
+      [
+       "Predicted eclipses",
+       "Supported",
+       "Dial inscriptions and gear ratios"
+      ],
+      [
+       "Modelled the Moon's uneven motion",
+       "Supported",
+       "Pin and slot gear arrangement"
+      ],
+      [
+       "Showed all known planets",
+       "Reconstruction",
+       "Some gears are missing and inferred"
+      ]
+     ],
+     "note": "Checked 31 December 2026 against the 2006 Nature study reporting. Reconstruction is labelled where parts do not survive."
+    }
+   },
+   {
+    "heading": "Where this applies: locality",
+    "paragraphs": [
+     "The locality is the Aegean Sea, Greece: a Hellenistic device, lost in a wreck off Antikythera, now curated in Athens. Claims about where it was made, often linked to Rhodes, are inference from the astronomy it encodes, not a maker's mark, so treat origin stories as probable, not proven."
+    ]
    }
   ],
   "faqs": [
@@ -1091,15 +1466,30 @@
    {
     "q": "Where is it now?",
     "a": "The fragments are held by the National Archaeological Museum in Athens."
+   },
+   {
+    "q": "How many gears did the Antikythera mechanism have?",
+    "a": "About 37 gear wheels, based on X-ray tomography reported in Nature in 2006. Some are deduced from surviving parts rather than directly preserved."
+   },
+   {
+    "q": "Where is the Antikythera mechanism now?",
+    "a": "The fragments are held by the National Archaeological Museum in Athens, Greece, near where the wreck was found off Antikythera island."
    }
   ],
   "keyTakeaways": [
    "Bronze gears modelled astronomical cycles.",
    "Imaging revealed complexity hidden by corrosion.",
-   "Ancient engineering was more advanced than once assumed."
+   "Ancient engineering was more advanced than once assumed.",
+   "Scans proved a geared astronomical calculator; missing gears keep some functions as reconstruction."
   ],
   "thumbnail": "/thumbnails/antikythera-mechanism-ancient-computer.svg",
-  "thumbnailAlt": "Brand illustration for Antikythera Mechanism: Ancient Computer, glowing orbit and path motif on a dark background"
+  "thumbnailAlt": "Brand illustration for Antikythera Mechanism: Ancient Computer, glowing orbit and path motif on a dark background",
+  "sources": [
+   {
+    "label": "Smithsonian Magazine on the Antikythera mechanism research",
+    "url": "https://www.smithsonianmag.com/science-nature/old-world-high-tech-141284744/"
+   }
+  ]
  },
  {
   "slug": "nazca-lines-from-above",
@@ -1280,7 +1670,7 @@
   "title": "Ball Lightning: Plasma or Illusion?",
   "category": "science-mysteries",
   "dek": "Ball lightning is a rare reported phenomenon of glowing spheres during storms, supported by some recordings but still lacking a settled explanation.",
-  "readMins": 8,
+  "readMins": 3,
   "sections": [
    {
     "heading": "Reports across centuries",
@@ -1309,6 +1699,51 @@
      "A 2014 study recorded optical spectra of a natural event in China, suggesting vaporised soil elements were present. A single recording supports, but does not settle, the silicon hypothesis. Researchers test claims like these against observations, simpler explanations, and new data, then revise the account when the evidence points in a different direction.",
      "Sceptics note that some reports may involve afterimages, misidentified objects, or hoaxes. The balanced view is that something real likely occurs, while many individual reports remain unreliable. A careful reading separates what was directly observed from later interpretation, because dramatic retellings often add certainty that the original records do not actually support."
     ]
+   },
+   {
+    "heading": "The one spectrum that changed the debate",
+    "paragraphs": [
+     "Ball lightning spent centuries as eyewitness reports: glowing spheres, often during thunderstorms, lasting seconds and moving slowly. Reports alone cannot settle a mechanism. The turning point came on 23 July 2012, when researchers on the Qinghai Plateau in China recorded a natural event with video and spectrographs. The ball lasted 1.64 seconds and travelled about 15 metres.",
+     "The spectrum is the key evidence. It showed emission lines from silicon, iron and calcium, elements found in soil, alongside nitrogen and oxygen from air. That supports the vaporised soil idea: a ground strike vaporises minerals, and the glowing cloud burns as it cools. The study was published in Physical Review Letters in 2014.",
+     "One event does not explain every report. Balls reported inside aircraft or passing through glass do not fit soil vapour neatly, and laboratory plasma balls imitate some features without proving identity. The honest summary is narrow: at least some ball lightning is real, soil linked, and measured; the full family of reports is not yet explained by one mechanism."
+    ],
+    "table": {
+     "caption": "Ball lightning explanations against the evidence",
+     "headers": [
+      "Explanation",
+      "Fits well",
+      "Struggles with"
+     ],
+     "rows": [
+      [
+       "Vaporised soil burning",
+       "2012 spectrum with silicon, iron, calcium",
+       "Reports inside sealed aircraft"
+      ],
+      [
+       "Plasma sustained by microwaves",
+       "Round shape, movement with fields",
+       "No measured power source in the field"
+      ],
+      [
+       "Electrical effects on the brain",
+       "Some indoor sightings near strikes",
+       "Burn marks and recorded spectra"
+      ],
+      [
+       "Misidentified ordinary objects",
+       "Vague single witness reports",
+       "Instrumented recordings like 2012"
+      ]
+     ],
+     "note": "Checked 31 December 2026 against the 2014 Physical Review Letters report of the 2012 Qinghai event. No single mechanism is accepted for all reports."
+    }
+   },
+   {
+    "heading": "Where this applies: locality",
+    "paragraphs": [
+     "Locality shapes the evidence. Soil chemistry, altitude and power line frequency differ by place, and the 2012 recording on China's Qinghai Plateau even showed flicker linked to the local 50 hertz grid. A mechanism proven on one plateau must be retested in other soils and climates before it claims to explain reports worldwide."
+    ]
    }
   ],
   "faqs": [
@@ -1323,22 +1758,37 @@
    {
     "q": "Can scientists make it in labs?",
     "a": "Plasma balls can be produced experimentally, but exact natural conditions are not fully reproduced."
+   },
+   {
+    "q": "What causes ball lightning?",
+    "a": "The best measured case fits vaporised soil burning after a ground strike. Other reports, such as inside aircraft, are not explained by that mechanism yet."
+   },
+   {
+    "q": "How long does ball lightning last?",
+    "a": "Reports usually describe seconds. The instrumented 2012 event in China lasted 1.64 seconds and travelled about 15 metres before fading."
    }
   ],
   "keyTakeaways": [
    "Glowing spheres are reported during thunderstorms.",
    "Spectra hint at vaporised soil elements.",
-   "The mechanism remains an open question."
+   "The mechanism remains an open question.",
+   "One measured spectrum supports vaporised soil; the full report family stays open."
   ],
   "thumbnail": "/thumbnails/ball-lightning-plasma-or-illusion.svg",
-  "thumbnailAlt": "Brand illustration for Ball Lightning: Plasma or Illusion?, glowing orbit and path motif on a dark background"
+  "thumbnailAlt": "Brand illustration for Ball Lightning: Plasma or Illusion?, glowing orbit and path motif on a dark background",
+  "sources": [
+   {
+    "label": "Ball lightning evidence review",
+    "url": "https://educated.space/article/ball-lightning"
+   }
+  ]
  },
  {
   "slug": "the-hard-problem-of-consciousness",
   "title": "The Hard Problem of Consciousness",
   "category": "explain",
   "dek": "The hard problem asks why brain activity is accompanied by subjective experience at all, a question science and philosophy still debate.",
-  "readMins": 9,
+  "readMins": 3,
   "sections": [
    {
     "heading": "Easy problems and hard ones",
@@ -1367,6 +1817,51 @@
      "These debates matter for AI because behaviour cannot settle the question alone. A fluent machine might have experience, or none, and we lack an agreed test to decide. Uncertainty here is normal rather than a failure: it marks exactly where better instruments, cleaner data, or sharper theory could change the conclusion.",
      "Progress in neuroscience continues to map the machinery of awareness. Whether that mapping eventually dissolves the hard problem or sharpens it remains genuinely uncertain today. Comparisons matter because a single striking example can mislead, while patterns across many cases show which effects are reliable and which are coincidence."
     ]
+   },
+   {
+    "heading": "Easy problems, hard problem: where the line sits",
+    "paragraphs": [
+     "Philosopher David Chalmers drew the line in a 1995 paper, Facing Up to the Problem of Consciousness. The easy problems are functions: telling stimuli apart, integrating information, reporting mental states, focusing attention, controlling behaviour, and switching between sleep and waking. Each can, in principle, be explained by a mechanism that performs the function.",
+     "The hard problem is what remains after every function is explained. Why is any of this processing accompanied by inner experience at all? Why does seeing red feel like something, instead of the brain simply registering wavelengths in the dark? Explaining the machinery does not by itself explain the felt quality, and that gap is the whole dispute.",
+     "Researchers respond in different ways. Some build theories that link experience to integrated information or to global broadcasting in the brain. Some argue the hard problem will dissolve once the functions are fully understood. Others treat experience as a basic feature of nature that physics must add laws for. None of these positions is settled science today, and honest writing labels them as competing views."
+    ],
+    "table": {
+     "caption": "Easy problems versus the hard problem",
+     "headers": [
+      "Question",
+      "Type",
+      "What would solve it"
+     ],
+     "rows": [
+      [
+       "How does the brain tell red from green?",
+       "Easy problem",
+       "A neural and computational mechanism"
+      ],
+      [
+       "How do we report what we see?",
+       "Easy problem",
+       "A mechanism for access and verbal report"
+      ],
+      [
+       "Why does red feel like something?",
+       "Hard problem",
+       "A theory linking process to experience itself"
+      ],
+      [
+       "Could a machine feel anything?",
+       "Hard problem, applied",
+       "Agreed tests for experience, which do not yet exist"
+      ]
+     ],
+     "note": "Checked 31 December 2026 against Chalmers, 1995. Easy means tractable in principle, not already solved."
+    }
+   },
+   {
+    "heading": "Where this applies: locality",
+    "paragraphs": [
+     "This is a global research question, not a local rule. Labs in many countries study consciousness with brain imaging and patient studies, but no country regulates the theory itself. Where it touches medicine, such as judging awareness after brain injury, local clinical guidance in your health system governs practice."
+    ]
    }
   ],
   "faqs": [
@@ -1381,14 +1876,29 @@
    {
     "q": "Does neuroscience prove consciousness is physical?",
     "a": "It shows strong correlations, but philosophers debate whether that closes the explanatory gap."
+   },
+   {
+    "q": "Who named the hard problem of consciousness?",
+    "a": "David Chalmers, in his 1995 paper Facing Up to the Problem of Consciousness. He separated functional questions from the question of why experience exists at all."
+   },
+   {
+    "q": "Does the hard problem prove AI cannot be conscious?",
+    "a": "No. It shows why behaviour alone may not settle the question. It does not prove machines lack experience, and it does not prove they have it."
    }
   ],
   "keyTakeaways": [
    "Subjective experience is the core puzzle.",
    "Physical correlation may not equal explanation.",
-   "No agreed test exists for machine consciousness."
+   "No agreed test exists for machine consciousness.",
+   "Functions can be explained by mechanisms; felt experience is the part still disputed."
   ],
   "thumbnail": "/thumbnails/the-hard-problem-of-consciousness.svg",
-  "thumbnailAlt": "Brand illustration for The Hard Problem of Consciousness, glowing orbit and path motif on a dark background"
+  "thumbnailAlt": "Brand illustration for The Hard Problem of Consciousness, glowing orbit and path motif on a dark background",
+  "sources": [
+   {
+    "label": "Chalmers 1995, Facing Up to the Problem of Consciousness",
+    "url": "https://consc.net/papers/facing.html"
+   }
+  ]
  }
 ]
