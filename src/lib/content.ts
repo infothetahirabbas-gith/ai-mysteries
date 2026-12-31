@@ -1,5 +1,8 @@
 import articlesJson from "./data/articles.json";
+import articlesNew2Json from "./data/articles-new2.json";
 import articlesArchiveJson from "./data/articles-archive.json";
+import articlesArchive2Json from "./data/articles-archive2.json";
+import articlesArchive3Json from "./data/articles-archive3.json";
 import investigationsJson from "./data/investigations.json";
 import glossaryJson from "./data/glossary.json";
 import timelineJson from "./data/timeline.json";
@@ -21,7 +24,7 @@ export type Investigation = {
 export type GlossaryTerm = { slug: string; term: string; definition: string; detail: string; level: string; related: string[] };
 export type TimelineEvent = { slug: string; year: string; title: string; subject: string; summary: string };
 
-export const articles = [...(articlesJson as Article[]), ...(articlesArchiveJson as Article[])];
+export const articles = [...(articlesJson as Article[]), ...(articlesNew2Json as Article[]), ...(articlesArchiveJson as Article[]), ...(articlesArchive2Json as Article[]), ...(articlesArchive3Json as Article[])];
 export const investigations = investigationsJson as Investigation[];
 export const glossary = glossaryJson as GlossaryTerm[];
 export const timeline = timelineJson as TimelineEvent[];

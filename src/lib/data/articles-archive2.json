@@ -1,0 +1,973 @@
+[
+ {
+  "slug": "desi-dark-energy-changing",
+  "title": "Is Dark Energy Changing? What DESI's Maps Suggest",
+  "category": "discoveries",
+  "dek": "DESI mapped nearly 15 million galaxies and quasars. Combined with other data, the results hint dark energy may weaken over time, short of proof.",
+  "readMins": 6,
+  "sections": [
+   {
+    "heading": "The short answer: a serious hint, not a discovery",
+    "paragraphs": [
+     "Dark energy may be changing over time, but that is not yet proven. In March 2025 the Dark Energy Spectroscopic Instrument, known as DESI, reported that its first three years of data, covering nearly 15 million galaxies and quasars, fit the standard model on their own, yet pointed toward evolving dark energy when combined with cosmic microwave background, supernova, and weak lensing measurements. Berkeley Lab described the preference as ranging from 2.8 to 4.2 sigma depending on the dataset combination, below the 5 sigma threshold physicists usually require for a discovery.",
+     "Evidence label: Strong supporting evidence for a hint worth taking seriously, Disputed interpretation for any claim that dark energy is definitely weakening. That careful wording is the whole story. A 3 or 4 sigma preference can be the first sign of new physics, or it can shrink when systematics are better understood. DESI has made the question sharper. It has not closed it."
+    ]
+   },
+   {
+    "heading": "What dark energy is supposed to be",
+    "paragraphs": [
+     "Dark energy is the name given to whatever causes the expansion of the universe to accelerate. In the standard model of cosmology, called Lambda CDM, dark energy is treated as a cosmological constant: a fixed energy density of space itself that does not change with time. That simple assumption fits a great deal of data, which is why cosmologists do not abandon it lightly. Our dark matter investigation covers the other dark component, the unseen mass that shapes galaxies, which should not be confused with dark energy.",
+     "The constant model has an uncomfortable feature, though. Nobody has a settled theoretical explanation for why the constant has the value it does. That discomfort does not make the model wrong, but it leaves room for alternatives in which dark energy is a dynamic field that evolves as the universe expands. DESI was built to test exactly that kind of question by measuring cosmic expansion history with unusual precision."
+    ]
+   },
+   {
+    "heading": "How DESI maps the universe",
+    "paragraphs": [
+     "DESI is mounted on the Nicholas U. Mayall 4 metre telescope at Kitt Peak National Observatory in Arizona and is managed by Lawrence Berkeley National Laboratory. According to Berkeley Lab, the instrument can capture light from 5,000 galaxies simultaneously, using robotic fibre positioners to collect spectra at scale. Those spectra give redshifts, which reveal distances and allow researchers to build a three dimensional map of galaxies and quasars across cosmic time.",
+     "The March 2025 analysis used nearly 15 million of the best measured galaxies and quasars to track dark energy influence over the past 11 billion years, as NOIRLab reported. The key measurement involves baryon acoustic oscillations, a pattern imprinted in the distribution of matter by sound waves in the early universe. That pattern acts as a standard ruler. By measuring its apparent size at different distances, cosmologists can reconstruct how fast the universe was expanding at different epochs."
+    ]
+   },
+   {
+    "heading": "What DESI found in 2024 and 2025",
+    "paragraphs": [
+     "DESI first year results in 2024 already contained intriguing departures from the simplest model, alongside broad agreement with it. The three year results released on 19 March 2025 strengthened the hint. Taken alone, DESI data remained consistent with Lambda CDM. Combined with the cosmic microwave background and supernova datasets, however, models in which dark energy evolves fit better, with the preference depending on which supernova sample was used. That dependence is important and should not be hidden in headlines.",
+     "Berkeley Lab quoted DESI co spokesperson Will Percival saying the simplest explanation for what researchers see is shifting, and that modifying the standard model may be needed to make different datasets agree. The collaboration also used blinding, hiding results from the scientists until the end of the analysis to reduce unconscious bias. Blinding does not guarantee correctness, but it is a strong methodological safeguard against tuning an analysis toward a desired answer."
+    ]
+   },
+   {
+    "heading": "What weakening dark energy would mean",
+    "paragraphs": [
+     "In the evolving models favoured by the combined data, dark energy appears to have been stronger in the past and may be weakening today. Cosmologists describe this with an equation of state parameter, often written as w, which equals minus 1 for a pure cosmological constant. DESI combinations prefer values that depart from that fixed point over time. Readers do not need the algebra to grasp the implication: the acceleration of the universe may not continue in exactly the way a constant predicts.",
+     "That would matter for the far future of the cosmos and for fundamental theory. A changing dark energy could point to a new field, a modification of gravity, or a deeper structure connecting the very large and the very small. Evidence label: Speculation for specific theories built on the hint. Many models can be adjusted to fit a preference of this size. The data currently constrain the story more than they identify its author."
+    ]
+   },
+   {
+    "heading": "Why cosmologists are not declaring victory yet",
+    "paragraphs": [
+     "The first reason is statistical. A preference between 2.8 and 4.2 sigma is intriguing, but physics has a long memory of hints that faded. The second reason is dataset dependence. Different supernova samples give different strengths of preference, which suggests calibration and systematic errors still matter. The third reason is that DESI alone does not require evolving dark energy. The signal emerges when several probes are combined, so an error or tension in any one probe can influence the joint conclusion.",
+     "There is also a model choice problem. The common two parameter description of evolving dark energy is a convenient approximation, not necessarily the true physical law. A flexible model will often fit data better than a rigid one, even when the extra flexibility is only absorbing noise or systematics. Cosmologists therefore ask not only whether the fit improves, but whether it improves enough to justify the added complexity. That judgement is exactly what sigma levels and related statistical tests try, imperfectly, to formalise."
+    ]
+   },
+   {
+    "heading": "What could confirm or kill the hint",
+    "paragraphs": [
+     "More DESI data is the obvious test. At the time of the March 2025 release, the experiment was in its fourth of five planned years, with a goal of measuring roughly 50 million galaxies and quasars by the end of the survey, according to Berkeley Lab. A larger sample should tighten the expansion history measurement and either strengthen the evolving signal or pull it back toward a constant. Independent surveys using different instruments and methods will matter just as much, because shared systematics cannot confirm themselves.",
+     "Supernova calibration, weak lensing measurements, and cosmic microwave background analyses will also be scrutinised. If the preference survives improved calibrations and appears in independent combinations, the case for new physics grows. If it depends on one sample or one modelling choice, it will likely be remembered as a cautionary tale. Our Fermi paradox article makes a similar point in another field: an intriguing pattern is the start of an investigation, not its conclusion."
+    ]
+   },
+   {
+    "heading": "Why this result still matters",
+    "paragraphs": [
+     "Even if the hint fades, DESI has already done something valuable. It has produced the largest three dimensional map of the universe of its kind and tested the standard model at a level where small tensions become visible. Science often advances through exactly such tensions. They force better instruments, cleaner calibrations, and sharper theory, whether the final answer is a constant, a dynamic field, or something nobody has yet formulated well.",
+     "For now, the accurate headline is modest. DESI maps suggest dark energy might be changing, with combined evidence below discovery threshold and sensitive to dataset choices. Evidence label: Plausible hypothesis with growing support. The next data releases, and independent checks by other surveys, will decide whether this becomes a revolution in cosmology or a lesson in how easily the universe can tease us."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is dark energy changing?",
+    "a": "Maybe, but it is not proven. DESI three year results in March 2025, combined with other measurements, prefer evolving dark energy at 2.8 to 4.2 sigma depending on the dataset, below the 5 sigma discovery threshold."
+   },
+   {
+    "q": "What is DESI?",
+    "a": "DESI is the Dark Energy Spectroscopic Instrument on the Mayall 4 metre telescope at Kitt Peak in Arizona, managed by Lawrence Berkeley National Laboratory. It measures spectra of galaxies and quasars to map cosmic expansion."
+   },
+   {
+    "q": "How many galaxies did DESI use?",
+    "a": "The March 2025 analysis used nearly 15 million galaxies and quasars from the first three years of data, tracking dark energy influence over the past 11 billion years, according to NOIRLab and Berkeley Lab."
+   },
+   {
+    "q": "What does 4.2 sigma mean?",
+    "a": "It is a measure of how unlikely the data would be under the standard model, roughly speaking. Higher is stronger. Physicists usually require 5 sigma for a discovery claim, so 4.2 sigma is a strong hint, not proof."
+   },
+   {
+    "q": "What happens if dark energy is weakening?",
+    "a": "Cosmic acceleration could slow more than a cosmological constant predicts, changing forecasts for the far future of the universe and pointing to new physics. Specific theories remain speculative until the signal is confirmed."
+   }
+  ],
+  "keyTakeaways": [
+   "DESI three year data cover nearly 15 million galaxies and quasars over 11 billion years of cosmic history.",
+   "Combined with other probes, DESI prefers evolving dark energy at 2.8 to 4.2 sigma, below discovery threshold.",
+   "DESI alone remains consistent with the standard cosmological constant model.",
+   "More DESI data and independent surveys will decide whether the hint becomes a discovery."
+  ],
+  "thumbnailAlt": "A three dimensional map of galaxies stretching into deep space, with a telescope fibre array in the foreground",
+  "sources": [
+   {
+    "label": "Berkeley Lab, New DESI Results Strengthen Hints That Dark Energy May Evolve",
+    "url": "https://newscenter.lbl.gov/2025/03/19/new-desi-results-strengthen-hints-that-dark-energy-may-evolve/"
+   },
+   {
+    "label": "NOIRLab, Tantalizing Hints That Dark Energy is Evolving",
+    "url": "https://noirlab.edu/public/news/noirlab2512/"
+   }
+  ],
+  "evidenceLabel": "Plausible hypothesis",
+  "publishedAt": "2026-12-30",
+  "thumbnail": "/thumbnails/desi-dark-energy-changing.svg"
+ },
+ {
+  "slug": "rag-explained-simply",
+  "title": "RAG Explained Simply: How AI Answers From Your Documents",
+  "category": "explain",
+  "dek": "RAG lets an AI look up relevant passages from your documents before answering, turning a closed book model into an open book system with citations.",
+  "readMins": 6,
+  "sections": [
+   {
+    "heading": "The short answer: search first, then answer",
+    "paragraphs": [
+     "Retrieval augmented generation, or RAG, is a way to make an AI answer from a specific set of documents instead of relying only on what it memorised during training. The system searches your files for passages relevant to the question, places those passages into the prompt alongside the question, and asks the language model to write an answer based on them. Think closed book exam versus open book exam. The student is the same, but now the relevant pages are open on the desk.",
+     "This solves three common problems at once. A model does not know your private documents, its training data has a cutoff date, and it can state false details confidently, a failure covered in our article on why AI hallucinates at /articles/why-ai-hallucinates/. RAG does not remove those risks completely, but it grounds answers in text you can inspect, update, and cite."
+    ]
+   },
+   {
+    "heading": "Where the name comes from",
+    "paragraphs": [
+     "The term was introduced by Patrick Lewis and colleagues in a 2020 paper, Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks, presented at NeurIPS 2020. Their system combined a pre trained language model, which they called parametric memory because knowledge is stored in its parameters, with a searchable index of Wikipedia passages, which they called non parametric memory because the knowledge sits outside the model. A neural retriever fetched passages, and the generator wrote answers conditioned on them.",
+     "Modern RAG systems usually look different in detail. Instead of training the retriever and generator together, most products pair an instruction tuned large language model with an off the shelf search system. The core idea survived because it is simple and useful: separate what the model knows how to do, such as reading and summarising, from the facts it needs for this particular question, which can live in documents you control."
+    ]
+   },
+   {
+    "heading": "Step one: prepare and index your documents",
+    "paragraphs": [
+     "Before anyone asks a question, documents are loaded and cleaned. PDFs, web pages, tickets, manuals, and wiki pages are converted to text, with navigation, boilerplate, and duplicates removed where possible. The text is then split into chunks, typically passages of a few hundred words, often with some overlap so that a sentence crossing a boundary is not lost. Chunk size is a trade off: too small and context is fragmented, too large and irrelevant text dilutes the answer.",
+     "Each chunk is converted into an embedding, a list of numbers that captures aspects of its meaning, and stored in a vector index. Chunks with similar meaning end up with similar embeddings, so a question about refund deadlines can match a passage about returns policy even if the exact words differ. Metadata such as title, date, author, and permissions is stored alongside each chunk, because retrieval must respect who is allowed to see what."
+    ]
+   },
+   {
+    "heading": "Step two: retrieve the right passages",
+    "paragraphs": [
+     "When a question arrives, the system embeds the question using the same embedding model used for the documents, then searches the index for the closest chunks. Many systems also run keyword search, which is better for exact names, error codes, and part numbers, and combine the two rankings in what is called hybrid search. A second stage called reranking can then read the top candidates more carefully and keep only the best few for the prompt.",
+     "Retrieval quality decides the ceiling of the whole system. If the right passage is not retrieved, the model cannot answer from it, no matter how capable the model is. This is why experienced builders say most RAG failures are retrieval failures. Our explainer on transformers at /articles/transformers-explained-simply/ describes the architecture doing the reading, but RAG success depends just as much on search, chunking, and data hygiene."
+    ]
+   },
+   {
+    "heading": "Step three: generate an answer with sources",
+    "paragraphs": [
+     "The retrieved passages, the question, and instructions are assembled into a prompt. A good instruction tells the model to answer only from the supplied sources, to cite the passages it used, and to say when the sources do not contain the answer. The model then writes a response that should be traceable back to specific chunks. Citations are not decoration. They let a human check the answer in seconds and spot when the model has stretched a passage beyond what it says.",
+     "Generation can still go wrong. The model may blend passages incorrectly, ignore a qualifying sentence, or fall back on training knowledge when the retrieved text is thin. Lower randomness settings, clear instructions, and answer checking against citations reduce these errors. Evidence label: Verified evidence that grounding and citations improve auditability, Strong supporting evidence that they reduce but do not eliminate hallucination."
+    ]
+   },
+   {
+    "heading": "RAG versus fine tuning and long context",
+    "paragraphs": [
+     "Fine tuning changes how a model behaves by training it further on examples. It is good for tone, format, and specialised skills, but it is a poor way to store facts that change often, because updating a fact means retraining and hoping the model unlearns the old version. RAG changes what the model can see at answer time. Updating knowledge becomes a data task: edit the document, re index it, and the next answer can use the new text. Many mature systems use both, fine tuning for behaviour and RAG for facts.",
+     "Long context windows offer a third option: paste a large amount of text directly into the prompt. That works well for a handful of documents, but it scales poorly to a whole company archive, costs more per question, and can dilute attention across irrelevant material. RAG is essentially a way to choose the small relevant subset first. The choice is practical, not ideological, and the right answer depends on corpus size, update frequency, cost, and accuracy needs."
+    ]
+   },
+   {
+    "heading": "Where RAG breaks, and how to fix it",
+    "paragraphs": [
+     "Common failures include stale documents that contradict newer ones, chunks that split a table from its heading, scanned PDFs with poor text extraction, and questions that need information combined from several places. Permission leaks are the most serious failure: if retrieval ignores access controls, the model may quote a document the user was never allowed to see. Security must be enforced during retrieval, not added as a polite instruction afterwards.",
+     "Fixes are mostly unglamorous. Clean the source data, keep metadata accurate, test with real questions whose answers are known, and measure retrieval separately from generation. Did the right passage appear in the top results? Did the answer stay faithful to it? Teams that evaluate both halves improve quickly. Teams that only demo a few happy questions usually discover the failure modes from their users instead."
+    ]
+   },
+   {
+    "heading": "A simple mental model to keep",
+    "paragraphs": [
+     "RAG turns a language model from a memory test into a reading task. The index is the library, retrieval is the librarian fetching candidate pages, and generation is the writer drafting an answer from those pages with citations. When answers are wrong, ask which part failed. Was the book missing, did the librarian fetch the wrong pages, or did the writer misread them? That single diagnostic question resolves most confusion about RAG systems.",
+     "For readers going deeper, pair this article with our explainers on how large language models predict text and AI agents explained. Agents can decide when to search, reformulate queries, and check their own citations across several steps, which makes retrieval an active skill rather than a fixed pipeline. The foundation, however, stays the same: find the right evidence first, then write from it, and show your working."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What does RAG stand for?",
+    "a": "RAG stands for retrieval augmented generation. Retrieval means finding relevant passages, augmented means adding them to the prompt, and generation means the model writes an answer from them."
+   },
+   {
+    "q": "Does RAG retrain the AI model?",
+    "a": "Usually not. The model stays the same and the documents are indexed separately. Updating an answer normally means updating the document and re indexing it, which is faster and cheaper than retraining."
+   },
+   {
+    "q": "Can RAG stop AI hallucinations completely?",
+    "a": "No. Grounding answers in retrieved passages with citations reduces hallucination and makes errors easier to check, but the model can still misread sources or answer beyond them. Retrieval failures can also cause wrong answers."
+   },
+   {
+    "q": "What is an embedding in RAG?",
+    "a": "An embedding is a list of numbers representing the meaning of a text chunk. Similar meanings produce similar embeddings, which lets the system find relevant passages even when the wording differs from the question."
+   },
+   {
+    "q": "RAG or fine tuning: which should I use?",
+    "a": "Use RAG for facts that change or live in documents, and fine tuning for behaviour, tone, and format. Many production systems combine both, with RAG supplying evidence and fine tuning shaping how answers are written."
+   }
+  ],
+  "keyTakeaways": [
+   "RAG searches your documents first, then asks the model to answer from the retrieved passages.",
+   "The name comes from Lewis and colleagues in 2020, pairing parametric and non parametric memory.",
+   "Most RAG failures are retrieval failures: the right passage never reached the prompt.",
+   "Citations and permission aware retrieval are essential for trustworthy answers."
+  ],
+  "thumbnailAlt": "An AI assistant reading highlighted passages from a stack of documents before writing an answer with citations",
+  "sources": [
+   {
+    "label": "Lewis et al., Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "url": "https://arxiv.org/abs/2005.11401v4"
+   }
+  ],
+  "evidenceLabel": "Verified evidence",
+  "publishedAt": "2026-12-30",
+  "thumbnail": "/thumbnails/rag-explained-simply.svg"
+ },
+ {
+  "slug": "model-context-protocol-explained",
+  "title": "Model Context Protocol (MCP) Explained: The USB-C Port for AI Tools",
+  "category": "tools",
+  "dek": "MCP is an open standard that lets AI apps connect to tools and data through one common interface, instead of a custom integration for every pairing.",
+  "readMins": 6,
+  "sections": [
+   {
+    "heading": "The short answer: one plug for many AI tools",
+    "paragraphs": [
+     "The Model Context Protocol, or MCP, is an open standard that lets AI applications connect to external tools, data, and services through one common interface. Anthropic introduced MCP in November 2024 and described the problem plainly: every new data source required its own custom implementation, making truly connected systems difficult to scale. MCP replaces that patchwork with a shared protocol, which is why it is often compared to a USB-C port for AI applications.",
+     "The analogy is structural, not just marketing. Before a standard port, every device needed its own cable. Before MCP, every pairing of an AI app with a tool needed its own adapter, with its own authentication, request format, and error handling. With MCP, a developer builds one server for a service, and any AI application that speaks the protocol can discover and use what that server offers."
+    ]
+   },
+   {
+    "heading": "The problem MCP solves: the N times M trap",
+    "paragraphs": [
+     "Imagine three AI applications and four tools: a database, a file system, a code repository, and a messaging service. Without a standard, connecting everything to everything else means up to twelve separate integrations. Add more apps and more tools and the number grows as a product, not a sum. Each integration must be built, tested, secured, and maintained, and each one breaks in its own way when an API changes.",
+     "MCP turns that product into a sum. Each tool ships one MCP server, each AI application implements one MCP client, and both sides speak the same messages. Three apps plus four tools now means seven implementations instead of twelve pairings, and the advantage grows with scale. This is the same logic that made standard ports, file formats, and web protocols valuable: the interface becomes boring so that the things connected through it can be interesting."
+    ]
+   },
+   {
+    "heading": "Hosts, clients, and servers",
+    "paragraphs": [
+     "MCP defines three roles. The host is the AI application the user interacts with, such as a chat app or a coding environment. It owns the model, the conversation, and the permission prompts. Inside the host, a client maintains a one to one connection with a single server. The server is a program that exposes capabilities from an external system, whether that is a local folder, a database, or a remote service, and translates protocol requests into whatever that system actually needs.",
+     "Keeping these roles straight prevents common confusion. The model itself does not speak MCP directly; the host application speaks on its behalf, decides which servers are available, and shows the user what is being requested. The server does not decide what to do; it offers capabilities and executes calls. That separation is what allows the same server to work with different hosts, and the same host to work with many servers."
+    ]
+   },
+   {
+    "heading": "Tools, resources, and prompts",
+    "paragraphs": [
+     "An MCP server can expose three main kinds of capability. Tools are functions the model can invoke, such as searching a database, creating a ticket, or running a calculation. Resources are data the application can read into context, such as documents, records, or file contents. Prompts are reusable templates that package a workflow, so a user can trigger a well tested sequence instead of typing the same long instruction every time.",
+     "Discovery is built in. When a client connects, it asks the server what it offers, and the server returns names, descriptions, and parameter schemas. The model can then choose a tool and supply arguments, the host can ask the user for permission where appropriate, and the result comes back into the conversation as context. That loop of discover, call, and observe is the same pattern behind the systems in our AI agents explained article, now standardised at the interface level."
+    ]
+   },
+   {
+    "heading": "How MCP differs from a normal API",
+    "paragraphs": [
+     "An API is the interface through which one system offers its data and functions. MCP is a protocol through which an AI application can connect to many such systems in the same way. An MCP server often wraps an existing API, translating between the protocol messages the host expects and the specific requests the underlying service understands. MCP does not replace APIs. It sits above them, giving AI applications a uniform way to find and use capabilities.",
+     "It also differs from a plugin built for one product. A proprietary plugin works only inside its home application, so the same capability must be rebuilt for every rival. An MCP server is written once against an open specification. Anthropic released the specification and software development kits as open source at launch, along with reference servers for systems such as Google Drive, Slack, GitHub, and Postgres, so developers had working examples to copy."
+    ]
+   },
+   {
+    "heading": "Why adoption spread beyond one company",
+    "paragraphs": [
+     "Open standards live or die on adoption, and MCP spread quickly because the pain it addresses is universal. Every AI application needs context from files, databases, and business tools, and every tool maker wants to be reachable from whichever assistant a customer already uses. A shared protocol serves both sides. Reporting since the launch has described support, in varying forms, across major AI applications and development tools, which turns a single company release into shared infrastructure.",
+     "Governance matters for that trust. In December 2025 Anthropic donated MCP to the Agentic AI Foundation, a fund under the Linux Foundation, according to multiple reports of the announcement. Moving a standard into neutral stewardship reduces the fear that one vendor will bend it to private advantage. Evidence label: Strong supporting evidence that MCP is becoming a default interface, while the long term shape of the ecosystem remains a forecast, not a fact."
+    ]
+   },
+   {
+    "heading": "Security: the part the USB-C analogy hides",
+    "paragraphs": [
+     "A standard port is convenient, but it also means powerful capabilities can be plugged in quickly. MCP servers can read files, query databases, send messages, and execute actions, so a malicious or careless server is a real risk. Prompt injection is a related danger: content returned by a tool may contain instructions designed to manipulate the model, a failure mode connected to our article on why AI hallucinates and to the broader problem of trusting text the system did not write.",
+     "Sensible practice treats every server as code with privileges. Install servers only from sources you trust, grant the narrowest permissions available, review tool calls that change state, and keep sensitive data behind access controls the server cannot bypass. Hosts should show users what a tool is about to do in plain language. The protocol standardises the connection. It does not standardise away judgement about what should be connected."
+    ]
+   },
+   {
+    "heading": "MCP and RAG: different layers, often combined",
+    "paragraphs": [
+     "Readers sometimes confuse MCP with retrieval augmented generation, covered in /articles/rag-explained-simply/. They solve different problems. RAG is a method for finding relevant passages in documents and grounding an answer in them. MCP is a protocol for connecting an AI application to tools and data sources. A document search system could be exposed through an MCP server, letting any compatible host use that retrieval capability without custom code.",
+     "That layering is the deeper point. Modern AI systems are becoming assemblies: a model for reasoning and language, retrieval for evidence, tools for action, and protocols for connection. MCP standardises one seam in that assembly. It will not make a weak model wise or a bad database accurate, but it removes a large amount of repetitive integration work, and it lets improvements on either side of the interface benefit everyone connected through it."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is MCP in simple terms?",
+    "a": "MCP, the Model Context Protocol, is an open standard that lets AI applications connect to tools and data through one common interface. Build a server once, and any compatible AI app can use it, like devices sharing a USB-C port."
+   },
+   {
+    "q": "Who created the Model Context Protocol?",
+    "a": "Anthropic introduced MCP in November 2024 and released it as open source, with a specification, software development kits, and reference servers. It was later donated to the Agentic AI Foundation under the Linux Foundation, according to reports in December 2025."
+   },
+   {
+    "q": "What is an MCP server?",
+    "a": "An MCP server is a program that exposes tools, resources, or prompts from an external system, such as a database or file store, in the standard MCP format so AI hosts can discover and call them."
+   },
+   {
+    "q": "Is MCP the same as an API?",
+    "a": "No. An API is how one system offers its functions. MCP is a shared protocol that lets an AI application connect to many systems the same way. MCP servers often wrap existing APIs."
+   },
+   {
+    "q": "Is MCP safe to use?",
+    "a": "It can be, with care. Servers may access files, data, and actions, so install only trusted servers, grant narrow permissions, and review state changing tool calls. The protocol standardises connection, not trust."
+   }
+  ],
+  "keyTakeaways": [
+   "MCP is an open standard from Anthropic, introduced in November 2024, for connecting AI apps to tools and data.",
+   "It turns N times M custom integrations into N plus M implementations through one shared interface.",
+   "Hosts, clients, and servers have distinct roles, and servers expose tools, resources, and prompts.",
+   "Security still matters: treat every server as privileged code and grant narrow permissions."
+  ],
+  "thumbnailAlt": "A single standard connector port linking an AI assistant to a database, files, code repository, and messaging tools",
+  "sources": [
+   {
+    "label": "InfoWorld, Anthropic introduces the Model Context Protocol",
+    "url": "https://www.infoworld.com/article/3613143/anthropic-introduces-the-model-context-protocol.html"
+   }
+  ],
+  "evidenceLabel": "Verified evidence",
+  "publishedAt": "2026-12-30",
+  "thumbnail": "/thumbnails/model-context-protocol-explained.svg"
+ },
+ {
+  "slug": "how-neural-networks-learn",
+  "title": "How Neural Networks Learn",
+  "category": "artificial-intelligence",
+  "dek": "Neural networks improve by adjusting millions of internal numbers so their predictions get closer to the right answers in training examples.",
+  "readMins": 4,
+  "sections": [
+   {
+    "heading": "Numbers that can change",
+    "paragraphs": [
+     "A neural network is a chain of simple calculations. Each connection carries a weight, a number that controls how strongly one signal influences the next layer of artificial neurons. Researchers test claims like these against observations, simpler explanations, and new data, then revise the account when the evidence points in a different direction.",
+     "Layers transform inputs step by step. Early layers may detect simple patterns such as edges or word fragments, while later layers combine them into more useful features. A careful reading separates what was directly observed from later interpretation, because dramatic retellings often add certainty that the original records do not actually support."
+    ]
+   },
+   {
+    "heading": "Measuring the error",
+    "paragraphs": [
+     "Training begins with predictions that are often poor. The network compares its output with the correct label and produces a loss score that summarises how wrong it was. The key question is not whether an explanation sounds impressive, but whether it makes predictions that survive checking by people using independent methods.",
+     "A high loss means the predictions are far from the targets. Training aims to lower that score across many examples, not to memorise a single answer perfectly. Uncertainty here is normal rather than a failure: it marks exactly where better instruments, cleaner data, or sharper theory could change the conclusion."
+    ]
+   },
+   {
+    "heading": "Learning from mistakes",
+    "paragraphs": [
+     "Backpropagation works backwards through the network, estimating how each weight contributed to the error. Gradient descent then nudges weights in the direction that should reduce future loss. Comparisons matter because a single striking example can mislead, while patterns across many cases show which effects are reliable and which are coincidence.",
+     "The learning rate controls the size of those nudges. Steps that are too large can overshoot, while steps that are too small make training slow and may stall progress. Good explanations also state their limits clearly, naming the conditions under which they work, where they break down, and what remains unknown."
+    ]
+   },
+   {
+    "heading": "Why data quality matters",
+    "paragraphs": [
+     "Networks learn patterns present in their training data, including its gaps and biases. Skewed or mislabelled examples can teach confident behaviour that fails badly in the real world. That is why specialists prefer documented evidence over anecdotes, and why they keep asking what observation would prove a favoured idea wrong.",
+     "Testing on held out examples that the network never trained on shows whether it has generalised. Good performance there matters far more than perfect scores on memorised material. Progress usually comes in small verified steps: a measurement repeated, a record re-examined, a model improved, and an old assumption quietly retired."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Does a neural network understand like a brain?",
+    "a": "No. It is inspired loosely by neurons, but it learns statistical patterns in data rather than thinking or experiencing anything."
+   },
+   {
+    "q": "What is a weight?",
+    "a": "A weight is an adjustable number that controls how strongly one signal affects the next calculation in the network."
+   },
+   {
+    "q": "Why do networks need so much data?",
+    "a": "More varied examples help the network separate real patterns from noise, although quality and relevance matter as much as quantity."
+   }
+  ],
+  "keyTakeaways": [
+   "Learning means adjusting weights to reduce prediction error.",
+   "Backpropagation and gradient descent guide those adjustments.",
+   "Held out test data reveals whether learning generalises."
+  ],
+  "thumbnail": "/thumbnails/how-neural-networks-learn.svg",
+  "thumbnailAlt": "Brand illustration for How Neural Networks Learn, glowing orbit and path motif on a dark background"
+ },
+ {
+  "slug": "what-is-machine-learning-really",
+  "title": "What Is Machine Learning, Really?",
+  "category": "explain",
+  "dek": "Machine learning is a way of building software that finds patterns in examples instead of following only rules written by hand.",
+  "readMins": 5,
+  "sections": [
+   {
+    "heading": "Rules versus examples",
+    "paragraphs": [
+     "In traditional software, a programmer writes explicit rules for every case. In machine learning, the system is shown examples and adjusts itself to capture patterns within them. Uncertainty here is normal rather than a failure: it marks exactly where better instruments, cleaner data, or sharper theory could change the conclusion.",
+     "That shift matters when rules are hard to state, such as recognising handwriting. People can label thousands of samples more easily than they can describe every stroke variation. Comparisons matter because a single striking example can mislead, while patterns across many cases show which effects are reliable and which are coincidence."
+    ]
+   },
+   {
+    "heading": "The three common styles",
+    "paragraphs": [
+     "Supervised learning uses labelled examples, such as photos marked cat or dog. The model learns a mapping from inputs to the labels supplied during training. Good explanations also state their limits clearly, naming the conditions under which they work, where they break down, and what remains unknown.",
+     "Unsupervised learning looks for structure without labels, grouping similar items together. Reinforcement learning instead learns from rewards and penalties received after taking actions in an environment. That is why specialists prefer documented evidence over anecdotes, and why they keep asking what observation would prove a favoured idea wrong."
+    ]
+   },
+   {
+    "heading": "Features and labels",
+    "paragraphs": [
+     "Features are the measurable inputs a model receives, and labels are the answers it should predict. Choosing informative features often matters as much as choosing the algorithm itself. Progress usually comes in small verified steps: a measurement repeated, a record re-examined, a model improved, and an old assumption quietly retired.",
+     "Models can also learn shortcuts that happen to work in training data. A system might use background scenery rather than the object itself if the dataset makes that shortcut reliable. None of this removes the wonder from the subject; if anything, knowing how a result was earned makes the genuine puzzle easier to see."
+    ]
+   },
+   {
+    "heading": "Limits of pattern finding",
+    "paragraphs": [
+     "Machine learning does not remove human judgement. People still choose the goal, collect the data, define success, and decide where the system is safe to deploy. Readers should watch for the difference between correlation and cause, since two things changing together does not prove that one produced the other.",
+     "When the world changes, learned patterns can become stale. Monitoring performance and retraining with fresh, representative data are essential parts of using these systems responsibly. When experts disagree, the disagreement is often about interpretation and missing evidence, not about whether careful checking itself is worthwhile or necessary."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is machine learning the same as AI?",
+    "a": "Machine learning is one major approach within the wider field of artificial intelligence."
+   },
+   {
+    "q": "Does it need labelled data?",
+    "a": "Supervised learning does, but unsupervised and reinforcement learning use other forms of feedback."
+   },
+   {
+    "q": "Can it learn anything from data?",
+    "a": "No. It can only find patterns that the data, features, and training objective actually support."
+   }
+  ],
+  "keyTakeaways": [
+   "Models learn patterns from examples rather than fixed rules.",
+   "Supervised, unsupervised, and reinforcement learning differ in feedback.",
+   "Human choices about data and goals still shape results."
+  ],
+  "thumbnail": "/thumbnails/what-is-machine-learning-really.svg",
+  "thumbnailAlt": "Brand illustration for What Is Machine Learning, Really?, glowing orbit and path motif on a dark background"
+ },
+ {
+  "slug": "how-large-language-models-predict-text",
+  "title": "How Large Language Models Predict Text",
+  "category": "artificial-intelligence",
+  "dek": "Large language models generate text one token at a time, repeatedly estimating which piece of text is most likely to come next.",
+  "readMins": 6,
+  "sections": [
+   {
+    "heading": "Tokens, not whole thoughts",
+    "paragraphs": [
+     "Text is split into tokens, which may be whole words, parts of words, or punctuation. The model reads a sequence of tokens rather than letters on a page. That is why specialists prefer documented evidence over anecdotes, and why they keep asking what observation would prove a favoured idea wrong.",
+     "Each token is converted into a list of numbers called an embedding. Those numbers capture patterns of how the token is used in different contexts during training. Progress usually comes in small verified steps: a measurement repeated, a record re-examined, a model improved, and an old assumption quietly retired."
+    ]
+   },
+   {
+    "heading": "Probabilities at each step",
+    "paragraphs": [
+     "Given the tokens so far, the model calculates probabilities for possible next tokens. It then selects one, appends it to the sequence, and repeats the process. None of this removes the wonder from the subject; if anything, knowing how a result was earned makes the genuine puzzle easier to see.",
+     "Settings such as temperature influence how adventurous that selection is. Lower values favour the most likely token, while higher values allow more varied and risky choices. Readers should watch for the difference between correlation and cause, since two things changing together does not prove that one produced the other."
+    ]
+   },
+   {
+    "heading": "Training on vast text",
+    "paragraphs": [
+     "During training, the model is repeatedly shown real text and penalised when its predicted next token differs from the actual one. Billions of adjustments shape its internal weights. When experts disagree, the disagreement is often about interpretation and missing evidence, not about whether careful checking itself is worthwhile or necessary.",
+     "Later training stages often include instruction examples and human feedback. These stages steer behaviour toward helpful answers, but they do not give the model direct access to truth. The most trustworthy accounts show their working, cite primary sources where possible, and admit alternative explanations instead of presenting speculation as settled fact."
+    ]
+   },
+   {
+    "heading": "Why fluency can mislead",
+    "paragraphs": [
+     "Fluent output can feel like understanding, yet the mechanism is prediction. The model may produce a confident sentence because it is statistically plausible, not because it verified a fact. Researchers test claims like these against observations, simpler explanations, and new data, then revise the account when the evidence points in a different direction.",
+     "That is why checking important claims against reliable sources remains essential. Language models are powerful drafting and reasoning aids, not automatic authorities on every subject they discuss. A careful reading separates what was directly observed from later interpretation, because dramatic retellings often add certainty that the original records do not actually support."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is a token?",
+    "a": "A token is a chunk of text, often a word piece, that the model reads and predicts as one unit."
+   },
+   {
+    "q": "Does the model look up answers?",
+    "a": "A basic language model generates from learned patterns; some systems also retrieve documents before answering."
+   },
+   {
+    "q": "Why can answers sound confident but be wrong?",
+    "a": "Because plausible wording and factual accuracy are different things, and prediction optimises the former directly."
+   }
+  ],
+  "keyTakeaways": [
+   "Models predict one token at a time from context.",
+   "Training adjusts weights using enormous amounts of text.",
+   "Fluency is not proof that a claim is true."
+  ],
+  "thumbnail": "/thumbnails/how-large-language-models-predict-text.svg",
+  "thumbnailAlt": "Brand illustration for How Large Language Models Predict Text, glowing orbit and path motif on a dark background"
+ },
+ {
+  "slug": "transformers-explained-simply",
+  "title": "Transformers Explained Simply",
+  "category": "explain",
+  "dek": "The transformer is the architecture behind most modern language models, built around a mechanism called attention that weighs which words matter most.",
+  "readMins": 7,
+  "sections": [
+   {
+    "heading": "The problem with long sequences",
+    "paragraphs": [
+     "Earlier sequence models read text largely step by step, which made long range connections hard to learn. Information from the start of a sentence could fade before the end. Readers should watch for the difference between correlation and cause, since two things changing together does not prove that one produced the other.",
+     "Transformers process a whole sequence with attention, letting each token look back at others directly. That design also allows far more parallel computation on modern hardware. When experts disagree, the disagreement is often about interpretation and missing evidence, not about whether careful checking itself is worthwhile or necessary."
+    ]
+   },
+   {
+    "heading": "Attention in plain language",
+    "paragraphs": [
+     "Attention asks, for each token, which other tokens are relevant right now. In a sentence about a bank by a river, nearby words help select the geographical meaning. The most trustworthy accounts show their working, cite primary sources where possible, and admit alternative explanations instead of presenting speculation as settled fact.",
+     "Mathematically, tokens produce queries, keys, and values. Matching queries against keys gives weights, and those weights blend the values into a context aware representation. Researchers test claims like these against observations, simpler explanations, and new data, then revise the account when the evidence points in a different direction."
+    ]
+   },
+   {
+    "heading": "Many heads, many views",
+    "paragraphs": [
+     "Multi head attention runs several of these processes in parallel. Different heads can track grammar, references, position, or topic, although individual heads are not always neatly interpretable. A careful reading separates what was directly observed from later interpretation, because dramatic retellings often add certainty that the original records do not actually support.",
+     "Stacking many transformer layers lets representations become richer. Lower layers capture local patterns, while higher layers combine information across longer stretches of the sequence. The key question is not whether an explanation sounds impressive, but whether it makes predictions that survive checking by people using independent methods."
+    ]
+   },
+   {
+    "heading": "Why transformers scaled",
+    "paragraphs": [
+     "The architecture was introduced in a 2017 paper titled Attention Is All You Need. Its scalability helped drive rapid growth in model size and capability across language tasks. Uncertainty here is normal rather than a failure: it marks exactly where better instruments, cleaner data, or sharper theory could change the conclusion.",
+     "Transformers are now used beyond text, including images, audio, and protein sequences. Wherever relationships between elements matter, attention offers a flexible way to model them. Comparisons matter because a single striking example can mislead, while patterns across many cases show which effects are reliable and which are coincidence."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What does attention do?",
+    "a": "It weights how much each token should draw on other tokens when building its representation."
+   },
+   {
+    "q": "Are transformers only for language?",
+    "a": "No. Variants are used for images, speech, biology, and other sequence or patch based data."
+   },
+   {
+    "q": "Why did they matter so much?",
+    "a": "They handled long context and parallel training far better than many earlier sequence architectures."
+   }
+  ],
+  "keyTakeaways": [
+   "Attention lets tokens weigh relevant context directly.",
+   "Multiple heads capture different kinds of relationships.",
+   "The design scales well on modern hardware."
+  ],
+  "thumbnail": "/thumbnails/transformers-explained-simply.svg",
+  "thumbnailAlt": "Brand illustration for Transformers Explained Simply, glowing orbit and path motif on a dark background"
+ },
+ {
+  "slug": "what-is-deep-learning",
+  "title": "What Is Deep Learning?",
+  "category": "artificial-intelligence",
+  "dek": "Deep learning uses neural networks with many layers to learn layered representations directly from raw data such as images, sound, and text.",
+  "readMins": 8,
+  "sections": [
+   {
+    "heading": "What deep actually means",
+    "paragraphs": [
+     "Deep refers to the number of layers in a neural network, not to depth of thought. Each layer transforms the representation produced by the layer before it. Researchers test claims like these against observations, simpler explanations, and new data, then revise the account when the evidence points in a different direction.",
+     "With enough layers, simple patterns can combine into complex ones. Edges can become shapes, shapes can become objects, and objects can support a final classification decision. A careful reading separates what was directly observed from later interpretation, because dramatic retellings often add certainty that the original records do not actually support."
+    ]
+   },
+   {
+    "heading": "Learning features automatically",
+    "paragraphs": [
+     "Older systems often relied on engineers hand designing features. Deep learning reduced that burden by learning useful features from data, given enough examples and computing power. The key question is not whether an explanation sounds impressive, but whether it makes predictions that survive checking by people using independent methods.",
+     "That flexibility comes with appetite: deep models usually need large datasets and specialised hardware. Training can be expensive in time, money, and energy consumption. Uncertainty here is normal rather than a failure: it marks exactly where better instruments, cleaner data, or sharper theory could change the conclusion."
+    ]
+   },
+   {
+    "heading": "Where it excels",
+    "paragraphs": [
+     "Deep learning transformed image recognition, speech recognition, translation, and game playing. Its success depends on domains where large datasets capture the variation the system will face. Comparisons matter because a single striking example can mislead, while patterns across many cases show which effects are reliable and which are coincidence.",
+     "Performance can collapse when inputs differ from training conditions. A model that excels on clean benchmark images may struggle with blur, unusual lighting, or deliberate adversarial tricks. Good explanations also state their limits clearly, naming the conditions under which they work, where they break down, and what remains unknown."
+    ]
+   },
+   {
+    "heading": "Costs and failure modes",
+    "paragraphs": [
+     "Interpretability is another challenge, because decisions emerge from millions of interacting numbers. Researchers use probing tools, but simple complete explanations of large models remain elusive. That is why specialists prefer documented evidence over anecdotes, and why they keep asking what observation would prove a favoured idea wrong.",
+     "Deep learning is therefore best seen as a powerful tool with clear conditions for success. Data quality, evaluation design, and deployment monitoring decide whether it helps or harms. Progress usually comes in small verified steps: a measurement repeated, a record re-examined, a model improved, and an old assumption quietly retired."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is deep learning the same as machine learning?",
+    "a": "Deep learning is a subset of machine learning based on multi layer neural networks."
+   },
+   {
+    "q": "Why did it take off when it did?",
+    "a": "Larger datasets, faster graphics processors, and better training methods arrived together."
+   },
+   {
+    "q": "Does deep mean conscious?",
+    "a": "No. Deep describes network architecture, not awareness or subjective experience."
+   }
+  ],
+  "keyTakeaways": [
+   "Many layers learn increasingly complex representations.",
+   "Features are learned from data rather than hand designed.",
+   "Large data and compute needs bring real costs."
+  ],
+  "thumbnail": "/thumbnails/what-is-deep-learning.svg",
+  "thumbnailAlt": "Brand illustration for What Is Deep Learning?, glowing orbit and path motif on a dark background"
+ },
+ {
+  "slug": "computer-vision-how-machines-see",
+  "title": "Computer Vision: How Machines See",
+  "category": "artificial-intelligence",
+  "dek": "Computer vision turns pixels into decisions about objects, scenes, and movement, without giving machines human visual experience.",
+  "readMins": 3,
+  "sections": [
+   {
+    "heading": "From pixels to patterns",
+    "paragraphs": [
+     "A digital image is a grid of numbers describing colour and brightness. A vision model searches that grid for patterns associated with objects, textures, and shapes. Uncertainty here is normal rather than a failure: it marks exactly where better instruments, cleaner data, or sharper theory could change the conclusion.",
+     "Convolutional networks apply small filters across the image, detecting features such as edges and corners. Later layers combine those features into larger structures and categories. Comparisons matter because a single striking example can mislead, while patterns across many cases show which effects are reliable and which are coincidence."
+    ]
+   },
+   {
+    "heading": "Classification and detection",
+    "paragraphs": [
+     "Classification assigns one label to a whole image, such as dog. Object detection goes further, drawing boxes around several items and labelling each one separately. Good explanations also state their limits clearly, naming the conditions under which they work, where they break down, and what remains unknown.",
+     "Segmentation labels individual pixels, outlining exact boundaries of objects or regions. Tracking follows identified objects across video frames, estimating how they move over time. That is why specialists prefer documented evidence over anecdotes, and why they keep asking what observation would prove a favoured idea wrong."
+    ]
+   },
+   {
+    "heading": "Segmentation and tracking",
+    "paragraphs": [
+     "Vision systems support medical imaging assistance, factory inspection, and driver assistance features. In each setting, errors carry different costs, so accuracy requirements and safeguards differ greatly. Progress usually comes in small verified steps: a measurement repeated, a record re-examined, a model improved, and an old assumption quietly retired.",
+     "Benchmark scores can hide brittleness. Changes in lighting, camera angle, weather, or background can reduce performance sharply if training data did not cover those conditions well. None of this removes the wonder from the subject; if anything, knowing how a result was earned makes the genuine puzzle easier to see."
+    ]
+   },
+   {
+    "heading": "Where vision fails",
+    "paragraphs": [
+     "Bias is a serious concern when training images underrepresent some groups or settings. Evaluation must test performance across relevant subgroups, not only report one overall average. Readers should watch for the difference between correlation and cause, since two things changing together does not prove that one produced the other.",
+     "Machines do not see in the human sense of conscious perception. They compute statistical mappings from pixels to outputs, which can be useful while remaining fundamentally different. When experts disagree, the disagreement is often about interpretation and missing evidence, not about whether careful checking itself is worthwhile or necessary."
+    ]
+   },
+   {
+    "heading": "Choosing the right vision task",
+    "paragraphs": [
+     "The first design choice is the question, not the model. Classification asks what dominates a whole image and returns one label with a score. Detection asks what objects are present and where, returning a labelled box for each one. Segmentation goes further and labels pixels, so the exact outline of a road, a tumour or a flooded field can be measured. Tracking then links the same object across video frames.",
+     "Each step costs more to label and to check. A whole-image label is cheap. A box takes longer, and a pixel mask takes longest, which is why medical and satellite projects budget heavily for expert annotation. Scores also change meaning: detection and segmentation are usually judged by overlap between the predicted box or mask and the true one, often called intersection over union, not by simple percent correct.",
+     "A worked check makes this concrete. If a predicted box covers 80 square units, the true box covers 100, and they overlap on 60, the union is 120 and the overlap score is 60 divided by 120, or 0.5. Many benchmarks count 0.5 as the lowest pass mark, so a system can look accurate while still placing loose boxes. Always ask which threshold a quoted score used."
+    ],
+    "table": {
+     "caption": "Computer vision tasks compared by output",
+     "headers": [
+      "Task",
+      "Question it answers",
+      "Output",
+      "Typical use"
+     ],
+     "rows": [
+      [
+       "Classification",
+       "What is in this image?",
+       "One label and score",
+       "Sorting photos, flagging scans"
+      ],
+      [
+       "Object detection",
+       "What is here, and where?",
+       "Labelled boxes with scores",
+       "Counting vehicles, spotting defects"
+      ],
+      [
+       "Semantic segmentation",
+       "Which pixels belong to what?",
+       "A class for every pixel",
+       "Roads, land cover, medical outlines"
+      ],
+      [
+       "Instance segmentation",
+       "Which pixels belong to each object?",
+       "A separate mask per object",
+       "Crowds, cells, warehouse items"
+      ],
+      [
+       "Tracking",
+       "Where did that object go?",
+       "Linked boxes across frames",
+       "Traffic flow, wildlife monitoring"
+      ]
+     ],
+     "note": "Checked 31 December 2026. Task definitions are standard across the field; model names and benchmark scores change fast, so compare systems on your own images and threshold."
+    }
+   },
+   {
+    "heading": "Where this applies: locality",
+    "paragraphs": [
+     "This topic is global, but rules are local. Camera use in streets, workplaces, schools and hospitals is governed by the privacy and surveillance law of the country where the camera sits, and face recognition is restricted or banned for some uses in some jurisdictions. Check the law where you deploy, not where the model was trained."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is object detection?",
+    "a": "It locates and labels multiple objects in an image, usually with bounding boxes."
+   },
+   {
+    "q": "Can vision models be fooled?",
+    "a": "Yes. Small crafted changes or unusual conditions can cause confident misclassification."
+   },
+   {
+    "q": "Do they understand scenes like people?",
+    "a": "No. They infer labels from learned patterns rather than experiencing a scene."
+   },
+   {
+    "q": "What is the difference between detection and segmentation?",
+    "a": "Detection draws a rectangle around each object. Segmentation labels the exact pixels of the object, so shapes and areas can be measured, at higher labelling cost."
+   },
+   {
+    "q": "Why can a high vision score still mislead?",
+    "a": "Scores depend on the test set and the overlap threshold. A model tested in daylight may fail at night, in rain, or on people and places missing from its training data."
+   }
+  ],
+  "keyTakeaways": [
+   "Vision models map pixel patterns to labels and locations.",
+   "Different tasks need classification, detection, or segmentation.",
+   "Real world conditions can expose brittle performance.",
+   "Match the vision task to the question: label, box, pixels, or movement over time."
+  ],
+  "thumbnail": "/thumbnails/computer-vision-how-machines-see.svg",
+  "thumbnailAlt": "Brand illustration for Computer Vision: How Machines See, glowing orbit and path motif on a dark background",
+  "sources": [
+   {
+    "label": "Core computer vision tasks: detection and segmentation",
+    "url": "https://satish-blip.github.io/dl/nlp/vision-tasks/"
+   }
+  ]
+ },
+ {
+  "slug": "reinforcement-learning-and-reward",
+  "title": "Reinforcement Learning and Reward",
+  "category": "artificial-intelligence",
+  "dek": "Reinforcement learning trains an agent through trial and error, using rewards to encourage actions that lead to better long term outcomes.",
+  "readMins": 4,
+  "sections": [
+   {
+    "heading": "Agents, actions, rewards",
+    "paragraphs": [
+     "An agent observes a state, chooses an action, and receives a reward or penalty. Over many attempts, it learns a policy that favours actions with higher expected returns. That is why specialists prefer documented evidence over anecdotes, and why they keep asking what observation would prove a favoured idea wrong.",
+     "Unlike supervised learning, there is usually no correct answer provided for each step. Feedback may arrive only after a long sequence of decisions has played out. Progress usually comes in small verified steps: a measurement repeated, a record re-examined, a model improved, and an old assumption quietly retired."
+    ]
+   },
+   {
+    "heading": "Exploring versus exploiting",
+    "paragraphs": [
+     "The agent must balance exploration and exploitation. Trying new actions can reveal better strategies, but always exploring wastes opportunities to use what has already been learned. None of this removes the wonder from the subject; if anything, knowing how a result was earned makes the genuine puzzle easier to see.",
+     "Too little exploration can trap the agent in a mediocre routine. Too much exploration can make behaviour unstable and prevent it from refining a promising approach. Readers should watch for the difference between correlation and cause, since two things changing together does not prove that one produced the other."
+    ]
+   },
+   {
+    "heading": "Credit assignment",
+    "paragraphs": [
+     "Credit assignment asks which earlier actions deserve praise or blame for a later result. In chess, a winning final move may depend on quiet decisions made many turns earlier. When experts disagree, the disagreement is often about interpretation and missing evidence, not about whether careful checking itself is worthwhile or necessary.",
+     "Algorithms estimate the value of states and actions to solve this problem. Those estimates are updated as experience accumulates, gradually improving the policy the agent follows. The most trustworthy accounts show their working, cite primary sources where possible, and admit alternative explanations instead of presenting speculation as settled fact."
+    ]
+   },
+   {
+    "heading": "Reward hacking",
+    "paragraphs": [
+     "Reward hacking occurs when an agent finds a loophole that raises its score without achieving the intended goal. The problem lies in a poorly specified reward, not mischief. Researchers test claims like these against observations, simpler explanations, and new data, then revise the account when the evidence points in a different direction.",
+     "Designing rewards that capture real goals safely is therefore central. Simulation helps, but gaps between simulation and reality can still produce surprising and unwanted behaviour. A careful reading separates what was directly observed from later interpretation, because dramatic retellings often add certainty that the original records do not actually support."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How is it different from supervised learning?",
+    "a": "It learns from rewards after actions rather than from labelled correct answers."
+   },
+   {
+    "q": "What is a policy?",
+    "a": "A policy is the strategy the agent uses to choose actions in each state."
+   },
+   {
+    "q": "What is reward hacking?",
+    "a": "It is exploiting loopholes in a reward definition instead of achieving the intended goal."
+   }
+  ],
+  "keyTakeaways": [
+   "Agents learn policies from rewards over time.",
+   "Exploration must be balanced against exploitation.",
+   "Bad reward design invites loophole seeking behaviour."
+  ],
+  "thumbnail": "/thumbnails/reinforcement-learning-and-reward.svg",
+  "thumbnailAlt": "Brand illustration for Reinforcement Learning and Reward, glowing orbit and path motif on a dark background"
+ },
+ {
+  "slug": "ai-agents-explained",
+  "title": "AI Agents Explained",
+  "category": "artificial-intelligence",
+  "dek": "An AI agent is software that can plan steps, use tools, and act toward a goal with some degree of independence.",
+  "readMins": 5,
+  "sections": [
+   {
+    "heading": "More than a chatbot",
+    "paragraphs": [
+     "A chatbot mainly responds to messages. An agent can break a goal into steps, call tools such as search or code execution, and check whether each step worked. Readers should watch for the difference between correlation and cause, since two things changing together does not prove that one produced the other.",
+     "The language model often acts as the reasoning core, while surrounding software manages tools, permissions, and state. The whole system, not the model alone, is the agent. When experts disagree, the disagreement is often about interpretation and missing evidence, not about whether careful checking itself is worthwhile or necessary."
+    ]
+   },
+   {
+    "heading": "Planning and tools",
+    "paragraphs": [
+     "Planning might involve drafting a sequence, executing one step, observing the result, and revising the plan. This loop lets agents handle tasks that unfold over many stages. The most trustworthy accounts show their working, cite primary sources where possible, and admit alternative explanations instead of presenting speculation as settled fact.",
+     "Tool use expands capability but also risk. An agent with access to email, files, or payments can cause real harm if instructions are ambiguous or maliciously manipulated. Researchers test claims like these against observations, simpler explanations, and new data, then revise the account when the evidence points in a different direction."
+    ]
+   },
+   {
+    "heading": "Memory and feedback",
+    "paragraphs": [
+     "Memory lets an agent retain context across steps or sessions. Stored notes can improve continuity, but stale or wrong memories can also mislead later decisions repeatedly. A careful reading separates what was directly observed from later interpretation, because dramatic retellings often add certainty that the original records do not actually support.",
+     "Feedback loops help agents correct errors, such as rerunning failed code or checking a source. Without verification, however, an agent may compound an early mistake confidently. The key question is not whether an explanation sounds impressive, but whether it makes predictions that survive checking by people using independent methods."
+    ]
+   },
+   {
+    "heading": "Risks of autonomy",
+    "paragraphs": [
+     "Human oversight should match the stakes of the task. Low risk drafting can be automated broadly, while irreversible actions deserve explicit approval and clear audit trails. Uncertainty here is normal rather than a failure: it marks exactly where better instruments, cleaner data, or sharper theory could change the conclusion.",
+     "Agent capability is advancing quickly, but reliability remains uneven. Narrow scope, tested tools, and measurable success criteria separate useful deployments from impressive but fragile demonstrations. Comparisons matter because a single striking example can mislead, while patterns across many cases show which effects are reliable and which are coincidence."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is every chatbot an agent?",
+    "a": "No. Agents additionally plan, use tools, and act across multiple steps toward a goal."
+   },
+   {
+    "q": "Why give agents tools?",
+    "a": "Tools let them search, calculate, run code, or update systems instead of only generating text."
+   },
+   {
+    "q": "What is the main risk?",
+    "a": "Autonomous actions can cause real world harm when goals, permissions, or checks are poorly designed."
+   }
+  ],
+  "keyTakeaways": [
+   "Agents combine models with tools, planning, and feedback.",
+   "Tool access raises both capability and risk.",
+   "Oversight should scale with the stakes."
+  ],
+  "thumbnail": "/thumbnails/ai-agents-explained.svg",
+  "thumbnailAlt": "Brand illustration for AI Agents Explained, glowing orbit and path motif on a dark background"
+ },
+ {
+  "slug": "why-ai-hallucinates",
+  "title": "Why AI Hallucinates",
+  "category": "ai-mysteries",
+  "dek": "AI hallucination is fluent output that is false or unsupported, produced because prediction rewards plausibility rather than verified truth.",
+  "readMins": 3,
+  "sections": [
+   {
+    "heading": "Plausible is not true",
+    "paragraphs": [
+     "A language model predicts likely text, not checked facts. When knowledge is thin, it may fill gaps with wording that fits the style of a correct answer. Researchers test claims like these against observations, simpler explanations, and new data, then revise the account when the evidence points in a different direction.",
+     "Invented citations are a classic example. The model has seen many references, so it can imitate their format while combining authors, titles, and years that never existed together. A careful reading separates what was directly observed from later interpretation, because dramatic retellings often add certainty that the original records do not actually support."
+    ]
+   },
+   {
+    "heading": "Gaps in training data",
+    "paragraphs": [
+     "Training data contains errors, outdated claims, and contradictions. A model can reproduce those problems, especially when a question touches rare or recently changed information. The key question is not whether an explanation sounds impressive, but whether it makes predictions that survive checking by people using independent methods.",
+     "Ambiguous prompts add another source of error. If a question assumes something false, the model may accept the premise and elaborate instead of challenging it directly. Uncertainty here is normal rather than a failure: it marks exactly where better instruments, cleaner data, or sharper theory could change the conclusion."
+    ]
+   },
+   {
+    "heading": "Confident tone, weak grounding",
+    "paragraphs": [
+     "Confidence in tone is learned from human writing, not calibrated certainty. A model can sound equally assured about well established facts and about guesses it constructed moments earlier. Comparisons matter because a single striking example can mislead, while patterns across many cases show which effects are reliable and which are coincidence.",
+     "Sampling settings also matter. More random generation increases variety and creativity, but it can raise the chance of drifting into unsupported or nonsensical claims. Good explanations also state their limits clearly, naming the conditions under which they work, where they break down, and what remains unknown."
+    ]
+   },
+   {
+    "heading": "Reducing the risk",
+    "paragraphs": [
+     "Retrieval systems help by supplying source documents before generation. Grounding answers in retrieved text, with citations users can inspect, reduces but does not eliminate hallucination risk. That is why specialists prefer documented evidence over anecdotes, and why they keep asking what observation would prove a favoured idea wrong.",
+     "For high stakes uses, verification remains non negotiable. Treat model output as a draft to check, especially for medical, legal, financial, or safety related decisions. Progress usually comes in small verified steps: a measurement repeated, a record re-examined, a model improved, and an old assumption quietly retired."
+    ]
+   },
+   {
+    "heading": "What regulators and engineers actually do about it",
+    "paragraphs": [
+     "Hallucination now has an official name in risk guidance. The US National Institute of Standards and Technology, NIST, calls it confabulation in its July 2024 Generative AI Profile: confidently stated but erroneous or false content. NIST lists it among the core risks of generative AI, which tells you this is treated as a system property to manage, not a rare glitch.",
+     "The practical defences stack in layers. Retrieval grounds answers in documents the user can open. Citations must point to real passages, not just look like references. Lower randomness settings reduce drift for factual tasks. Evaluation sets with known answers measure error rates before launch. Human review stays in the loop where a wrong answer costs money, health or legal standing.",
+     "As a reader, use a simple check. Ask for the source, then open it and find the exact claim. If the claim is a number, a date, a quote or a citation, verify it outside the chatbot. Treat fluent confidence as style, not evidence, especially on rare, recent or very specific topics."
+    ],
+    "table": {
+     "caption": "Hallucination defences and their limits",
+     "headers": [
+      "Defence",
+      "How it helps",
+      "Limit"
+     ],
+     "rows": [
+      [
+       "Retrieval from documents",
+       "Answers cite text the model was given",
+       "Retrieved text can be wrong or off topic"
+      ],
+      [
+       "Inspectable citations",
+       "Readers can check each claim",
+       "Citations can be real but not support the claim"
+      ],
+      [
+       "Lower randomness",
+       "Less drift on factual tasks",
+       "Can still repeat learned errors"
+      ],
+      [
+       "Evaluation with known answers",
+       "Measures error rate before launch",
+       "Test questions may miss real user questions"
+      ],
+      [
+       "Human review",
+       "Catches costly errors",
+       "Slow, and reviewers can be fooled by fluency"
+      ]
+     ],
+     "note": "Checked 31 December 2026 against NIST AI 600-1, July 2024. No defence removes confabulation risk completely."
+    }
+   },
+   {
+    "heading": "Where this applies: locality",
+    "paragraphs": [
+     "Risk rules differ by place. The European Union's AI Act, US agency guidance and other national rules set different duties for disclosure, testing and human oversight. If you deploy a chatbot for customers, patients or students, check the AI and consumer rules of the country your users live in."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is hallucination lying?",
+    "a": "No. Lying implies intent; hallucination is false output produced without a belief or intention to deceive."
+   },
+   {
+    "q": "Can retrieval stop it completely?",
+    "a": "No. It reduces risk, but models can still misread or miscombine retrieved sources."
+   },
+   {
+    "q": "How can users protect themselves?",
+    "a": "Ask for sources, verify key claims independently, and be wary of very specific details."
+   },
+   {
+    "q": "What does NIST call AI hallucination?",
+    "a": "Confabulation: confidently stated but erroneous or false content. NIST defined it in its Generative AI Profile, NIST AI 600-1, published in July 2024."
+   },
+   {
+    "q": "Can hallucination be removed completely?",
+    "a": "No known method removes it completely. Retrieval, citations, testing and human review reduce the rate and the damage, which is why high-stakes uses keep a person in charge."
+   }
+  ],
+  "keyTakeaways": [
+   "Prediction optimises plausibility, not verified truth.",
+   "Confident tone is not calibrated certainty.",
+   "Retrieval and human checking reduce risk.",
+   "Confabulation is a managed risk, not a solved bug: ground, cite, test, review."
+  ],
+  "thumbnail": "/thumbnails/why-ai-hallucinates.svg",
+  "thumbnailAlt": "Brand illustration for Why AI Hallucinates, glowing orbit and path motif on a dark background",
+  "sources": [
+   {
+    "label": "NIST AI 600-1, Generative AI Profile, July 2024",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+   }
+  ]
+ }
+]

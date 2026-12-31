@@ -1,0 +1,732 @@
+[
+ {
+  "slug": "solid-state-batteries-why-wait",
+  "title": "Solid-State Batteries: Why the Breakthrough Keeps Slipping",
+  "category": "future-technology",
+  "dek": "Solid-state batteries promise safer, denser electric car packs, but factory yield, cost and interface problems explain why mass production keeps slipping.",
+  "readMins": 6,
+  "sections": [
+   {
+    "heading": "Quick answer: real progress, no mass-market pack yet",
+    "paragraphs": [
+     "Solid-state batteries are real laboratory and pilot-line technology, but they are not yet the standard battery in mass-market electric cars sold in the United Kingdom, the United States, Japan or Australia. The quick answer is that the chemistry works in controlled cells, while cheap, high-yield manufacture at car scale remains hard. Evidence label: Strong for the basic concept, Hypothesis for near-term mass-market timing and shipped performance.",
+     "That distinction matters because headlines often mix three different things: a working prototype, a limited launch in a small number of vehicles, and full-scale mass production. Toyota has targeted commercialisation in 2027 to 2028, followed by full-scale mass production later. Checked against Toyota and Idemitsu material dated 12 October 2023 and reporting dated 22 December 2026, on 31 December 2026. Related context: /articles/quantum-computing-basics/ and /articles/agi-timelines-why-experts-disagree/."
+    ]
+   },
+   {
+    "heading": "What solid-state actually means",
+    "paragraphs": [
+     "A conventional lithium-ion battery moves lithium ions between electrodes through a liquid electrolyte. A solid-state battery replaces that liquid with a solid electrolyte, which may be a sulfide, oxide or polymer material. The solid layer still has to let lithium ions pass quickly, block electrons, stay stable against both electrodes and survive thousands of charge cycles without cracking or losing contact.",
+     "Removing liquid can reduce one fire pathway because there is less flammable solvent to leak or burn. It does not make a battery incapable of failure, and it does not remove the need for cooling, crash protection or careful charge control. Evidence label: Established for the design change. Claims about safety in a finished car still need vehicle-level test data, not only small-cell results. That is also why cell format matters. A thin laboratory layer can behave differently from a large automotive cell that must be sealed, cooled, monitored and repaired through normal service networks in different climates and road conditions."
+    ]
+   },
+   {
+    "heading": "Why car makers want them so badly",
+    "paragraphs": [
+     "The attraction is energy density, meaning more stored energy for a given mass or volume. A denser pack could give longer range in kilometres or miles, a smaller pack for the same range, or more cabin space. Fast charging is another target, because a stable solid electrolyte might tolerate higher charge rates with less risk of lithium metal growth inside the cell.",
+     "Those benefits are targets, not shipped specifications for a mass-market car you can buy today. A laboratory cell can show excellent density while using thick layers, high stack pressure, tiny area or expensive materials that would not work in a family car. Readers should ask whether a figure came from a coin cell, a pouch cell, a prototype pack or a production vehicle."
+    ]
+   },
+   {
+    "heading": "The Toyota and Idemitsu timeline, in plain terms",
+    "paragraphs": [
+     "On 12 October 2023 Toyota and Idemitsu announced cooperation on all-solid-state batteries, linking Toyota vehicle and battery work with Idemitsu experience in sulfide solid electrolytes. Sulfide materials can conduct lithium ions well, which is why they attract attention. The public target discussed since then is commercialisation in 2027 to 2028, with full-scale mass production after that first step.",
+     "A limited first launch would still be important, because it would prove that cells can be built, installed, warranted and serviced outside a laboratory. It would not prove that every model can switch at once, that prices match liquid-electrolyte packs, or that supply can cover millions of cars. Evidence label: Strong for the announced cooperation and target window, Open question for volume, price and final range."
+    ]
+   },
+   {
+    "heading": "The interface problem at the heart of the delay",
+    "paragraphs": [
+     "Liquids flow into tiny gaps and keep contact with electrode surfaces. Solids do not flow, so contact depends on pressure, surface quality and how materials expand and shrink during charging. If microscopic gaps open, resistance rises, capacity falls and local hot spots can form. Cracking can create paths for failure, while repeated cycling can slowly separate layers that looked perfect when first assembled.",
+     "Sulfide electrolytes add another factory problem: sensitivity to moisture. Exposure can degrade the material and create safety and quality concerns, so production may need very dry rooms and tight process control. Those controls cost money and slow throughput. A process that works for hundreds of careful cells can fail economically when a plant must make millions of large cells with very few defects. Dry rooms, specialised handling and slower assembly can also limit how quickly a new plant ramps up, even when the underlying chemistry is sound and the first production vehicles perform well in early customer use."
+    ]
+   },
+   {
+    "heading": "Yield, cost and pressure: the factory test",
+    "paragraphs": [
+     "Battery factories live or die on yield, the share of cells that pass inspection. One defect in a large cell can scrap expensive material and machine time. Solid layers must be thin, even and free of pinholes across large areas, then stacked or wound without damage. Each extra inspection, dry-room requirement or slow pressing step adds cost that a car maker must recover in the vehicle price.",
+     "Stack pressure is a quiet but crucial issue. Some solid-state designs perform best when the cell is squeezed firmly, which is easy in a laboratory fixture and harder inside a light car pack that vibrates, heats, cools and must survive a crash. If the pack needs heavy compression hardware, part of the density advantage disappears. Evidence label: Strong that these are real engineering constraints, Disputed how fast each maker can solve them."
+    ]
+   },
+   {
+    "heading": "A worked example: why density claims need care",
+    "paragraphs": [
+     "Take an illustrative example only, not a real product claim. Suppose a current pack stores 80 kilowatt-hours and a future pack stores 20 percent more energy in the same space. The arithmetic is 80 multiplied by 1.20, which equals 96 kilowatt-hours. If the car used 16 kilowatt-hours per 100 kilometres, range would rise from 500 kilometres to 600 kilometres on those assumed figures.",
+     "That neat result hides the hard questions. Does the 20 percent gain survive pack housing, cooling, compression parts and safety margins? Does it hold after years of fast charging, winter cold and summer heat? Does the cell still meet cost targets at high yield? Until a maker publishes production pack data, treat density and charging numbers as targets to test, not promises to bank on."
+    ],
+    "table": {
+     "caption": "How to read a solid-state claim",
+     "headers": [
+      "Claim type",
+      "What it proves",
+      "What it does not prove"
+     ],
+     "rows": [
+      [
+       "Laboratory cell",
+       "Chemistry can work",
+       "Car cost, life or volume"
+      ],
+      [
+       "Prototype pack",
+       "Integration is possible",
+       "High yield or warranty life"
+      ],
+      [
+       "Limited launch",
+       "Real vehicles can be built",
+       "Mass-market price or supply"
+      ],
+      [
+       "Full-scale production",
+       "Factories can supply at scale",
+       "That every model will use it"
+      ]
+     ],
+     "note": "Use this table before sharing any breakthrough headline. The stage matters as much as the number."
+    }
+   },
+   {
+    "heading": "What to watch before you believe the breakthrough",
+    "paragraphs": [
+     "Watch for four signals: named production volume, pack-level range and charging data, warranty terms, and price compared with a similar liquid-electrolyte car. Independent teardown or regulator test results matter more than a concept-car display. Also watch whether the first vehicles are flagship or limited models, because that can hide high cost while proving reliability in a controlled fleet.",
+     "For buyers in any locality, the practical advice is simple. Do not delay a needed car purchase only because a solid-state model may arrive in a target year, and do not pay a premium for a claim without production specifications. The technology may still become important, but the honest label today is promising and progressing, not finished. Evidence label: Open question on timing at mass scale. A useful test is whether the maker publishes production numbers without qualifiers, names the markets where cars will be sold, and explains service and replacement costs in plain language for owners and insurers."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Are solid-state batteries already in mass-market cars?",
+    "a": "No. They are in development, pilot production and limited plans, but they are not yet the standard pack in mass-market electric cars. A limited launch and full-scale mass production are different milestones."
+   },
+   {
+    "q": "When does Toyota target solid-state commercialisation?",
+    "a": "Toyota has targeted commercialisation in 2027 to 2028, with full-scale mass production after that. A target window is not a guarantee of volume, price or availability in every market."
+   },
+   {
+    "q": "Why are sulfide electrolytes used?",
+    "a": "Sulfide solid electrolytes can conduct lithium ions well. Their weakness is moisture sensitivity, which raises factory control, safety handling and cost challenges during large-scale production."
+   },
+   {
+    "q": "Will solid-state batteries be completely fireproof?",
+    "a": "No battery should be called completely fireproof. Removing liquid electrolyte can reduce one fire pathway, but finished packs still need cooling, crash protection, charge control and vehicle-level safety testing."
+   },
+   {
+    "q": "Why does yield matter so much?",
+    "a": "Yield is the share of cells that pass inspection. Low yield wastes material and machine time, raises cost per good cell and can make a technically working battery too expensive for cars."
+   },
+   {
+    "q": "Should I wait to buy an electric car for solid-state?",
+    "a": "Only if your current car can wait and you accept delay risk. Production range, price, charging and warranty data matter more than a target year in a headline."
+   }
+  ],
+  "keyTakeaways": [
+   "Solid electrolyte replaces liquid, but factory yield and interface contact remain hard.",
+   "Toyota targets 2027 to 2028 commercialisation, then full-scale mass production later.",
+   "Energy density, safety and fast charging are targets until production pack data proves them.",
+   "Judge claims by stage: laboratory cell, prototype, limited launch or full-scale production."
+  ],
+  "thumbnail": "/thumbnails/solid-state-batteries-why-wait.svg",
+  "thumbnailAlt": "Layered solid-state battery cell beside an electric car outline, showing solid electrolyte between electrodes",
+  "sources": [
+   {
+    "label": "Toyota and Idemitsu cooperation, 12 October 2023",
+    "url": "https://global.toyota/en/newsroom/corporate/39865919.html"
+   },
+   {
+    "label": "Electrek report on Toyota 2027 to 2028 target",
+    "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/"
+   }
+  ],
+  "evidenceLabel": "Hypothesis",
+  "publishedAt": "2026-12-31"
+ },
+ {
+  "slug": "somerton-man-dna-identification",
+  "title": "The Somerton Man: A DNA Name, but Not a Solved Death",
+  "category": "investigations",
+  "dek": "DNA research named Carl Charles Webb as the Somerton Man, but police have not verified the identification and his death and the Tamam Shud code remain open.",
+  "readMins": 6,
+  "sections": [
+   {
+    "heading": "Quick answer: a proposed name, not a closed case",
+    "paragraphs": [
+     "The Somerton Man case is closer to an answer than it was for decades, but it is not solved. In July 2022 researchers using genetic genealogy named Carl Charles Webb, born in 1905 in Melbourne, as the man found dead at Somerton Park beach in Adelaide, South Australia. South Australia Police have not verified that identification, so the name should be reported as a strong research claim, not an official finding.",
+     "Evidence label: Disputed for the identification until official verification, and Open question for cause of death and the meaning of the code. This article serves readers in Australia first, with dates and places in local form, while explaining the case for a global audience. Checked against the sources listed below on 31 December 2026. Related cases: /articles/dyatlov-pass-what-happened/ and /articles/mary-celeste-empty-ship/."
+    ]
+   },
+   {
+    "heading": "The morning on Somerton Park beach",
+    "paragraphs": [
+     "On 1 December 1948 a man was found dead on Somerton Park beach in Adelaide, South Australia. He was well dressed, carried no clear identification and was not quickly claimed by family or friends. In a country where a missing person might be reported through local police, newspapers and community networks, the silence around him became part of the mystery from the start.",
+     "Investigators faced a body, a suitcase and a set of clues that pointed in several directions without settling the basic question of who he was. That missing identity made every later theory harder to test. If police cannot name a person, they cannot easily trace movements, relationships, medical history, work records or reasons for travel. The case therefore became famous as both a death investigation and an identity puzzle. Newspaper appeals and police checks failed to produce a firm name, which is unusual enough to keep public interest alive across generations of Australian readers, historians and forensic specialists."
+    ]
+   },
+   {
+    "heading": "Tamam Shud, the Rubaiyat and the code",
+    "paragraphs": [
+     "A scrap of paper in the man pocket bore the words Tamam Shud, a phrase linked to the Rubaiyat of Omar Khayyam and often explained as meaning finished or ended. Police later connected the scrap to a copy of the Rubaiyat. Inside that book were markings that looked like a code, plus a telephone number that led investigators to a woman known in reports as Jessica Thomson.",
+     "The code has attracted decades of attempts, from simple letter patterns to elaborate spy theories. No accepted decoding has explained the death. Evidence label: Established that the scrap, book link and number were part of the investigation. Unverified for claims that the code contains a proven message, a confession or evidence of espionage. A short string of letters can fit many patterns by chance."
+    ]
+   },
+   {
+    "heading": "Suitcase, Keane clothing and Jessica Thomson",
+    "paragraphs": [
+     "A suitcase linked to the man contained clothing and personal items, including garments with the name Keane. That name did not simply identify him, because clothing can be bought second-hand, borrowed, altered or marked for laundry. Investigators also followed the telephone number to Jessica Thomson, who lived near Somerton and whose connection to the man has been debated ever since.",
+     "Thomson denied knowing him, according to the historical record summarised in the sources. Later writers have questioned how much she knew, but suspicion is not proof. A responsible account separates three things: the number was in the book, Thomson was contacted, and her full knowledge remains uncertain. Evidence label: Strong for the investigative trail, Disputed for interpretations built on her reactions or later family claims. That uncertainty cuts both ways. It leaves room for a hidden relationship, but it also leaves room for an ordinary explanation that records no longer preserve, such as a wrong number, a borrowed book or a chance connection."
+    ]
+   },
+   {
+    "heading": "Poison suspected, none proven",
+    "paragraphs": [
+     "The post-mortem raised suspicion of poison because the man appeared to have died without a clear natural cause that satisfied investigators. Yet no poison was found that could prove the theory. That gap is central to the case. A suspected poisoning is not the same as a demonstrated poisoning, especially with 1948 testing limits and the condition of samples by the time detailed work was done.",
+     "Modern readers sometimes assume that if a cause was not found, a secret method must have been used. That leap is unsafe. Some substances degrade, some tests miss what they are not designed to detect, and some deaths leave few signs. Evidence label: Open question. Without a verified identity, reliable toxicology and a clear timeline, the manner and cause of death cannot be stated as fact."
+    ]
+   },
+   {
+    "heading": "How hair in a plaster bust led to Carl Charles Webb",
+    "paragraphs": [
+     "The breakthrough claim came from hair preserved in a plaster bust made after the man death. Professor Derek Abbott and genealogist Colleen Fitzpatrick announced on 26 July 2022 that genetic genealogy from that hair pointed to Carl Charles Webb. He was described as born in 1905 in Melbourne and working as an electrical engineer, a plausible adult age and background for the man found in 1948.",
+     "Genetic genealogy works by matching DNA segments with relatives in databases, then building family trees to narrow the identity. It can be powerful, but it depends on sample quality, database coverage, correct records and careful exclusion of close alternatives. Evidence label: Strong research claim, not yet official verification. That is why careful reports say researchers named Webb, rather than police confirmed Webb."
+    ]
+   },
+   {
+    "heading": "Why police verification still matters",
+    "paragraphs": [
+     "South Australia Police have not verified the Webb identification in the sources checked for this article. Official verification would matter because it could connect the name to records, family notification, coronial files and any lawful exhumation or further testing. It would also give journalists and historians a firm base for checking Webb movements, relationships and possible reasons for being in Adelaide.",
+     "An illustrative worked example shows why one match is not the whole case. If a family tree produced 4 plausible male relatives and records excluded 3 by age, place or death date, 1 candidate would remain. That arithmetic, 4 minus 3 equals 1, is only as good as the records used for exclusion. It is illustrative, not a claim about the actual number of candidates in the Webb research."
+    ],
+    "table": {
+     "caption": "Somerton Man: known, claimed and open",
+     "headers": [
+      "Item",
+      "Status",
+      "Why it matters"
+     ],
+     "rows": [
+      [
+       "Found 1 Dec 1948, Somerton Park",
+       "Established",
+       "Fixes time and place"
+      ],
+      [
+       "Tamam Shud scrap and Rubaiyat link",
+       "Established",
+       "Connects book, code and number"
+      ],
+      [
+       "Jessica Thomson number",
+       "Strong trail, disputed meaning",
+       "Does not prove relationship"
+      ],
+      [
+       "Poison",
+       "Suspected, none found",
+       "Cause of death remains open"
+      ],
+      [
+       "Carl Charles Webb name",
+       "Research claim, not police verified",
+       "Identity needs official confirmation"
+      ]
+     ],
+     "note": "The table separates the investigation trail from later interpretation. That separation is the core of honest reporting on this case."
+    }
+   },
+   {
+    "heading": "What would solve the case now",
+    "paragraphs": [
+     "Three separate answers are still needed. First, official confirmation of identity, ideally with transparent DNA and record evidence. Second, a credible cause and manner of death, which may be impossible if samples and records no longer exist. Third, an explanation for the code and the Thomson connection that fits documents rather than filling gaps with spy fiction or romance.",
+     "Until then, the fairest summary is narrow. A man died at Somerton Park beach on 1 December 1948, leaving a Tamam Shud scrap, a Rubaiyat link, a suitcase, Keane clothing and a telephone number. In 2022 researchers named Carl Charles Webb through genetic genealogy. Police verification, cause of death and code meaning remain open. Evidence label: Disputed identification, Open question death. Family evidence, if relatives can be found and agree to testing, could strengthen or weaken the Webb claim. Any such step should be handled with consent and privacy, because a famous case still concerns real descendants."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Who was the Somerton Man?",
+    "a": "Researchers named Carl Charles Webb in July 2022 using genetic genealogy from hair in a plaster bust. South Australia Police have not verified that identification in the sources checked."
+   },
+   {
+    "q": "When and where was he found?",
+    "a": "He was found dead on 1 December 1948 at Somerton Park beach in Adelaide, South Australia. His identity was not established at the time."
+   },
+   {
+    "q": "What does Tamam Shud mean?",
+    "a": "Tamam Shud is linked to the Rubaiyat of Omar Khayyam and is often explained as finished or ended. The scrap was found in the man pocket."
+   },
+   {
+    "q": "Was he poisoned?",
+    "a": "Poison was suspected after the post-mortem, but no poison was found to prove it. Cause and manner of death remain open questions."
+   },
+   {
+    "q": "Who was Jessica Thomson in the case?",
+    "a": "Her telephone number was linked to the Rubaiyat copy. She was contacted by investigators and denied knowing the man, while later interpretations of her knowledge remain disputed."
+   },
+   {
+    "q": "Has the code been solved?",
+    "a": "No accepted solution has explained the code or the death. Many proposed decodings exist, but none has the documentary support needed to close that part of the case."
+   }
+  ],
+  "keyTakeaways": [
+   "Researchers named Carl Charles Webb in 2022, but police have not verified the identification.",
+   "The Tamam Shud scrap, Rubaiyat, suitcase and Thomson number are trail points, not a solution.",
+   "Poison was suspected in 1948, yet none was found to prove cause of death.",
+   "Identity, death cause and code meaning are three separate questions."
+  ],
+  "thumbnail": "/thumbnails/somerton-man-dna-identification.svg",
+  "thumbnailAlt": "Quiet Adelaide beach at dawn with a plaster bust silhouette and a small paper scrap marked Tamam Shud",
+  "sources": [
+   {
+    "label": "Somerton Man overview",
+    "url": "https://en.wikipedia.org/wiki/Somerton_Man"
+   },
+   {
+    "label": "Forensic Magazine genealogy report",
+    "url": "https://www.forensicmag.com/588530-Genealogy-ID-s-The-Somerton-Man-Australia-s-Most-Famous-Forensic-Case/"
+   }
+  ],
+  "evidenceLabel": "Disputed",
+  "publishedAt": "2026-12-31"
+ },
+ {
+  "slug": "k2-18b-signs-of-life-evidence",
+  "title": "K2-18b: Did Webb Really Find a Sign of Life?",
+  "category": "discoveries",
+  "dek": "K2-18b has methane and carbon dioxide, but claims for dimethyl sulfide remain disputed after independent reanalyses found the signal too weak to call life.",
+  "readMins": 6,
+  "sections": [
+   {
+    "heading": "Quick answer: interesting planet, unproven biosignature",
+    "paragraphs": [
+     "No, the James Webb Space Telescope has not proven life on K2-18b. The planet is a sub-Neptune about 124 light-years away, orbiting a red dwarf star in Leo, and its atmosphere shows methane and carbon dioxide. A possible hint of dimethyl sulfide, often shortened to DMS, became famous because DMS on Earth is linked to marine life. Independent reanalyses in 2025 found that hint too weak to support a discovery claim.",
+     "Evidence label: Disputed for DMS and any sign of life, Strong for methane and carbon dioxide detections reported in 2023. This is a global science story, so distances are given in light-years and significance in sigma, the unit astronomers use for signal strength. Checked against the sources below on 31 December 2026. Related reading: /articles/the-fermi-paradox/ and /articles/desi-dark-energy-changing/."
+    ]
+   },
+   {
+    "heading": "What kind of world is K2-18b",
+    "paragraphs": [
+     "K2-18b is larger than Earth and smaller than Neptune, so astronomers call it a sub-Neptune. It orbits in a zone where liquid water might be possible under some atmosphere models, but that does not mean oceans have been seen. No telescope has imaged its surface. Everything known comes from starlight filtered through its atmosphere during transits, plus mass and radius estimates from other observations.",
+     "Two broad pictures compete. In a hycean picture, K2-18b could have a hydrogen-rich atmosphere above a water ocean. In a mini-Neptune picture, it could be a gas-rich world with no habitable surface in the Earth sense. Evidence label: Hypothesis for both pictures. The same spectrum can fit different interiors when clouds, temperature structure and chemical assumptions change. The distance also means no probe can visit and no sample can be returned. Remote sensing is the only tool, so statistical discipline matters even more than it does for a planet in our own solar system."
+    ]
+   },
+   {
+    "heading": "The 2023 result that started the excitement",
+    "paragraphs": [
+     "In 2023 Webb observations were reported to show methane and carbon dioxide in the atmosphere of K2-18b. That mattered because carbon-bearing gases help constrain chemistry on a temperate sub-Neptune. The same work mentioned a weak hint of DMS, but a hint is not a detection. Careful readers should keep those levels separate: methane and carbon dioxide were the firmer result, DMS was the tantalising extra.",
+     "Media coverage often compressed that distinction into a headline about possible life. The scientific problem is that a faint feature in a spectrum can come from noise, instrument behaviour, data processing choices or a different molecule with overlapping absorption. Evidence label: Strong for the reported carbon gases, Unverified for the early DMS hint. More transits and independent pipelines were needed before any biosignature language could harden."
+    ]
+   },
+   {
+    "heading": "April 2025: DMS and DMDS at about 3 sigma",
+    "paragraphs": [
+     "In April 2025 Madhusudhan and colleagues reported evidence for DMS and dimethyl disulfide, or DMDS, using Webb MIRI observations, at about 3 sigma significance. In plain terms, 3 sigma means the signal stood out from noise at a level that is interesting but far from the 5 sigma standard normally required for a discovery claim in astronomy and particle physics.",
+     "That gap is not a technicality. At 3 sigma, false alarms are common enough that scientists demand replication, different instruments or much more data. The claim also depended on model choices about clouds, temperature and which molecules were included. Evidence label: Disputed. A 3 sigma biosignature candidate can justify more observing time, but it cannot justify saying life has been found. That caution was present in the science, even when some headlines were bolder. The gap between a candidate feature and a confirmed molecule is where most exoplanet biosignature disputes now live."
+    ]
+   },
+   {
+    "heading": "Why independent reanalyses weakened the claim",
+    "paragraphs": [
+     "Independent reanalyses during 2025 found insufficient evidence for a significant DMS detection. A November 2025 Astronomical Journal paper by Stevenson and colleagues highlighted red noise, meaning correlated noise that can mimic or inflate a faint signal if treated as independent random scatter. When noise is correlated, simple significance estimates can look stronger than the data truly support.",
+     "This is how science is meant to work. A team reports a candidate, other teams test the data with different assumptions, and the claim either survives or fades. Evidence label: Strong that the DMS claim is not settled, Disputed whether any real DMS feature is present at all. The planet remains worth studying, but the biosignature headline ran ahead of the evidence."
+    ]
+   },
+   {
+    "heading": "A worked example: 3 sigma versus 5 sigma",
+    "paragraphs": [
+     "Use an illustrative example to feel the gap. If a fair coin process produced a fluke about 1 time in 370 at a 3 sigma level, then 370 similar tests would expect about 1 fluke. At 5 sigma, the fluke rate is roughly 1 in 3.5 million, so 370 tests would expect far less than 1 fluke. These figures are illustrative approximations, not a direct probability for K2-18b.",
+     "The lesson is that sigma is not a score out of five. Moving from 3 to 5 is a huge jump in confidence, especially when many molecules, models and planets are being searched. Astronomers also worry about look-elsewhere effects: the more places you search for a rare signal, the more chances noise has to produce something that looks special in one place. Red noise is especially tricky because it can create smooth bumps that look like absorption features. Treating every data point as independent can therefore overstate confidence in exactly the faint features scientists most want to believe."
+    ]
+   },
+   {
+    "heading": "DMS is not unique proof of life",
+    "paragraphs": [
+     "On Earth DMS is produced by marine life, which is why it attracts biosignature interest. But DMS has also been reported in comet material, showing that non-biological chemistry can produce or preserve it in at least some settings. That does not prove K2-18b DMS, if real, is abiotic. It does prove that detecting DMS alone would not be unique proof of life without context.",
+     "A convincing biosignature case would need several lines of evidence together: repeated detection, abundance too high for plausible abiotic routes, a habitable environment, and chemistry that fits biology better than geology or photochemistry. Evidence label: Established that context matters, Open question for K2-18b. One faint molecule feature cannot carry the weight of the first confirmed alien life claim."
+    ],
+    "table": {
+     "caption": "K2-18b evidence at a glance",
+     "headers": [
+      "Claim",
+      "Evidence label",
+      "Plain meaning"
+     ],
+     "rows": [
+      [
+       "Methane and carbon dioxide",
+       "Strong",
+       "Reported in 2023 Webb data"
+      ],
+      [
+       "DMS hint in 2023",
+       "Unverified",
+       "Weak feature needing more data"
+      ],
+      [
+       "DMS and DMDS April 2025",
+       "Disputed",
+       "About 3 sigma, below discovery standard"
+      ],
+      [
+       "Independent reanalyses 2025",
+       "Strong challenge",
+       "Insufficient evidence, red noise concern"
+      ],
+      [
+       "Hycean ocean world",
+       "Hypothesis",
+       "One model, not an observed surface"
+      ]
+     ],
+     "note": "Read the middle column first. It stops a candidate signal being sold as a confirmed discovery."
+    }
+   },
+   {
+    "heading": "What would change the verdict",
+    "paragraphs": [
+     "The verdict would change with more transits, consistent results across instruments and pipelines, significance approaching discovery standards, and abiotic explanations tested rather than waved away. A second molecule pattern that fits a living ocean, plus tighter constraints on temperature and clouds, would also help. Until then, K2-18b is best described as a fascinating sub-Neptune with disputed biosignature claims.",
+     "For readers everywhere, the honest headline is less dramatic and more interesting: Webb can probe atmospheres 124 light-years away, but faint signals demand patience. K2-18b may host conditions worth exploring, yet life there is unproven. Evidence label: Disputed. The next dataset, not the loudest headline, should decide whether DMS returns as a serious candidate or fades into noise. Future claims should also state in advance which molecules, models and significance thresholds will count as success. Clear rules set before looking at new data reduce the temptation to move the goalposts after a tempting signal appears."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Did Webb find life on K2-18b?",
+    "a": "No. Webb data show methane and carbon dioxide, while DMS claims remain disputed. A possible biosignature candidate is not proof of life."
+   },
+   {
+    "q": "What is DMS and why does it matter?",
+    "a": "DMS is dimethyl sulfide. On Earth it is linked to marine life, so astronomers treat it as a possible biosignature, but it has also been reported in comet material."
+   },
+   {
+    "q": "How strong was the April 2025 claim?",
+    "a": "Madhusudhan and colleagues reported DMS and DMDS at about 3 sigma with MIRI. That is below the 5 sigma discovery standard used for strong claims."
+   },
+   {
+    "q": "What did independent reanalyses find?",
+    "a": "Reanalyses in 2025 found insufficient or no significant evidence. Stevenson and colleagues highlighted red noise, which can inflate faint signal significance if mishandled."
+   },
+   {
+    "q": "Is K2-18b an ocean world?",
+    "a": "It might be a hycean world in one model, or a mini-Neptune in another. No surface or ocean has been directly observed."
+   },
+   {
+    "q": "How far away is K2-18b?",
+    "a": "K2-18b is about 124 light-years away and orbits a red dwarf star in the constellation Leo. Its atmosphere is studied through transit spectroscopy."
+   }
+  ],
+  "keyTakeaways": [
+   "Methane and carbon dioxide are firmer than the disputed DMS signal.",
+   "About 3 sigma is interesting, but 5 sigma is the usual discovery standard.",
+   "Independent 2025 reanalyses found insufficient evidence and raised red noise concerns.",
+   "DMS alone would not prove life, because context and abiotic routes matter."
+  ],
+  "thumbnail": "/thumbnails/k2-18b-signs-of-life-evidence.svg",
+  "thumbnailAlt": "Sub-Neptune exoplanet K2-18b transiting a red dwarf star, with a faint spectrum line below",
+  "sources": [
+   {
+    "label": "Astronomical Journal reanalysis, Stevenson et al.",
+    "url": "https://iopscience.iop.org/article/10.3847/1538-3881/ae0338/pdf"
+   },
+   {
+    "label": "K2-18b biosignature claim summary",
+    "url": "https://anomalyregistry.com/case/ar-0540/the-k2-18b-biosignature-claim/"
+   }
+  ],
+  "evidenceLabel": "Disputed",
+  "publishedAt": "2026-12-31"
+ },
+ {
+  "slug": "embeddings-explained-simply",
+  "title": "Embeddings Explained Simply: Meaning Turned Into Numbers",
+  "category": "explain",
+  "dek": "Embeddings turn words, sentences and documents into lists of numbers, so software can measure meaning, search by idea and retrieve passages for AI answers.",
+  "readMins": 6,
+  "sections": [
+   {
+    "heading": "Quick answer: meaning as coordinates",
+    "paragraphs": [
+     "An embedding is a list of numbers, called a vector, that represents the meaning of a word, sentence, image or document. Items with similar meaning get vectors that sit close together, while unrelated items sit farther apart. That simple idea powers semantic search, recommendation, clustering and retrieval for AI assistants used by readers in the United Kingdom, the United States and worldwide.",
+     "Evidence label: Established for the basic method. An embedding does not store a dictionary definition, and it does not understand in a human sense. It captures patterns from training data in a form computers can compare quickly. Checked against the sources below on 31 December 2026. Related explainers: /articles/rag-explained-simply/ and /articles/transformers-explained-simply/."
+    ]
+   },
+   {
+    "heading": "A vector is just a list of numbers",
+    "paragraphs": [
+     "If a map pin needs two numbers, latitude and longitude, an embedding may need hundreds or thousands of numbers. Each number is one dimension, and together they place the item in a high-dimensional space. Humans cannot picture 1,536 dimensions, but the maths still works: compare positions, measure distance or angle, and rank which items are nearest.",
+     "The dimensions rarely have clean labels such as royal, animal or financial. Meaning is spread across many numbers, learned from context. That is why embeddings are powerful and also hard to inspect. You can test what a model retrieves, measure errors and compare systems, but you cannot simply read dimension 42 and expect a plain English label. A useful mental picture is a library where books are shelved by topic rather than title. Two books about coastal erosion may sit near each other even if their titles share no words, because their subject matter is close."
+    ]
+   },
+   {
+    "heading": "Cosine similarity: closeness by angle",
+    "paragraphs": [
+     "A common comparison is cosine similarity, which measures the angle between two vectors. Scores run from minus 1 to 1. A score near 1 means the vectors point in a very similar direction, near 0 means little linear relation, and near minus 1 means opposite direction. Search systems often rank results by this score or a related distance measure.",
+     "Worked example, illustrative only: if a query vector scores 0.82 against a passage about resetting a password and 0.31 against a passage about office opening hours, the password passage ranks first. The arithmetic is only a ranking rule, 0.82 is greater than 0.31. It does not prove the top passage is correct, current or safe to follow without checking the source. Normalisation often matters too. Many systems scale vectors so that direction carries the comparison, which reduces the effect of document length. A short note and a long report on the same topic can then be compared more fairly, although length and detail still affect quality."
+    ]
+   },
+   {
+    "heading": "The famous word2vec illustration",
+    "paragraphs": [
+     "Word2vec, introduced in 2013, made embeddings famous with an illustration often written as king minus man plus woman is approximately queen. The point is that relationships can appear as directions in vector space. Royalty, gender and other patterns may be captured because words appear in similar contexts across large text collections.",
+     "Treat that example as an illustration, not a law of language. Results depend on training data, vocabulary and the exact words chosen. It can also reveal bias: if text links jobs, names or groups in unfair ways, embeddings may carry those associations into search and ranking. Evidence label: Established that bias can be inherited, Disputed how best to measure and remove it in each product."
+    ]
+   },
+   {
+    "heading": "Semantic search: finding ideas, not only keywords",
+    "paragraphs": [
+     "Keyword search looks for exact words. Semantic search embeds the query and each document, then finds documents whose vectors are close, even when wording differs. A search for how to fix a leaking tap might retrieve a page about repairing a dripping faucet, which helps across British and American English. That locality of language matters for spelling, units and everyday terms.",
+     "The gain comes with risk. A close vector can still be the wrong document if it discusses a similar topic for a different country, product version or date. Good systems combine embeddings with keyword filters, metadata, freshness rules and human review for high-stakes content. Similarity is a clue for retrieval, not a certificate of truth. Modern embedding models usually represent whole sentences or passages, not single words alone. Context helps separate bank as a river edge from bank as a financial institution, and it helps capture phrases whose meaning is more than the sum of separate words."
+    ]
+   },
+   {
+    "heading": "Embeddings inside RAG and AI assistants",
+    "paragraphs": [
+     "Retrieval-augmented generation, or RAG, uses embeddings to find passages before an AI model writes an answer. Documents are split into chunks, each chunk is embedded and stored, and a user question is embedded at search time. The nearest chunks are passed to the model as context, ideally with citations so readers can check the original source.",
+     "RAG quality depends on chunk size, embedding model, ranking and source quality. If retrieval brings the wrong passage, the answer can sound fluent while resting on weak evidence. If the right passage is missing, the model may fill gaps. Evidence label: Strong that embeddings improve retrieval in many settings, Open question for any single deployment until it is tested on real queries."
+    ]
+   },
+   {
+    "heading": "Vector databases and approximate nearest neighbours",
+    "paragraphs": [
+     "Storing millions of vectors and comparing a query with every one can be slow. Vector databases use approximate nearest neighbour methods, often shortened to ANN, to find close vectors faster with a small trade-off in exactness. HNSW, a graph-based method, is widely used because it can search large collections quickly while keeping recall high when tuned well.",
+     "Approximate means the system may miss a true nearest neighbour now and then. For a help centre that may be acceptable, while legal, medical or safety search needs stricter testing. Engineers tune index settings, vector size and filtering to balance speed, memory, cost and recall. Evidence label: Established for ANN and HNSW as standard tools, with performance depending on data and settings. Filters remain essential in real products. Date, language, country, product version and permission rules should narrow the search before or alongside vector ranking, so a close match from the wrong place does not outrank the correct local answer."
+    ],
+    "table": {
+     "caption": "Where embeddings are used",
+     "headers": [
+      "Use",
+      "Input embedded",
+      "What closeness means"
+     ],
+     "rows": [
+      [
+       "Semantic search",
+       "Query and documents",
+       "Similar topic or intent"
+      ],
+      [
+       "RAG retrieval",
+       "Question and chunks",
+       "Passage may answer the question"
+      ],
+      [
+       "Recommendations",
+       "Items and user history",
+       "Similar taste or content"
+      ],
+      [
+       "Clustering",
+       "Documents or tickets",
+       "Items may belong in one group"
+      ],
+      [
+       "Deduplication",
+       "Records or posts",
+       "Possible near-duplicate content"
+      ]
+     ],
+     "note": "Closeness always needs a task-specific check. Similar vectors are useful evidence, not final proof."
+    }
+   },
+   {
+    "heading": "Limits every reader should know",
+    "paragraphs": [
+     "Embeddings can miss negation, numbers, dates and fine legal distinctions. The sentences the drug is approved and the drug is not approved are close in topic but opposite in meaning. A system that retrieves both must let the answer step read carefully and cite the right one. Multilingual embeddings can help across languages, yet quality varies by language and domain.",
+     "Privacy also matters. An embedding is derived from data and may reveal information about the source, especially if an attacker can query the system many times. Treat stored vectors as sensitive when the source text is sensitive. The plain summary is that embeddings turn meaning into geometry, and geometry is excellent for finding candidates, while judgement still needs sources, tests and context. Evaluation should use real user questions, including misspellings, mixed language and ambiguous wording. A model that shines on clean benchmark text may struggle with support tickets, legal clauses or regional terms unless those cases are tested directly."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is an embedding in simple words?",
+    "a": "An embedding is a list of numbers that represents meaning. Similar words, sentences or documents get lists that sit close together, so software can compare them."
+   },
+   {
+    "q": "What does cosine similarity measure?",
+    "a": "Cosine similarity measures the angle between two vectors. Scores run from minus 1 to 1, with scores near 1 showing very similar direction."
+   },
+   {
+    "q": "Why do embeddings have so many dimensions?",
+    "a": "Hundreds or thousands of dimensions let a model encode many shades of context. The dimensions rarely have simple labels, because meaning is spread across the whole vector."
+   },
+   {
+    "q": "What is the king and queen example?",
+    "a": "Word2vec illustrated that king minus man plus woman is approximately queen. It shows relationships as directions, but it is an illustration, not a perfect rule."
+   },
+   {
+    "q": "How do embeddings help RAG?",
+    "a": "RAG embeds document chunks and the user question, retrieves the nearest chunks, then gives them to a model as context for an answer with sources."
+   },
+   {
+    "q": "Can embeddings be biased?",
+    "a": "Yes. Embeddings learn from data, so unfair associations in text can carry into search, ranking and recommendations unless systems test and correct for them."
+   }
+  ],
+  "keyTakeaways": [
+   "An embedding is a vector, a list of numbers representing meaning.",
+   "Cosine similarity near 1 means vectors point in a very similar direction.",
+   "Embeddings power semantic search, RAG retrieval and vector database lookup.",
+   "Similarity finds candidates, but sources and testing decide correctness."
+  ],
+  "thumbnail": "/thumbnails/embeddings-explained-simply.svg",
+  "thumbnailAlt": "Words turning into glowing number vectors, with similar meanings clustered close together",
+  "sources": [
+   {
+    "label": "Embeddings explainer",
+    "url": "https://basicsof.ai/article/embeddings"
+   },
+   {
+    "label": "What are embeddings",
+    "url": "https://tensorcore.si/what-are-embeddings/"
+   }
+  ],
+  "evidenceLabel": "Established",
+  "publishedAt": "2026-12-31"
+ },
+ {
+  "slug": "preprint-vs-peer-reviewed",
+  "title": "Preprint or Peer Reviewed? How to Judge a Research Claim",
+  "category": "research-library",
+  "dek": "A preprint is public before formal peer review, while a peer-reviewed paper has passed expert checks. Neither label alone proves a claim is true.",
+  "readMins": 6,
+  "sections": [
+   {
+    "heading": "Quick answer: speed versus formal checking",
+    "paragraphs": [
+     "A preprint is a research manuscript made public before formal peer review, while a peer-reviewed paper has been assessed by editors and expert reviewers before journal publication. Preprints are faster and open to scrutiny. Peer review adds a structured check, but it is not a guarantee of truth. For readers in the United Kingdom, the United States and worldwide, the label is only the first clue.",
+     "Evidence label: Established for the definitions, Strong that both routes can publish useful work and both can contain errors. Judge the claim by methods, data, version history, conflicts and replication, not by a badge alone. Checked against the sources below on 31 December 2026. Related reading: /articles/semantic-collapse-ai-models/ and /research-library/."
+    ]
+   },
+   {
+    "heading": "What a preprint server does",
+    "paragraphs": [
+     "Preprint servers let researchers share manuscripts quickly, claim priority and invite comment before journal decisions. arXiv began in 1991 and became central in physics and related fields. bioRxiv launched in 2013 for biology, and medRxiv followed in 2019 for health research. Each server has its own scope, screening rules and reader warnings about unreviewed work.",
+     "Screening is not peer review. A server may check that a submission is scholarly, within scope, not obviously harmful and formatted as a manuscript. That basic gate does not test every statistic, image, method or conclusion. Evidence label: Established. When a headline cites a preprint, the honest wording is researchers posted a manuscript, not scientists proved a result. The distinction is about process, not intelligence or honesty. Excellent researchers post preprints, weak papers sometimes pass review, and strong journal articles can later be corrected when better data arrive."
+    ]
+   },
+   {
+    "heading": "What peer review adds",
+    "paragraphs": [
+     "In journal peer review, an editor screens the paper, then usually sends it to two or three expert reviewers. Reviewers question methods, statistics, interpretation, missing controls and whether conclusions match data. Authors may revise, add analyses or narrow claims. The process often takes months, and it can improve clarity even when it does not change the main finding.",
+     "Peer review also has limits. Reviewers rarely repeat the experiment, may miss fraud or subtle errors, and can disagree with each other. Journals vary in rigour, and retractions happen when serious problems emerge after publication. Evidence label: Strong that peer review catches many problems, Established that it cannot certify every claim as true. Readers should also note licence and data availability. A manuscript that shares data, code and detailed methods lets other specialists check the work quickly, which can raise confidence before formal review is complete."
+    ]
+   },
+   {
+    "heading": "Why preprints became so visible",
+    "paragraphs": [
+     "Preprints spread because journal timelines can be slow, while other researchers, clinicians, journalists and policy teams may need early sight of data. During fast-moving health or technology events, waiting months can leave a vacuum filled by rumour. A public manuscript lets specialists inspect methods and attempt replication sooner, provided readers understand its provisional status.",
+     "The same speed creates risk. A striking preprint can travel through social media before experts find a flaw, and later corrections rarely travel as far. Version history matters: authors may update figures, sample sizes or conclusions after feedback. Always check the date and version you are reading, and look for a later journal version or correction notice before sharing a claim. Reviewer comments are usually private, so readers cannot see every concern that was raised or resolved. Open review models try to change that, but practice varies widely by journal, field and publisher."
+    ]
+   },
+   {
+    "heading": "A worked example: reading a health claim",
+    "paragraphs": [
+     "Take an illustrative example only. A preprint reports that a treatment helped 18 of 20 patients, which is 90 percent, while a later peer-reviewed trial reports benefit in 180 of 300 patients, which is 60 percent. The arithmetic is 18 divided by 20 equals 0.90, and 180 divided by 300 equals 0.60. The larger study gives a steadier estimate, though design still matters.",
+     "Small samples can swing wildly when a few outcomes change. That is why sample size, control groups, randomisation, blinding and pre-registered outcomes matter more than a dramatic percentage. Evidence label: Established for the statistical caution. A preprint with a tiny sample should start a question, not settle medical, financial or policy advice for any locality."
+    ]
+   },
+   {
+    "heading": "How to judge either kind of paper",
+    "paragraphs": [
+     "Start with the question and population. Who or what was studied, in which country or setting, and does that match the claim being shared? Then read methods before conclusions: sample size, controls, measurement quality, missing data and whether the analysis was planned in advance. Look for funding and conflicts of interest, because incentives can shape design and reporting.",
+     "Next, search for replication, corrections, comments and later versions. One study is a data point, especially if it is small or surprising. Strong claims need independent groups finding similar results with sound methods. Evidence label: Strong. If a paper will not share enough method detail to judge it, lower your confidence even if the journal name sounds impressive. Conflicts deserve the same calm check. Funding by an interested company does not prove bias, and academic funding does not prove purity. Disclosure lets readers judge whether design choices, endpoints and reporting align with the funder interest."
+    ],
+    "table": {
+     "caption": "Preprint versus peer reviewed",
+     "headers": [
+      "Feature",
+      "Preprint",
+      "Peer reviewed"
+     ],
+     "rows": [
+      [
+       "Public timing",
+       "Before formal review",
+       "After journal review process"
+      ],
+      [
+       "Screening",
+       "Basic server checks",
+       "Editor plus expert reviewers"
+      ],
+      [
+       "Speed",
+       "Days to weeks in many cases",
+       "Often months"
+      ],
+      [
+       "Version changes",
+       "Authors may post updates",
+       "Corrections or retractions if needed"
+      ],
+      [
+       "Trust rule",
+       "Provisional until checked",
+       "Checked, but not guaranteed"
+      ]
+     ],
+     "note": "Use the table as a first filter, then inspect methods, data and replication for the actual claim."
+    }
+   },
+   {
+    "heading": "Red flags in headlines and social posts",
+    "paragraphs": [
+     "Be wary when a post says a study proves something but links only to a press release, a conference abstract or an old preprint version. Check whether the headline population matches the study, whether relative risk is presented without absolute risk, and whether animal or cell results are being sold as human outcomes. Extraordinary claims need stronger evidence than routine ones.",
+     "Also check dates. A preprint from an early outbreak, a market shock or a new AI model may be outdated within weeks. Authors may have revised the analysis, a journal may have rejected or accepted it, or other teams may have failed to replicate it. Evidence label: Established that version and correction checks are basic research literacy, not optional extras."
+    ]
+   },
+   {
+    "heading": "The balanced rule to remember",
+    "paragraphs": [
+     "Use preprints for early warning and open scrutiny, and peer-reviewed papers for a stronger initial filter. Then keep going: methods, sample, conflicts, replication and corrections decide how much weight a claim deserves. A careful preprint from a transparent team can be more useful than a weak peer-reviewed paper, while a rigorous journal article usually deserves more confidence than an untested manuscript.",
+     "For everyday decisions, match caution to stakes. A new exoplanet signal can wait for more data, while health, money and safety claims need professional guidance and replicated evidence. The plain rule is simple: preprint means public early, peer reviewed means formally checked, and neither word means certainly true. Evidence label: Established, with judgement still required. Keeping a small checklist helps: version, date, sample, control, conflicts, replication and correction status. Seven checks take minutes and prevent most avoidable sharing mistakes, especially when a claim is surprising or emotionally charged."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is a preprint peer reviewed?",
+    "a": "No. A preprint is posted publicly before formal peer review. Server screening checks basic suitability, but it does not replace expert review of methods and conclusions."
+   },
+   {
+    "q": "When did major preprint servers start?",
+    "a": "arXiv began in 1991, bioRxiv in 2013 and medRxiv in 2019. Each serves different fields and applies its own screening and warning rules."
+   },
+   {
+    "q": "Does peer review guarantee a paper is correct?",
+    "a": "No. Peer review catches many errors and improves papers, but reviewers can miss problems and retractions still happen. Replication and corrections remain important."
+   },
+   {
+    "q": "How many reviewers check a journal paper?",
+    "a": "An editor usually sends a paper to two or three expert reviewers after initial screening. Authors may revise before acceptance, and the process often takes months."
+   },
+   {
+    "q": "What should I check before sharing a study?",
+    "a": "Check version and date, methods, sample size, population, conflicts, corrections and whether independent teams replicated the result. Match the claim to the actual study."
+   },
+   {
+    "q": "Can a preprint be trustworthy?",
+    "a": "Yes, a transparent preprint can be useful early evidence. Trust should rise with clear methods, shared data, expert scrutiny, later peer review and independent replication."
+   }
+  ],
+  "keyTakeaways": [
+   "Preprint means public before formal peer review, not proved false or true.",
+   "Peer review adds editor and expert checks, but it is not a truth guarantee.",
+   "Version, methods, sample size, conflicts and replication decide confidence.",
+   "Match caution to stakes, especially for health, money and safety claims."
+  ],
+  "thumbnail": "/thumbnails/preprint-vs-peer-reviewed.svg",
+  "thumbnailAlt": "Two research manuscripts side by side, one marked preprint and one with peer review check marks",
+  "sources": [
+   {
+    "label": "Preprints versus peer review notes",
+    "url": "https://www.manuelgentiluomo.it/notes/preprints-vs-peer-review"
+   },
+   {
+    "label": "arXiv versus peer-reviewed journals",
+    "url": "https://androidexperto.com/arxiv-vs-peer-reviewed-journals-and-conferences-which-should-you-trust/"
+   }
+  ],
+  "evidenceLabel": "Established",
+  "publishedAt": "2026-12-31"
+ }
+]
