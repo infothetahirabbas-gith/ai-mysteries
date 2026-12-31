@@ -25,7 +25,43 @@
     "paragraphs": [
      "Purpose: generative AI produces an output; agentic AI pursues an outcome. Input: generative AI usually starts with a prompt; agentic AI starts with a goal, rules and permissions. Behaviour: generative AI answers and stops; agentic AI loops through plan, act, observe and revise. Tools: generative AI may not touch external systems; agentic AI is defined by using them.",
      "Supervision: generative AI is checked by reading its output; agentic AI must also be checked by watching its actions, spending and side effects. Failure mode: generative AI can hallucinate a fact; agentic AI can also take a wrong action repeatedly, quickly and at scale. That is why the same underlying model needs stronger guardrails once it can click, send, buy or delete."
-    ]
+    ],
+    "table": {
+     "caption": "Generative AI compared with agentic AI",
+     "headers": [
+      "Question",
+      "Generative AI",
+      "Agentic AI"
+     ],
+     "rows": [
+      [
+       "What do you give it?",
+       "A prompt",
+       "A goal with limits"
+      ],
+      [
+       "What comes back?",
+       "Content, such as text, code or an image",
+       "Progress towards an outcome, using tools"
+      ],
+      [
+       "Who checks each step?",
+       "You review the output",
+       "The system checks results, you set boundaries and handle exceptions"
+      ],
+      [
+       "What can go wrong?",
+       "Wrong, bland or invented content",
+       "Wrong actions in real systems, so guardrails matter more"
+      ],
+      [
+       "Best first use",
+       "Drafting, summarising and creating with review",
+       "Repeatable multi-step work with clear stop rules"
+      ]
+     ],
+     "note": "The two are layers, not rivals: most agents use a generative model inside a planning and tool-use loop."
+    }
    },
    {
     "heading": "Everyday examples of each",

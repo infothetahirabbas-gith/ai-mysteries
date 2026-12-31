@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const ogImg = art?.thumbnail || "/og-image.png";
   return {
     title: route.title, description: route.desc,
-    alternates: { canonical: path },
+    alternates: { canonical: route.canonical || path },
     openGraph: { title: route.title, description: route.desc, url: `${site.url}${path}`, siteName: site.name, type: route.type === "article" || route.type === "investigation" ? "article" : "website", images: [{ url: ogImg, width: 1200, height: 630, alt: art?.thumbnailAlt || "AI + Mysteries" }] },
     twitter: { card: "summary_large_image", title: route.title, description: route.desc, images: [ogImg] },
     robots: route.index ? { index: true, follow: true } : { index: false, follow: true },
@@ -112,6 +112,18 @@ export default async function Page({ params }: { params: Promise<{ slug: string[
                 <section key={s.heading} id={headingId(s.heading)}>
                   <h2>{s.heading}</h2>
                   {s.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
+                  {s.table && (
+                    <figure className="my-6">
+                      <div style={{ overflowX: "auto" }}>
+                        <table className="w-full text-sm" style={{ borderCollapse: "collapse", minWidth: 520 }}>
+                          <caption className="text-left font-display font-bold pb-3">{s.table.caption}</caption>
+                          <thead><tr>{s.table.headers.map((h) => <th key={h} scope="col" className="text-left p-3" style={{ borderBottom: "2px solid var(--border, #334155)" }}>{h}</th>)}</tr></thead>
+                          <tbody>{s.table.rows.map((row, ri) => <tr key={ri}>{row.map((cell, ci) => ci === 0 ? <th key={ci} scope="row" className="text-left p-3 align-top" style={{ borderBottom: "1px solid var(--border, #334155)" }}>{cell}</th> : <td key={ci} className="p-3 align-top" style={{ borderBottom: "1px solid var(--border, #334155)" }}>{cell}</td>)}</tr>)}</tbody>
+                        </table>
+                      </div>
+                      {s.table.note && <figcaption className="text-sm mt-3" style={{ color: "var(--muted)" }}>{s.table.note}</figcaption>}
+                    </figure>
+                  )}
                 </section>
               ))}
             </div>

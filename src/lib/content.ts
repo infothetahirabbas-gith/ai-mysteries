@@ -6,7 +6,7 @@ import timelineJson from "./data/timeline.json";
 
 export type Article = {
   slug: string; title: string; category: string; dek: string; readMins: number;
-  sections: { heading: string; paragraphs: string[] }[];
+  sections: { heading: string; paragraphs: string[]; table?: { caption: string; headers: string[]; rows: string[][]; note?: string } }[];
   faqs: { q: string; a: string }[]; keyTakeaways: string[];
   thumbnail?: string; thumbnailAlt?: string; publishedAt?: string;
   evidenceLabel?: string; sources?: { label: string; url: string }[];

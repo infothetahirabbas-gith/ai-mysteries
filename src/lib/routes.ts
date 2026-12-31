@@ -1,7 +1,7 @@
 import { hubs, corePages } from "./site";
 import { articles, investigations, glossary, timeline, discoveries, researchItems } from "./content";
 
-export type RouteInfo = { path: string; title: string; desc: string; type: string; index: boolean; subject?: string; status?: string; updated?: string };
+export type RouteInfo = { path: string; title: string; desc: string; type: string; index: boolean; subject?: string; status?: string; updated?: string; canonical?: string };
 
 export function allRoutes(): RouteInfo[] {
   const r: RouteInfo[] = [
@@ -13,8 +13,8 @@ export function allRoutes(): RouteInfo[] {
   }
   for (const a of articles) r.push({ path: `/articles/${a.slug}/`, title: a.title, desc: a.dek, type: "article", index: true, updated: a.publishedAt });
   for (const i of investigations) r.push({ path: `/investigations/${i.slug}/`, title: `Investigation: ${i.title}`, desc: i.dek, type: "investigation", index: true, subject: i.subject, status: i.status, updated: i.lastVerified });
-  for (const d of discoveries) r.push({ path: `/discoveries/${d.slug}/`, title: `Discovery Brief: ${d.title}`, desc: d.dek, type: "discovery", index: true });
-  for (const x of researchItems) r.push({ path: `/research/${x.slug}/`, title: `Research Brief: ${x.title}`, desc: x.dek, type: "research", index: true });
+  for (const d of discoveries) r.push({ path: `/discoveries/${d.slug}/`, title: `Discovery Brief: ${d.title}`, desc: d.dek, type: "discovery", index: false, canonical: d.sourcePath });
+  for (const x of researchItems) r.push({ path: `/research/${x.slug}/`, title: `Research Brief: ${x.title}`, desc: x.dek, type: "research", index: false, canonical: x.sourcePath });
   for (const g of glossary) r.push({ path: `/research-library/glossary/${g.slug}/`, title: `${g.term}: Definition and Explanation`, desc: g.definition, type: "glossary", index: true });
   for (const t of timeline) r.push({ path: `/tools/scientific-timeline/${t.slug}/`, title: `${t.year}: ${t.title}`, desc: t.summary, type: "timeline", index: true, subject: t.subject });
   for (const p of corePages) r.push({ path: `/${p.slug}/`, title: p.title, desc: p.desc, type: "static", index: true });
