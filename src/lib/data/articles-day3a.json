@@ -1,0 +1,889 @@
+[
+ {
+  "slug": "what-is-fine-tuning-ai",
+  "title": "What Is Fine-Tuning? How AI Models Learn a Speciality",
+  "category": "artificial-intelligence",
+  "dek": "Fine-tuning trains a ready-made AI model further on focused examples. It changes behaviour and style well, but it is a poor way to teach new facts.",
+  "readMins": 5,
+  "sections": [
+   {
+    "heading": "Quick answer: extra training for one job",
+    "paragraphs": [
+     "Fine-tuning is further training of an AI model that already exists. The model first learns broad patterns from very large data. That stage is called pretraining. Fine-tuning then uses a smaller, focused set of examples. It teaches the model one job, format, tone or style. This guide is global, so it uses plain units and no local prices.",
+     "Google's developer course, checked on 1 January 2027, describes fine-tuning as adapting a foundation model to a particular task with task-specific data. The model keeps the same size. What changes is how it responds. Evidence label: Established for the mechanism. The gain depends on data quality."
+    ]
+   },
+   {
+    "heading": "Pretraining builds the generalist",
+    "paragraphs": [
+     "Pretraining starts from random weights. The model reads huge amounts of text, code or images. It learns grammar, facts, patterns and common reasoning shapes. Nobody labels each example by hand. For a language model, the next token acts as the label. This stage costs the most time and computing power.",
+     "A pretrained model is a generalist. It can draft, summarise, translate and code a little. But its default style may not match your need. It may answer in the wrong format. It may also use the wrong tone for a clinic, court or support desk. Fine-tuning aims at that gap."
+    ]
+   },
+   {
+    "heading": "Supervised fine-tuning: show the exact answer",
+    "paragraphs": [
+     "The most common form is supervised fine-tuning, or SFT. Trainers give input and ideal output pairs. A support example might pair a customer message with a reply in a set format. The model adjusts its weights so similar inputs produce similar outputs. Google notes that some tasks need only a few hundred or a few thousand examples.",
+     "Quality beats volume here. Wrong or messy examples teach wrong habits. Repeated examples can make the model rigid. A held-out test set matters. It shows whether the model learned the task or only memorised the training set. Without that test, a good demo proves very little."
+    ]
+   },
+   {
+    "heading": "Preference tuning: learn which answer people prefer",
+    "paragraphs": [
+     "Preference tuning uses rankings instead of one perfect answer. People compare two replies and pick the better one. Methods include reinforcement learning from human feedback and direct preference optimisation. The model learns to favour helpful, safe and clear replies. It also learns to avoid replies people reject.",
+     "This shapes behaviour more than knowledge. It can reduce rude or evasive answers. It can also create sycophancy if raters reward agreement. Our guide at /articles/ai-sycophancy-why-chatbots-agree/ explains that risk. Evidence label: Strong that preference data changes style. It does not guarantee truth."
+    ]
+   },
+   {
+    "heading": "Full tuning, LoRA and the memory bill",
+    "paragraphs": [
+     "Full fine-tuning updates every weight in the model. That needs large memory and creates a full model copy. Parameter-efficient tuning updates only a small subset. LoRA, short for low-rank adaptation, freezes the base model and trains small added matrices. The result is cheaper to train and easy to swap.",
+     "Here is an illustrative example, not a price quote. Suppose a model has 8 billion parameters. Full training must store weights, gradients and optimiser state for all of them. A LoRA adapter might train well under one percent of that count. The exact saving depends on settings. The point stands: adapters cut the bill sharply."
+    ],
+    "table": {
+     "caption": "Main ways to adapt an AI model",
+     "headers": [
+      "Method",
+      "What changes",
+      "Best for",
+      "Main risk"
+     ],
+     "rows": [
+      [
+       "Prompting",
+       "Instructions only",
+       "Quick trials",
+       "Fragile format"
+      ],
+      [
+       "RAG",
+       "Facts the model can read",
+       "Private or changing documents",
+       "Bad retrieval"
+      ],
+      [
+       "Supervised fine-tuning",
+       "Weights, from example pairs",
+       "Fixed format or style",
+       "Bad examples teach bad habits"
+      ],
+      [
+       "Preference tuning",
+       "Weights, from rankings",
+       "Tone and helpfulness",
+       "Rater bias"
+      ],
+      [
+       "LoRA adapter",
+       "Small added weights",
+       "Cheap specialisation",
+       "Less capacity than full tuning"
+      ]
+     ],
+     "note": "Prompting and RAG do not change weights. Fine-tuning does."
+    }
+   },
+   {
+    "heading": "Fine-tuning versus RAG: behaviour or facts?",
+    "paragraphs": [
+     "Choose by the problem you have. If the model lacks your facts, use retrieval. Retrieval-augmented generation, explained at /articles/rag-explained-simply/, lets the model read your documents at answer time. You can update those documents without retraining. You can also cite the source passage.",
+     "If the model knows enough but answers in the wrong shape, fine-tuning fits better. It can lock in a JSON format, a writing style or a classification scheme. Using fine-tuning to stuff in new facts is risky. Facts in weights are hard to update, hard to cite and easy to distort."
+    ]
+   },
+   {
+    "heading": "What can go wrong",
+    "paragraphs": [
+     "Catastrophic forgetting is one risk. Heavy tuning on a narrow task can weaken other skills. Overfitting is another. The model performs well on training-like inputs and poorly elsewhere. Biased examples produce biased outputs at scale. Private data in examples can also leak into replies.",
+     "Test before and after tuning, on the same held-out set. Check accuracy, format, refusal behaviour and cost per answer. Keep the base model for comparison. If tuning does not beat a good prompt on real cases, do not ship it. Evidence label: Strong for these failure modes."
+    ]
+   },
+   {
+    "heading": "Instruction tuning: teaching the chat format",
+    "paragraphs": [
+     "Base models complete text. They do not naturally chat. Instruction tuning trains on many task instructions with desired replies. Summarise this, classify that, answer in a table. The model learns the social contract of an assistant. Most chat behaviour users see comes from this stage plus preference tuning.",
+     "That explains a common surprise. Two products built on one base model can feel very different. Their instruction and preference data differ. The base knowledge is shared. The manners are trained separately. Judging a base model by a chat product alone misleads."
+    ]
+   },
+   {
+    "heading": "Data quality: the quiet deciding factor",
+    "paragraphs": [
+     "Fine-tuning data should mirror real inputs, including messy ones. Clean textbook examples fail on typos, slang and edge cases. Deduplicate near copies. Remove private and copyrighted text you lack rights to use. Label consistently, because contradictory examples teach randomness.",
+     "A small audit helps. Read 100 random examples yourself. If a human cannot tell the intended pattern, the model will not either. Fix the data before buying more compute. Most failed tuning projects are data projects in disguise."
+    ]
+   },
+   {
+    "heading": "Catastrophic forgetting and narrow specialists",
+    "paragraphs": [
+     "Heavy tuning can erode general skills. A model tuned only on legal contracts may lose coding ability. This is catastrophic forgetting. Mixed training data, lower learning rates and adapters reduce it. Test general skills after tuning, not only the target task.",
+     "Narrowness is sometimes the goal. A triage classifier should refuse off-task chat. But decide that on purpose. Accidental narrowness discovered by users is a defect. Your test set should include off-task and adversarial inputs."
+    ]
+   },
+   {
+    "heading": "When fine-tuning is the wrong tool",
+    "paragraphs": [
+     "Skip tuning when rules change weekly. Retraining cannot keep pace with policy edits. Retrieval or prompt updates win there. Skip it when examples are scarce or labels are disputed. The model will learn the dispute as noise. Skip it when a prompt already passes your test set.",
+     "Also count maintenance. Every base model upgrade may need retuning and retesting. Adapters ease that burden. Budget for evaluation, not only training. The cheapest tuning run is the one you did not need."
+    ]
+   },
+   {
+    "heading": "The honest summary",
+    "paragraphs": [
+     "Fine-tuning turns a general model into a specialist. It is best for format, style and repeated tasks. It is weak as a fact store. Prompt first, retrieve for facts, and tune only when behaviour must become reliable. That order saves money and avoids most regrets.",
+     "Checked against Google for Developers, Machine Learning Crash Course on LLM tuning, on 1 January 2027. Vendor offers change often, so check current documentation before planning a project. The method is stable even when product names change."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is fine-tuning in simple terms?",
+    "a": "Fine-tuning is extra training of an existing AI model on focused examples, so it handles one task, format or style more reliably than the general model did."
+   },
+   {
+    "q": "How is fine-tuning different from pretraining?",
+    "a": "Pretraining builds a general model from scratch on huge data. Fine-tuning starts from that model and uses far less, task-specific data to specialise it."
+   },
+   {
+    "q": "Is fine-tuning better than RAG?",
+    "a": "Neither is always better. RAG supplies facts the model can read and cite. Fine-tuning changes behaviour and format. Many systems use both."
+   },
+   {
+    "q": "What is LoRA?",
+    "a": "LoRA is a parameter-efficient method. It freezes the base model and trains small added weights, which cuts memory and cost compared with full fine-tuning."
+   },
+   {
+    "q": "Can fine-tuning teach an AI new facts?",
+    "a": "It can, but unreliably. Facts stored in weights are hard to update or cite, so retrieval from documents is usually safer for changing facts."
+   },
+   {
+    "q": "How many examples does fine-tuning need?",
+    "a": "It varies by task. Google notes some tasks work with a few hundred or a few thousand good examples. Quality and a held-out test matter more than raw count."
+   }
+  ],
+  "keyTakeaways": [
+   "Fine-tuning specialises a pretrained model with focused examples.",
+   "It suits format, style and repeated tasks, not fact storage.",
+   "LoRA cuts cost by training small added weights only.",
+   "Test on held-out cases before and after tuning."
+  ],
+  "thumbnail": "/thumbnails/what-is-fine-tuning-ai.svg",
+  "thumbnailAlt": "Illustration of a general AI model narrowing through focused training examples into one specialist task",
+  "sources": [
+   {
+    "label": "Google for Developers: LLM tuning (checked 1 Jan 2027)",
+    "url": "https://developers.google.com/machine-learning/crash-course/llm/tuning"
+   }
+  ],
+  "evidenceLabel": "Strong",
+  "publishedAt": "2027-01-01"
+ },
+ {
+  "slug": "ai-benchmarks-leaderboard-scores",
+  "title": "AI Benchmarks: Why Leaderboard Scores Can Mislead",
+  "category": "ai-research",
+  "dek": "A benchmark score measures one model, on one test, under one protocol. Contamination, saturation and selective reporting can all move the number.",
+  "readMins": 5,
+  "sections": [
+   {
+    "heading": "Quick answer: a score is a measurement, not a verdict",
+    "paragraphs": [
+     "An AI benchmark is a fixed test. It has a dataset, a task, a scoring rule and a protocol. A leaderboard ranks models by that score. The number is real evidence about that test. It is weak evidence about everything else. This guide is global, so scores are given as percentages with no local currency.",
+     "Scores mislead in known ways. Test items can leak into training data. Tests can become too easy. Labs can report only flattering results. Small gaps can be noise. Evidence label: Strong that each failure mode occurs. How much each one matters varies by benchmark."
+    ]
+   },
+   {
+    "heading": "Contamination: when the test leaks into training",
+    "paragraphs": [
+     "Contamination means benchmark questions, or near copies, appear in training data. The model may recall answers instead of solving problems. That inflates the absolute score. A 2026 arXiv study of 47 public models across ARC, GSM8K, HellaSwag and MMLU found contamination mainly inflated scores. Rankings barely moved, with a rank correlation of 0.997 against a paraphrase-controlled board.",
+     "That result cuts both ways. It warns against trusting the headline percentage. It also warns against claiming every ranking is fake. Differential contamination, where one model saw the test and rivals did not, is the case that distorts rank. Checked against the arXiv study on 1 January 2027."
+    ]
+   },
+   {
+    "heading": "Saturation: when the test gets too easy",
+    "paragraphs": [
+     "Benchmarks saturate. Top models cluster near the ceiling. The test can no longer separate them. MMLU, released in 2020, took until about 2024 to saturate. Newer tests are built harder, then saturate faster as models improve. A saturated score mostly proves the model cleared an old bar.",
+     "Saturation also hides weaknesses. A model at 92 percent and one at 90 percent may differ mainly on broken or ambiguous items. Error analysis matters more than the gap. Ask what the remaining failures look like. They often reveal more than the score does."
+    ]
+   },
+   {
+    "heading": "Selective reporting and the missing runs",
+    "paragraphs": [
+     "A lab can run many benchmarks and publish the best few. It can also try many prompts and report the best. Private testing with selective disclosure inflates published scores. The reader sees winners, not the full record. This is a reporting problem, not a maths problem.",
+     "Independent evaluation helps. Stanford's HELM project ran models on shared scenarios under standard conditions. It measured accuracy plus calibration, robustness, fairness, bias, toxicity and efficiency. One accuracy figure hides those trade-offs. A fixed suite chosen in advance is harder to game than a chosen highlight reel."
+    ]
+   },
+   {
+    "heading": "Protocol details that move scores",
+    "paragraphs": [
+     "Small choices move numbers. Prompt wording, temperature, number of attempts and tool access all matter. Best-of-N sampling raises scores and costs more. A coding agent with a terminal is not the same system as a bare model. Comparing those scores as if equal misleads buyers.",
+     "Here is an illustrative example. A model solves 40 of 100 problems in one attempt, a 40 percent score. With five attempts and a verifier, it solves 55. The model did not change. The protocol did. Always ask how many attempts and what tools produced a score."
+    ],
+    "table": {
+     "caption": "Ways a benchmark score can mislead",
+     "headers": [
+      "Failure mode",
+      "What happens",
+      "Reader check"
+     ],
+     "rows": [
+      [
+       "Contamination",
+       "Test items in training data",
+       "Was there a paraphrase or held-out control?"
+      ],
+      [
+       "Saturation",
+       "Top models hit the ceiling",
+       "How close are scores to 100 percent?"
+      ],
+      [
+       "Selective reporting",
+       "Only best results published",
+       "Who chose the benchmarks, and when?"
+      ],
+      [
+       "Protocol gaps",
+       "Attempts, tools or prompts differ",
+       "Are conditions identical across models?"
+      ],
+      [
+       "Noise",
+       "Small samples, small gaps",
+       "Are confidence intervals reported?"
+      ],
+      [
+       "Wrong construct",
+       "Test does not match real use",
+       "Does the task resemble your task?"
+      ]
+     ],
+     "note": "Each mode moves the number without moving real capability by the same amount."
+    }
+   },
+   {
+    "heading": "Construct validity: does the test measure the claim?",
+    "paragraphs": [
+     "Construct validity asks whether a test measures what it claims. A multiple-choice exam may measure test-taking as much as knowledge. A chat preference vote may measure style as much as accuracy. A 2025 review of 445 LLM benchmarks found widespread validity gaps. Only a minority reported uncertainty estimates.",
+     "Match the test to your use. A hospital, a law firm and a game studio need different evidence. Our guide at /articles/preprint-vs-peer-reviewed/ helps judge research claims behind new benchmarks. Evidence label: Strong that validity gaps are common. Each benchmark still needs its own check."
+    ]
+   },
+   {
+    "heading": "How to read a leaderboard like an auditor",
+    "paragraphs": [
+     "Ask five questions. Who ran the evaluation? Were conditions identical? How many attempts and tools were allowed? Are intervals or sample sizes shown? Does the task match your real task? If a claim lacks those answers, treat the score as marketing until proven otherwise.",
+     "Prefer independent, standardised suites where they exist. Prefer fresh, held-out items over old public sets. Prefer several metrics over one number. A score is a clue. It is never the whole case."
+    ]
+   },
+   {
+    "heading": "Human preference boards measure taste too",
+    "paragraphs": [
+     "Chatbot arenas rank models by human votes on paired replies. That captures helpfulness, tone and formatting. It also rewards length and confidence. A fluent wrong answer can beat a terse right one. Preference is evidence about user experience, not proof of accuracy.",
+     "Voting pools skew toward certain users and prompts. Private testing by labs can also tilt boards if disclosure is selective. Read arena rank beside task benchmarks. Agreement across unlike methods is stronger evidence than either alone."
+    ]
+   },
+   {
+    "heading": "Agent benchmarks add scaffolding",
+    "paragraphs": [
+     "Agent scores depend on the harness around the model. Tools, retries, time limits and error recovery all count. Two teams using one model can post very different scores. The system is being tested, not only the model. Reports should name the scaffold and budget.",
+     "Cost belongs in the result. A system solving 60 percent at ten times the cost may lose to one solving 55 percent cheaply. Leaderboards rarely show cost per success. Buyers should demand it. Capability without economics is half a claim."
+    ]
+   },
+   {
+    "heading": "Fresh tests and private holdouts",
+    "paragraphs": [
+     "One defence is fresh items written after model training cutoffs. Another is private holdout sets never published. Both reduce contamination. Both reduce public auditability. Trade-offs are unavoidable. Rotating items and paraphrase controls offer a middle path.",
+     "Ask when items were created and who holds them. A benchmark with no contamination plan in 2027 is not serious. A benchmark with secret items and no audit is not fully trustworthy either. Method transparency is the compromise."
+    ]
+   },
+   {
+    "heading": "Building a small test of your own",
+    "paragraphs": [
+     "Your own test set beats public boards for buying decisions. Collect 100 real tasks with known good answers. Include hard and adversarial cases. Run each candidate model under identical settings. Score accuracy, cost and latency together. Refresh cases as your work changes.",
+     "Keep the set private from vendors. Rotate items to prevent overfitting to your test. This is the same contamination logic, applied locally. A small honest test outperforms a famous irrelevant one."
+    ]
+   },
+   {
+    "heading": "The honest summary",
+    "paragraphs": [
+     "Benchmarks remain useful. They let models be compared on equal terms. But contamination inflates, saturation flattens, selection flatters and protocols differ. Read the method before the ranking. The ranking alone cannot carry the claim built on it.",
+     "Checked against the arXiv contamination study and benchmark reviews found on 1 January 2027. Leaderboards change weekly. The reading method in this guide does not."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is an AI benchmark?",
+    "a": "It is a fixed test with a dataset, task, scoring rule and protocol, used to compare models on equal terms. A leaderboard ranks models by that score."
+   },
+   {
+    "q": "What is benchmark contamination?",
+    "a": "Contamination is leakage of test items, or near copies, into training data. It can inflate scores because the model recalls answers instead of solving problems."
+   },
+   {
+    "q": "Does contamination make rankings useless?",
+    "a": "Not always. One 2026 study found contamination inflated absolute scores while rankings barely moved. Uneven contamination between models is the bigger ranking risk."
+   },
+   {
+    "q": "What does benchmark saturation mean?",
+    "a": "Saturation is when top models cluster near the maximum score. The test then cannot separate them well, and small gaps may reflect noise or flawed items."
+   },
+   {
+    "q": "Why do two sites report different scores for one model?",
+    "a": "Protocol differs. Prompt wording, temperature, attempts, tools and dataset version all move scores. Compare only results from identical conditions."
+   },
+   {
+    "q": "What should I check before trusting a score?",
+    "a": "Check who ran it, whether conditions matched, how many attempts were allowed, whether uncertainty is reported, and whether the task resembles your real use."
+   }
+  ],
+  "keyTakeaways": [
+   "A benchmark score covers one test under one protocol.",
+   "Contamination inflates scores; uneven contamination distorts rank.",
+   "Saturation and selective reporting flatter top models.",
+   "Read the method, attempts and uncertainty before the ranking."
+  ],
+  "thumbnail": "/thumbnails/ai-benchmarks-leaderboard-scores.svg",
+  "thumbnailAlt": "Illustration of an AI leaderboard podium with warning markers on inflated score bars",
+  "sources": [
+   {
+    "label": "Contamination and LLM leaderboards (arXiv, checked 1 Jan 2027)",
+    "url": "https://arxiv.org/pdf/2609.02899.pdf"
+   },
+   {
+    "label": "Evaluating AI systems: what benchmarks measure (checked 1 Jan 2027)",
+    "url": "https://secsig.org/research-library/artificial-intelligence/evaluating-ai-benchmarks/"
+   }
+  ],
+  "evidenceLabel": "Strong",
+  "publishedAt": "2027-01-01"
+ },
+ {
+  "slug": "context-rot-long-ai-chats",
+  "title": "Context Rot: Why Long AI Chats Get Less Reliable",
+  "category": "ai-mysteries",
+  "dek": "As an AI chat or document grows, recall and accuracy often fall, even inside the advertised window. Studies call this context rot.",
+  "readMins": 5,
+  "sections": [
+   {
+    "heading": "Quick answer: longer input, weaker recall",
+    "paragraphs": [
+     "Context rot is the drop in AI accuracy as input grows. The answer is still in the prompt. The task is no harder. Yet the model finds and uses the right detail less reliably. It happens well inside advertised context windows. This guide is global, so lengths are given in tokens, the units models read.",
+     "The term spread in mid-2025. A July 2025 Chroma report tested 18 models and found performance consistently degraded as input length increased. Anthropic later used the same term in its engineering guidance. Evidence label: Strong for the effect. Causes are still debated."
+    ]
+   },
+   {
+    "heading": "Lost in the middle: position matters",
+    "paragraphs": [
+     "The classic study came earlier. Liu and colleagues posted Lost in the Middle in July 2023. They hid one relevant document among distractors. Accuracy was highest when it sat at the start or end. It dropped by more than 20 percentage points in the middle in some settings.",
+     "That U-shaped curve still shapes product design. Put key instructions early. Put the question last. Repeat critical constraints near the end. A long prompt is not a safe place to bury the one fact that matters."
+    ]
+   },
+   {
+    "heading": "Claimed window versus effective window",
+    "paragraphs": [
+     "A context window is how much text a model accepts. The effective window is how much it uses well. Those numbers differ. The RULER benchmark in 2024 tested 17 long-context models. All claimed at least 32,000 tokens. Only about half kept satisfactory performance at that length.",
+     "NoLiMa, presented at ICML 2025, removed easy word matches. Of 13 models claiming 128,000 tokens or more, 11 fell below half their short-context score at 32,000 tokens. One leading model fell from 99.3 percent to 69.7 percent. Literal needle tests hide this weakness."
+    ],
+    "table": {
+     "caption": "Evidence for context rot",
+     "headers": [
+      "Study",
+      "Setup",
+      "Key result"
+     ],
+     "rows": [
+      [
+       "Lost in the Middle (2023)",
+       "Relevant document moved among distractors",
+       "Middle position weakest, U-shaped curve"
+      ],
+      [
+       "RULER (2024)",
+       "17 models, 13 synthetic tasks",
+       "About half held up at 32K tokens"
+      ],
+      [
+       "NoLiMa (2025)",
+       "Needles with little word overlap",
+       "11 of 13 below half score at 32K"
+      ],
+      [
+       "Chroma Context Rot (2025)",
+       "18 models, length-controlled tasks",
+       "Performance fell as input grew"
+      ]
+     ],
+     "note": "Different designs point the same way: length itself costs accuracy."
+    }
+   },
+   {
+    "heading": "Why it might happen",
+    "paragraphs": [
+     "Several causes likely combine. Attention spreads across more token pairs. Training data skews toward shorter texts. Similar distractors compete with the true answer. Position signals may favour the start and end. No single cause explains every result yet.",
+     "Distractors deserve special blame. Chroma found even one distractor reduced performance against a baseline. Similar-looking wrong details are worse than random filler. In a long chat, old drafts and corrected facts act as distractors. The model may quote the version you already replaced."
+    ]
+   },
+   {
+    "heading": "Why agents suffer most",
+    "paragraphs": [
+     "Agents fill their own context. Tool results, errors, retries and old plans pile up. Each new step reads the whole pile. Errors compound because later steps trust earlier text. A coding agent can chase a bug it already fixed, or forget a constraint from hour one.",
+     "Our guide at /articles/what-is-agentic-ai/ explains how agents plan and act. Context discipline is the quiet skill behind reliable agents. Clear old tool results. Summarise finished work. Start fresh sessions for new tasks. Smaller, cleaner context beats a giant transcript."
+    ]
+   },
+   {
+    "heading": "Fixes that actually help",
+    "paragraphs": [
+     "Send fewer, better tokens. Retrieve only relevant passages, as in /articles/rag-explained-simply/. Put documents first and the question last. Ask the model to quote evidence before answering. Compact long sessions into a short brief. Test at the length you will really run.",
+     "Here is an illustrative example. A 100,000-token dump may score worse than a 5,000-token brief with the right pages. The brief is 20 times shorter. It also removes distractors. Length is not thoroughness. Relevance is."
+    ]
+   },
+   {
+    "heading": "What context rot does not mean",
+    "paragraphs": [
+     "It does not mean long windows are useless. They help with large codebases, contracts and transcripts. It means the window size is a capacity claim, not a quality promise. Ask for accuracy at your length, on your task, with your distractors.",
+     "It also does not mean the model forgot like a person. There is no memory decaying over time. The effect appears within one input, as length grows. Evidence label: Established that performance falls. Open question which mechanism dominates in each model."
+    ]
+   },
+   {
+    "heading": "Needle tests flatter long windows",
+    "paragraphs": [
+     "The needle-in-a-haystack test hides one sentence in long filler. Models ace it by matching words. Real work needs reasoning across scattered facts. RULER added multi-hop tracing and aggregation. Scores fell sharply. Easy retrieval tests became marketing.",
+     "Demand harder evidence. Ask for multi-document questions at your length. Ask for distractors that resemble the answer. If a vendor shows only needle charts, assume the harder numbers are worse. That assumption has aged well so far."
+    ]
+   },
+   {
+    "heading": "Compaction: summarising without losing the plot",
+    "paragraphs": [
+     "Compaction replaces a long transcript with a short brief. Done well, it keeps goals, decisions, constraints and open questions. Done badly, it drops the one detail that mattered. Structured briefs beat free summaries. Headings force the summariser to keep categories separate.",
+     "Keep source documents outside the chat. Retrieve passages on demand instead of pasting everything. The brief holds state. The library holds facts. Mixing both into one giant prompt is how rot starts."
+    ]
+   },
+   {
+    "heading": "Signs your session has rotted",
+    "paragraphs": [
+     "The model repeats fixed mistakes. It quotes superseded drafts. It forgets constraints set early. Replies get vaguer as the thread grows. Those are practical alarms. Do not argue with a rotted session. Brief a fresh one.",
+     "Here is a quick test. Ask the model to list your constraints. Compare with the originals. Missing or altered items mean the context is no longer reliable. Restarting costs minutes. Debugging rot costs hours."
+    ]
+   },
+   {
+    "heading": "Context engineering in one habit",
+    "paragraphs": [
+     "Context engineering means curating what the model sees each step. Relevant documents, current state and clear constraints go in. Old drafts, dead ends and duplicate logs stay out. The skill resembles good briefing. A sharp brief beats a data dump.",
+     "Teams should version their briefs like code. Track what changed and why. When results degrade, inspect the context before blaming the model. Most rot is visible in the transcript, once you look."
+    ]
+   },
+   {
+    "heading": "The honest summary",
+    "paragraphs": [
+     "Context rot is measured, repeated and practical. Models use long inputs unevenly. The middle is weakest, distractors hurt, and effective length trails advertised length. Curate the context. Your results will improve more than a bigger window alone can promise.",
+     "Checked against Chroma, RULER, NoLiMa and Lost in the Middle summaries on 1 January 2027. Model versions change fast. Test your own workload before trusting any window claim."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is context rot?",
+    "a": "Context rot is the fall in an AI model's accuracy and recall as its input grows longer, even when the answer remains in the prompt and the window is not full."
+   },
+   {
+    "q": "Is a bigger context window always better?",
+    "a": "No. A bigger window accepts more text, but accuracy can still fall with length. Effective length, where the model works well, is often far below the advertised limit."
+   },
+   {
+    "q": "Why is the middle of a long prompt weakest?",
+    "a": "Studies find a U-shaped curve. Models use information at the start and end best, and miss or misuse details buried in the middle among distractors."
+   },
+   {
+    "q": "How can I reduce context rot in chats?",
+    "a": "Start fresh sessions for new tasks, summarise long threads into a brief, repeat key constraints near the end, and remove outdated drafts that act as distractors."
+   },
+   {
+    "q": "Do AI agents suffer from context rot?",
+    "a": "Yes, often more than chatbots. Agents accumulate tool results, errors and old plans, so later steps read a longer, noisier context and can repeat fixed mistakes."
+   },
+   {
+    "q": "Does context rot mean the AI forgets over time?",
+    "a": "No. It happens inside a single long input as length grows. It is about position, distractors and attention limits, not memory decaying between sessions."
+   }
+  ],
+  "keyTakeaways": [
+   "Accuracy falls as input grows, inside the advertised window.",
+   "The middle of long inputs is the weakest position.",
+   "Distractors and old drafts make the effect worse.",
+   "Curate, compact and test at your real length."
+  ],
+  "thumbnail": "/thumbnails/context-rot-long-ai-chats.svg",
+  "thumbnailAlt": "Illustration of a long AI conversation fading in the middle while the start and end stay bright",
+  "sources": [
+   {
+    "label": "Context Rot explained, study summary (checked 1 Jan 2027)",
+    "url": "https://thepromptbench.com/context-engineering/context-rot-explained/"
+   },
+   {
+    "label": "What is context rot, evidence review (checked 1 Jan 2027)",
+    "url": "https://rlm.md/blog/what-is-context-rot-why-llms-get-worse-with-longer-input.html"
+   }
+  ],
+  "evidenceLabel": "Strong",
+  "publishedAt": "2027-01-01"
+ },
+ {
+  "slug": "why-sun-corona-hotter-than-surface",
+  "title": "Why Is the Sun's Corona Hotter Than Its Surface?",
+  "category": "science-mysteries",
+  "dek": "The Sun's visible surface is about 5,500 degrees Celsius. Its outer atmosphere reaches millions of degrees. Magnetic energy carries the heat up.",
+  "readMins": 5,
+  "sections": [
+   {
+    "heading": "Quick answer: magnetic energy, not rising heat",
+    "paragraphs": [
+     "The Sun's visible surface, the photosphere, is about 5,500 degrees Celsius, or about 9,900 degrees Fahrenheit. The corona above it reaches one to three million degrees. Heat cannot simply flow from cooler to hotter. So something else carries energy upward. That something is magnetic activity.",
+     "This is the coronal heating problem. It has been open since the corona's temperature was established around 1940. NASA's Parker Solar Probe now samples the corona directly. Evidence label: Established temperatures. Strong that magnetic processes dominate. Exact mix still debated."
+    ]
+   },
+   {
+    "heading": "The numbers that make it strange",
+    "paragraphs": [
+     "Take NASA's rounded values. Surface about 5,500 degrees Celsius. Corona about 2,000,000 degrees. Divide the second by the first. The corona is roughly 360 times hotter. It is like a light bulb whose surrounding air is far hotter than the glass.",
+     "Yet the corona is extremely thin. Temperature measures particle speed. Heat measures total energy transferred. Few particles means little heat transfer, even at huge temperatures. That is why a spacecraft can fly through million-degree plasma and survive."
+    ]
+   },
+   {
+    "heading": "Why Parker Solar Probe does not melt",
+    "paragraphs": [
+     "NASA explains the oven and water difference. Hot air in an oven transfers less energy than boiling water. Water has far more particles touching your hand. The corona is like the oven air, only far thinner. Parker's heat shield face reaches about 1,400 degrees Celsius, or 2,500 degrees Fahrenheit.",
+     "Parker launched in 2018. On 28 April 2021 it crossed the Alfven critical surface. That boundary marks where the solar atmosphere ends and the solar wind begins. For the first time, a spacecraft flew through the corona itself. Checked against NASA on 1 January 2027."
+    ]
+   },
+   {
+    "heading": "Suspect one: waves shaking the field",
+    "paragraphs": [
+     "Below the surface, hot plasma churns in convection cells. It drags the footpoints of magnetic field lines. Fast motions launch waves along those lines. Alfven waves travel well into the corona. There, they must break down into heat.",
+     "Wave heating is called AC heating, after alternating current. Parker found switchbacks, sharp S-shaped kinks in the magnetic field. They carry energy outward. How much coronal heat they supply is still measured and argued over. Evidence label: Strong that waves carry energy. Share unsettled."
+    ]
+   },
+   {
+    "heading": "Suspect two: nanoflares and tangled fields",
+    "paragraphs": [
+     "Slow motions stress field lines instead. Footpoints wander and braid the field like rope strands. Stored magnetic energy builds. Eugene Parker proposed in 1988 that countless tiny reconnections release it. Each nanoflare is small. Together, they could heat the corona.",
+     "This is DC heating, after direct current. Magnetic reconnection also powers large solar flares. Nanoflares are the same physics at tiny scale. Directly counting them is hard. Their combined energy must match coronal losses. That budget check keeps the theory honest."
+    ],
+    "table": {
+     "caption": "Coronal heating at a glance",
+     "headers": [
+      "Item",
+      "Value or claim",
+      "Status"
+     ],
+     "rows": [
+      [
+       "Photosphere",
+       "About 5,500 degrees Celsius",
+       "Established"
+      ],
+      [
+       "Corona",
+       "About 1 to 3 million degrees",
+       "Established"
+      ],
+      [
+       "Heat shield face",
+       "About 1,400 degrees Celsius",
+       "Measured by design"
+      ],
+      [
+       "Wave heating",
+       "Alfven waves and switchbacks",
+       "Strong, share debated"
+      ],
+      [
+       "Nanoflares",
+       "Tiny reconnections, Parker 1988",
+       "Strong candidate"
+      ],
+      [
+       "Final answer",
+       "One mechanism alone",
+       "Not established"
+      ]
+     ],
+     "note": "Temperatures are settled. The heating mix is the open part."
+    }
+   },
+   {
+    "heading": "How much energy does the corona need?",
+    "paragraphs": [
+     "Surprisingly little, relative to the Sun's output. The corona is thin, so heating it takes a tiny fraction of total sunlight. Estimates near one kilowatt per square metre of surface are often quoted. That is a small slice of the roughly 63 megawatts per square metre the surface radiates.",
+     "Here is the arithmetic. One kilowatt divided by 63,000 kilowatts is about 0.0016 percent. Even an inefficient magnetic process can afford the bill. The puzzle is not energy supply. It is the delivery route."
+    ]
+   },
+   {
+    "heading": "Why it matters on Earth",
+    "paragraphs": [
+     "The corona is the source of the solar wind. That stream of charged particles shapes space weather. Strong eruptions can disturb satellites, radio and power grids. Better coronal physics means better forecasts. Locality note: effects are global, but grid risk depends on latitude and infrastructure.",
+     "Our article at /articles/hubble-tension-universe-expansion/ covers another measurement puzzle. The corona problem is closer to home. It sits above the star every reader lives under. Evidence label: Established that space weather matters. Forecast skill still improving."
+    ]
+   },
+   {
+    "heading": "Reading the corona by its light",
+    "paragraphs": [
+     "Before Parker, scientists read coronal light during eclipses and with coronagraphs. Spectral lines revealed ionised iron. Iron loses many electrons only at million-degree temperatures. That was the first hard evidence, around 1940. The corona was far hotter than anyone expected.",
+     "Eclipse viewing still matters. The corona's shape follows the solar cycle. Streamers and holes map magnetic structure. Ground and space instruments now watch continuously. Parker adds in-situ sampling to remote sensing."
+    ]
+   },
+   {
+    "heading": "Solar wind: the corona escaping",
+    "paragraphs": [
+     "Coronal plasma does not stay put. It streams outward as solar wind. Fast wind escapes through coronal holes. Slow wind leaks from streamer regions. The boundary Parker crossed, the Alfven surface, is where wind outruns magnetic signals back to the Sun.",
+     "Wind speed and density set space weather at Earth. Coronal holes facing Earth can trigger geomagnetic storms days later. Heating physics and wind acceleration are linked problems. Solving one helps forecast the other."
+    ]
+   },
+   {
+    "heading": "What would settle the debate",
+    "paragraphs": [
+     "Researchers need a full energy budget by region. Quiet Sun, active regions and coronal holes may heat differently. One mechanism may dominate in one region and lose in another. The final answer may be a map, not a single winner.",
+     "That is normal in mature science. Early debates seek one cause. Data later assign shares. Parker passes, plus solar telescopes, keep shrinking uncertainty. Claims of total solution should name the region and the budget."
+    ]
+   },
+   {
+    "heading": "Eclipses, coronagraphs and the next probes",
+    "paragraphs": [
+     "Total eclipses reveal the corona to the naked eye. Coronagraphs block the solar disc to mimic eclipses daily. Parker flies inside. Together they link surface magnetism to coronal structure. Each view corrects the others' blind spots.",
+     "Future missions aim closer and longer. Heat shield materials limit how deep probes can go. Every pass refines the energy budget. The corona problem is being dismantled piece by piece, region by region."
+    ]
+   },
+   {
+    "heading": "The honest summary",
+    "paragraphs": [
+     "The corona is hotter than the surface because magnetic energy bypasses normal heat flow. Waves and nanoflares are the leading carriers. Parker Solar Probe measures both from inside. The problem is narrowing, not closed. Anyone claiming a single solved mechanism is ahead of the evidence.",
+     "Checked against NASA's Parker Solar Probe explainer and Quanta Magazine's 2024 account on 1 January 2027. New passes keep refining the energy budget."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How hot is the Sun's corona compared with its surface?",
+    "a": "The visible surface is about 5,500 degrees Celsius. The corona reaches roughly one to three million degrees, hundreds of times hotter, despite sitting above the cooler surface."
+   },
+   {
+    "q": "Why does heat not flow from the surface to the corona?",
+    "a": "Heat flows from hotter to cooler, so the cooler surface cannot heat the hotter corona directly. Magnetic energy carried upward must do the heating instead."
+   },
+   {
+    "q": "What is a nanoflare?",
+    "a": "A nanoflare is a tiny magnetic reconnection event. Eugene Parker proposed in 1988 that countless nanoflares together release enough energy to heat the corona."
+   },
+   {
+    "q": "Why does Parker Solar Probe not melt?",
+    "a": "The corona is extremely thin. Its particles move fast but are few, so they transfer little heat. The heat shield face reaches about 1,400 degrees Celsius."
+   },
+   {
+    "q": "What are switchbacks?",
+    "a": "Switchbacks are sharp S-shaped kinks in the Sun's magnetic field, found by Parker Solar Probe. They carry energy outward and may help heat the corona."
+   },
+   {
+    "q": "Is the coronal heating problem solved?",
+    "a": "Not fully. Wave heating and nanoflares are both supported, but their exact shares are still debated. Parker data keep narrowing the answer."
+   }
+  ],
+  "keyTakeaways": [
+   "The corona is hundreds of times hotter than the surface.",
+   "Magnetic energy, not rising heat, carries energy upward.",
+   "Waves and nanoflares are the leading mechanisms.",
+   "Parker Solar Probe samples the corona directly."
+  ],
+  "thumbnail": "/thumbnails/why-sun-corona-hotter-than-surface.svg",
+  "thumbnailAlt": "Illustration of the Sun with a bright crown-like corona and magnetic loops rising from its surface",
+  "sources": [
+   {
+    "label": "NASA: Why Parker Solar Probe will not melt (checked 1 Jan 2027)",
+    "url": "https://www.nasa.gov/solar-system/traveling-to-the-sun-why-wont-parker-solar-probe-melt/"
+   },
+   {
+    "label": "Quanta Magazine: How a NASA probe tackled the solar mystery (2024)",
+    "url": "https://www.quantamagazine.org/how-a-nasa-probe-solved-a-scorching-solar-mystery-20240429/"
+   }
+  ],
+  "evidenceLabel": "Strong",
+  "publishedAt": "2027-01-01"
+ },
+ {
+  "slug": "ai-voice-cloning-scams-check-call",
+  "title": "AI Voice Cloning Scams: How to Check a Call",
+  "category": "technology-mysteries",
+  "dek": "A cloned voice can sound like family. Do not judge by ear. Hang up, call back on a known number, and use a family code word.",
+  "readMins": 5,
+  "sections": [
+   {
+    "heading": "Quick answer: do not trust the voice",
+    "paragraphs": [
+     "A scammer needs only a short clip of a voice. It may come from a public video. Voice-cloning software then makes that voice say new words. The call sounds like your child, parent or boss. It asks for urgent money. This guide gives United States reporting routes, with steps that work anywhere.",
+     "The Federal Trade Commission advice is plain. Do not trust the voice alone. Hang up. Call the person back on a number you know is theirs. Evidence label: Established guidance from the FTC and FBI, checked on 1 January 2027."
+    ]
+   },
+   {
+    "heading": "How the family emergency scam works",
+    "paragraphs": [
+     "The caller claims a crash, arrest or kidnapping. A second voice may pose as a lawyer, officer or doctor. They insist you are the only one who can help. They demand secrecy. Secrecy stops you checking with family. Urgency stops you thinking.",
+     "Payment demands give it away. Wire transfers, cryptocurrency, gift cards and payment apps are hard to reverse. The FTC flags those methods as scam signs. A real emergency can survive a two-minute callback. A scam often cannot."
+    ]
+   },
+   {
+    "heading": "Check the call in four steps",
+    "paragraphs": [
+     "First, hang up, even if told to stay on the line. Pressure is part of the script. Second, call the person on a saved number. Third, if they do not answer, contact another relative or friend. Fourth, ask a question only the real person would know, or use a family code word.",
+     "The FBI recommends agreeing a secret word or phrase in advance. Pick something not posted online. Practise it once, so nobody freezes. Businesses need the same habit. Any payment request by voice gets a callback and a second approver."
+    ]
+   },
+   {
+    "heading": "Why your ear is not enough",
+    "paragraphs": [
+     "Cloned voices can sound nearly identical. Panic and background noise hide flaws. Odd tone or word choice may hint at a clone, as the FBI notes. But a good clone may not slip. Detectors also fail on real-world audio. Process beats perception.",
+     "Caller ID proves nothing either. Numbers can be spoofed. Our article at /articles/gps-spoofing-planes-ships/ shows how trusted signals get faked. Treat every inbound call as unverified until you call back. That one habit defeats most voice scams."
+    ],
+    "table": {
+     "caption": "Voice scam checks",
+     "headers": [
+      "Signal",
+      "Scam pattern",
+      "Safe response"
+     ],
+     "rows": [
+      [
+       "Urgency",
+       "Pay now, do not hang up",
+       "Hang up and call back"
+      ],
+      [
+       "Secrecy",
+       "Tell nobody",
+       "Tell another family member"
+      ],
+      [
+       "Payment",
+       "Wire, crypto, gift cards",
+       "Refuse until verified"
+      ],
+      [
+       "Voice",
+       "Sounds exactly like family",
+       "Use code word, not your ear"
+      ],
+      [
+       "Caller ID",
+       "Familiar number shown",
+       "Dial the saved number yourself"
+      ],
+      [
+       "Authority",
+       "Fake lawyer or officer joins",
+       "Verify through official numbers"
+      ]
+     ],
+     "note": "Each signal is a reason to slow down, not to pay faster."
+    }
+   },
+   {
+    "heading": "Protect your family before a call comes",
+    "paragraphs": [
+     "Agree the code word today. Limit public voice and video where you can. Tighten social media privacy. Talk through the script with older relatives. Scammers target grandparents with grandchild emergencies. A rehearsed response beats a warning nobody remembers.",
+     "Here is an illustrative example. A family agrees the code word is a childhood pet plus a street name. A cloned voice cannot know it. The call ends in seconds. Cost: one short conversation. Value: the whole scam collapses."
+    ]
+   },
+   {
+    "heading": "If you already paid",
+    "paragraphs": [
+     "Act fast. Contact your bank, card company, gift card issuer or payment app. Ask them to stop or reverse the payment. Speed improves the odds. Then report it. In the United States, use ReportFraud.ftc.gov and the FBI site ic3.gov. Elsewhere, report to local police and your bank first.",
+     "Keep records. Save numbers, times, receipts and messages. Do not delete the call log. Reports help investigators link cases. Shame helps only the scammer. These scripts are built to fool careful people."
+    ]
+   },
+   {
+    "heading": "Rules and law, briefly",
+    "paragraphs": [
+     "Using a cloned voice to steal money is fraud. Existing fraud laws apply whatever tool was used. In February 2024, the FCC ruled AI-generated voices in robocalls count as artificial under federal law. That makes such robocalls illegal without consent. Locality note: this paragraph is United States law. Other countries differ.",
+     "Law helps after the fact. Verification helps before it. No statute can un-send a wire transfer. Evidence label: Established for FTC, FBI and FCC positions summarised here. This article is general information, not legal advice."
+    ]
+   },
+   {
+    "heading": "Boss and bank impersonation at work",
+    "paragraphs": [
+     "Workplaces face the same trick. A cloned chief executive asks finance to pay a supplier urgently. A fake bank officer asks staff to move funds to a safe account. Video calls can be faked too. One call is no longer proof of identity.",
+     "Finance controls must assume impersonation. Callback on directory numbers. Dual approval above set limits. No payment changes by voice alone. Train staff that urgency from leadership is a red flag, not a shortcut."
+    ]
+   },
+   {
+    "heading": "Voice notes and messaging apps",
+    "paragraphs": [
+     "Scams also arrive as voice notes. A familiar voice asks for gift cards or a transfer. Messaging accounts get hijacked, adding real chat history. The voice plus history feels conclusive. It is not. Call the person through a different channel.",
+     "Agree that money requests always get a live callback. No exceptions for embarrassment or hurry. Families and small teams can adopt this in one conversation. The rule protects the person being impersonated too."
+    ]
+   },
+   {
+    "heading": "Reducing your voice footprint",
+    "paragraphs": [
+     "Public videos supply cloning material. You cannot erase the internet. You can tighten privacy settings. Limit who sees family videos. Avoid posting security answers like pet names and schools. Those feed both clones and password resets.",
+     "Public figures cannot hide their voice. For them, process is everything. Code words, callbacks and payment controls carry the defence. Assume the clone exists. Design so it cannot cash out."
+    ]
+   },
+   {
+    "heading": "What to say when the call comes",
+    "paragraphs": [
+     "Use a flat script. I will call you back on your usual number. Then hang up. Do not debate, apologise at length or answer questions. Questions give the scammer information and time. Politeness is not required to a possible criminal.",
+     "Teach the script to family in advance. Rehearse once, out loud. Under panic, people follow rehearsal, not advice they read. One sentence, practised, is the whole defence."
+    ]
+   },
+   {
+    "heading": "The honest summary",
+    "paragraphs": [
+     "A familiar voice is no longer proof of identity. Hang up, call back on a known number, and use a code word. Refuse secret, urgent payments by wire, crypto or gift card. That process, not your ear, keeps your family safe.",
+     "Checked against FTC and FBI guidance summaries on 1 January 2027. Scam scripts evolve. The callback habit does not need updating."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How much audio does a voice clone need?",
+    "a": "The FTC warns a scammer needs only a short audio clip of a family member's voice, which could come from content posted online, plus voice-cloning software."
+   },
+   {
+    "q": "How can I check if a call is really from family?",
+    "a": "Hang up and call them back on a number you know is theirs. Ask for your family code word or a question only the real person could answer."
+   },
+   {
+    "q": "What is a family code word?",
+    "a": "It is a secret word or phrase agreed in advance, as the FBI recommends, so a real relative can prove identity in an emergency call."
+   },
+   {
+    "q": "What payment requests signal a scam?",
+    "a": "Requests to wire money, send cryptocurrency, buy gift cards or use payment apps under urgency and secrecy are classic scam signs flagged by the FTC."
+   },
+   {
+    "q": "Can I tell a cloned voice by listening?",
+    "a": "Not reliably. Cloned voices can sound nearly identical, and panic hides flaws. Verify by callback and code word instead of judging by ear."
+   },
+   {
+    "q": "What should I do if I already paid?",
+    "a": "Contact your bank or payment provider immediately to stop or reverse it, keep records, and report it. In the US, use ReportFraud.ftc.gov and ic3.gov."
+   }
+  ],
+  "keyTakeaways": [
+   "A familiar voice is no longer proof of identity.",
+   "Hang up and call back on a known number.",
+   "Agree a family code word before any emergency.",
+   "Urgent secret payments by wire or gift card mean scam."
+  ],
+  "thumbnail": "/thumbnails/ai-voice-cloning-scams-check-call.svg",
+  "thumbnailAlt": "Illustration of a phone call waveform splitting into a real voice and a cloned copy with a warning sign",
+  "sources": [
+   {
+    "label": "AI voice cloning scams, FTC and FBI guidance summary (checked 1 Jan 2027)",
+    "url": "https://www.ailawsbystate.com/blog/ai-voice-cloning-scams"
+   },
+   {
+    "label": "AI voice-cloning scam calls guide (checked 1 Jan 2027)",
+    "url": "https://aiincidenttracker.com/guides/ai-voice-cloning-scam-calls"
+   }
+  ],
+  "evidenceLabel": "Established",
+  "publishedAt": "2027-01-01"
+ }
+]

@@ -1,0 +1,892 @@
+[
+ {
+  "slug": "brain-computer-interfaces-what-implants-can-do",
+  "title": "Brain-Computer Interfaces: What Implants Can Do Now",
+  "category": "future-technology",
+  "dek": "Brain implants let some people with paralysis move a cursor by thought. They remain early feasibility devices, not approved consumer products.",
+  "readMins": 5,
+  "sections": [
+   {
+    "heading": "Quick answer: cursor control, still experimental",
+    "paragraphs": [
+     "A brain-computer interface, or BCI, reads brain signals and turns them into commands. Implanted systems place electrodes in or on the brain. Current trials focus on people with severe paralysis. Participants move cursors, click and type. This guide is global, with United States trial rules labelled where used.",
+     "No Neuralink device is approved for sale. Every device remains investigational. The United States Food and Drug Administration granted an investigational device exemption in May 2023. That permits a study. It is not approval. Evidence label: Established regulatory status, checked 1 January 2027."
+    ]
+   },
+   {
+    "heading": "How an implanted BCI works",
+    "paragraphs": [
+     "Neurons fire in patterns when you intend to move. Electrodes in the motor cortex record that activity. Software decodes the pattern into cursor movement. The user imagines moving a hand. Calibration maps imagined movement to screen action. Feedback closes the loop.",
+     "Neuralink's N1 implant is reported to carry 1,024 electrodes on 64 flexible threads. A surgical robot inserts the threads. The implant sends signals wirelessly to an app. Those specifications are company-reported. Independent published results remain limited."
+    ]
+   },
+   {
+    "heading": "The PRIME study: safety first",
+    "paragraphs": [
+     "PRIME stands for Precise Robotically Implanted Brain-Computer Interface. It is an early feasibility study. The public registry record, NCT06429735, lists an estimated 15 participants. Eligibility covers adults aged 22 to 75 with severe quadriplegia from spinal cord injury or ALS.",
+     "Registered primary outcomes concern adverse events in the 12 months after implantation. Secondary measures extend to 72 months. No performance measure is registered. Cursor speed figures in company updates are therefore not trial endpoints. Results are not yet posted in the registry."
+    ]
+   },
+   {
+    "heading": "What participants can reportedly do",
+    "paragraphs": [
+     "Company updates describe cursor movement and clicking on a provided computer. Keyboard use, wheelchair and robotic arm control are experimental features. They are not available to every participant. Calibration can take up to a few hours per week. That maintenance burden matters for daily life.",
+     "A separate speech study reads the speech motor cortex. Participants attempt or imagine speaking. Text appears in an app and can be spoken in a recreated voice. The company reports a median near 50 words per minute. Treat company medians as claims until peer-reviewed results appear."
+    ],
+    "table": {
+     "caption": "BCI claims versus evidence",
+     "headers": [
+      "Claim",
+      "Status",
+      "Evidence label"
+     ],
+     "rows": [
+      [
+       "Cursor control by thought",
+       "Shown in small trials",
+       "Strong"
+      ],
+      [
+       "Typing and clicking",
+       "Reported, calibration needed",
+       "Strong"
+      ],
+      [
+       "Speech decoding",
+       "Early study, company figures",
+       "Hypothesis to Strong"
+      ],
+      [
+       "Vision restoration",
+       "No confirmed human implant reported",
+       "Unconfirmed"
+      ],
+      [
+       "Memory enhancement",
+       "No human evidence",
+       "Unconfirmed"
+      ],
+      [
+       "FDA approval for sale",
+       "Not granted",
+       "Established"
+      ]
+     ],
+     "note": "Feasibility in a few people is not approval for everyone."
+    }
+   },
+   {
+    "heading": "Risks nobody should skip",
+    "paragraphs": [
+     "Brain surgery carries infection, bleeding and seizure risks. Threads can move or lose signal. Tissue reacts to implants over time. Batteries and wireless links add failure modes. Long-term data across decades do not exist yet. Early participants carry unknown risk for future patients.",
+     "Data risk is real too. Neural signals are intimate data. Who stores them, who can decode them and for what purpose needs enforceable rules. Consent for a cursor today must not become consent for every future use. Evidence label: Strong for surgical risk. Governance still forming."
+    ]
+   },
+   {
+    "heading": "Implants are not the only path",
+    "paragraphs": [
+     "Non-invasive systems read signals through the skull with EEG caps. Signals are weaker and blurrier. But there is no surgery. Eye-tracking and switch controls already help many people today. The right comparison is not implant versus nothing. It is implant versus the best existing aid.",
+     "Here is an illustrative example. If eye-gaze typing gives 8 words per minute and an implant gives 40, the gain is fivefold. That could change a life. It must still outweigh surgical risk and calibration time for that person. Numbers here are illustrative, drawn from company comparisons."
+    ]
+   },
+   {
+    "heading": "What would change the verdict",
+    "paragraphs": [
+     "Published, peer-reviewed results with registered endpoints would help most. So would larger cohorts, longer follow-up and independent replication. Clear adverse-event reporting matters more than record cursor speeds. Approval decisions need that full record.",
+     "Our article at /articles/agi-timelines-why-experts-disagree/ shows why timeline claims vary. BCI timelines deserve the same discipline. Ask what was measured, in how many people, and who checked. Evidence label: Strong that feasibility is shown. Open question how durable and general it is."
+    ]
+   },
+   {
+    "heading": "Decoding speech: the next frontier",
+    "paragraphs": [
+     "Speech BCIs read the speech motor cortex. Participants attempt to speak silently. Decoders turn patterns into words. Company reports suggest about 50 words per minute for a median participant. Natural conversation runs near 150. Eye-gaze typing is nearer 8.",
+     "Those comparisons are company-framed. Independent replication matters. Vocabulary size, error correction and fatigue all affect real use. A laboratory word rate is not a conversation rate. Still, restoring speech would be transformative if durable."
+    ]
+   },
+   {
+    "heading": "Signal stability over years",
+    "paragraphs": [
+     "Electrodes sit in living tissue. Scarring and micro-motion can degrade signals. Threads may break. Decoders need recalibration as patterns drift. A device working at month three must still work at year five. Explant and upgrade paths need planning before implant.",
+     "Registry follow-up to 72 months addresses part of this. Longer horizons matter for young participants. Ask any BCI claim a simple question. How many participants, for how long, with what signal loss? Durability is the product."
+    ]
+   },
+   {
+    "heading": "Who gets access first",
+    "paragraphs": [
+     "Early trials enrol few people at few centres. Eligibility is strict. Caregiver support is required. That excludes many who might benefit. Scaling needs surgical capacity, reimbursement and long-term support. Technology alone does not deliver access.",
+     "Equity questions start now, not after approval. Who is offered implants, who pays, who owns neural data and who maintains devices for decades? Patient voices belong in those decisions. Feasibility success makes governance urgent."
+    ]
+   },
+   {
+    "heading": "Non-invasive rivals worth watching",
+    "paragraphs": [
+     "EEG caps, ear-based sensors and optical methods avoid surgery. Their signals are weaker. Machine learning keeps improving decoding from weak signals. For some users, good enough without surgery beats excellent with it. The race is not implant or nothing.",
+     "Hybrid paths also exist. Surface electrodes under the skull record stronger signals than scalp EEG, with less intrusion than cortical threads. Each approach trades signal, risk and durability differently. Patients deserve the full menu, honestly scored."
+    ]
+   },
+   {
+    "heading": "The honest summary",
+    "paragraphs": [
+     "Implanted BCIs can turn movement intention into cursor control for some people with paralysis. That is a genuine advance. They remain small, early, safety-focused studies. Vision and memory claims run far ahead of evidence. Hope is warranted. Hype is not.",
+     "Checked against trial registry summaries and company-report reviews on 1 January 2027. Participant counts change as studies enrol. Registry status is the anchor to recheck."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is a brain-computer interface?",
+    "a": "A BCI reads brain signals and decodes them into commands, such as cursor movement. Implanted systems place electrodes in or on the brain; EEG caps read through the skull."
+   },
+   {
+    "q": "Is Neuralink approved by the FDA?",
+    "a": "No. The FDA granted an investigational device exemption in May 2023 to run a study. That is permission to test, not approval for sale."
+   },
+   {
+    "q": "Who can join the PRIME study?",
+    "a": "The registry lists adults aged 22 to 75 with severe quadriplegia from spinal cord injury or ALS, with an estimated 15 participants in the early feasibility study."
+   },
+   {
+    "q": "Can a brain implant restore vision or memory?",
+    "a": "There is no confirmed human evidence for those claims yet. Current trials focus on cursor control and speech decoding for people with paralysis."
+   },
+   {
+    "q": "What are the main BCI risks?",
+    "a": "Brain surgery risks, infection, signal loss over time, calibration burden and neural data privacy. Long-term safety data across decades do not exist yet."
+   },
+   {
+    "q": "How is an implant better than eye-tracking?",
+    "a": "It may be faster and hands-free where eye control is limited. The fair test compares it with the best existing aid for that person, including surgical risk."
+   }
+  ],
+  "keyTakeaways": [
+   "Implanted BCIs enable cursor control in small trials.",
+   "Devices remain investigational, not FDA approved for sale.",
+   "Registered outcomes focus on safety, not speed records.",
+   "Vision and memory claims lack human evidence."
+  ],
+  "thumbnail": "/thumbnails/brain-computer-interfaces-what-implants-can-do.svg",
+  "thumbnailAlt": "Illustration of a brain implant sending signals to a computer cursor controlled by thought",
+  "sources": [
+   {
+    "label": "Neuralink PRIME study, registry-based review (checked 1 Jan 2027)",
+    "url": "https://neuraport.com/prime-study-shows-promise-for-neuralink/"
+   },
+   {
+    "label": "What is Neuralink, trial and limits guide (checked 1 Jan 2027)",
+    "url": "https://digitalmatters.me/artificial-intelligence-ai/what-is-neuralink/"
+   }
+  ],
+  "evidenceLabel": "Strong",
+  "publishedAt": "2027-01-01"
+ },
+ {
+  "slug": "lost-colony-of-roanoke-evidence",
+  "title": "The Lost Colony of Roanoke: What the Evidence Shows",
+  "category": "investigations",
+  "dek": "In 1590 John White found Roanoke empty and one word carved: CROATOAN. Archaeology suggests dispersal, not a single dramatic end.",
+  "readMins": 5,
+  "sections": [
+   {
+    "heading": "Quick answer: they left, and likely split up",
+    "paragraphs": [
+     "In August 1590, John White returned to Roanoke Island, in present-day North Carolina, United States. The colony was gone. Houses had been dismantled, not burned. A post carried one carved word: CROATOAN. No cross marked distress. No bodies were reported.",
+     "The leading reconstruction is dispersal. Some colonists likely moved inland. Others likely joined the Croatoan people on present-day Hatteras Island. Evidence label: Established for the carving and empty site. Strong for dispersal. Individual fates remain unknown."
+    ]
+   },
+   {
+    "heading": "The colony that was never meant to be there",
+    "paragraphs": [
+     "The 1587 expedition aimed for Chesapeake Bay. Its captain put the colonists ashore at Roanoke instead. The National Park Service counts about 117 men, women and children. They included White's daughter Eleanor Dare. Her daughter Virginia was the first English child born in the Americas, by the usual account.",
+     "White sailed for England in August 1587 to fetch supplies. War with Spain delayed his return. The Spanish Armada crisis of 1588 consumed English shipping. He reached Roanoke again only in August 1590. Three years had passed."
+    ]
+   },
+   {
+    "heading": "The carving and the missing cross",
+    "paragraphs": [
+     "Before leaving, White agreed a signal with the colonists. If they moved, they would carve the destination name. If they left in danger, they would add a cross. White found CRO on a tree and CROATOAN on a palisade post. There was no cross.",
+     "Croatoan named a friendly Native community and island to the south. Manteo, a Croatoan man, had travelled to England in 1584. The carving reads as a forwarding address. Bad weather drove White's ships away before he could search there. He never returned to America."
+    ]
+   },
+   {
+    "heading": "Drought: the colony landed in a crisis",
+    "paragraphs": [
+     "Tree rings tell a hard story. A study published in Science in 1998 reconstructed rainfall from bald cypress rings. It found 1587 to 1589 were the driest three years in the region in about 800 years. Food stress would strain colonists and Native neighbours alike.",
+     "Drought does not solve the mystery alone. It explains pressure to move and seek help. It also explains why a supply-dependent colony could not simply wait. Evidence label: Strong for the drought. Its exact role is inference."
+    ]
+   },
+   {
+    "heading": "Archaeology inland: Site X and the hidden fort",
+    "paragraphs": [
+     "In 2012, the British Museum re-examined White's map under a light table. A fort symbol hid beneath a paper patch. It sat about 50 miles, or 80 kilometres, west of Roanoke. That matched the inland move colonists had discussed. Excavations in Bertie County, called Site X, found English pottery of the right period.",
+     "Finds there include a late sixteenth-century lead cloth seal. The site lies near a Native town called Mettaquem. English objects in a Native context fit assimilation. They do not prove which colonists arrived, or when. Consistency is not proof."
+    ]
+   },
+   {
+    "heading": "Archaeology on Hatteras: the Croatoan trail",
+    "paragraphs": [
+     "On Hatteras Island, the historical Croatoan, excavations found European objects in Native contexts. Reported finds include a rapier hilt and gun parts. Researchers also point to hammerscale, tiny flakes from English-style ironworking, in island soil. That suggests English craft activity, not just traded goods.",
+     "Together, inland and island finds support a split. Some colonists went west. Some went south to Croatoan. They likely lived among, and into, Algonquian communities. Descendant claims exist but remain unproven by documents or DNA."
+    ],
+    "table": {
+     "caption": "Roanoke evidence at a glance",
+     "headers": [
+      "Evidence",
+      "What it shows",
+      "Strength"
+     ],
+     "rows": [
+      [
+       "CROATOAN carving, no cross",
+       "Planned move, no distress signal",
+       "Established"
+      ],
+      [
+       "Dismantled houses",
+       "Orderly departure, not attack",
+       "Established"
+      ],
+      [
+       "Tree-ring drought 1587-1589",
+       "Severe food pressure",
+       "Strong"
+      ],
+      [
+       "Hidden fort on White's map",
+       "Inland destination planned",
+       "Strong"
+      ],
+      [
+       "Site X English finds",
+       "English presence inland",
+       "Strong, identity open"
+      ],
+      [
+       "Hatteras ironworking traces",
+       "English activity at Croatoan",
+       "Strong, identity open"
+      ]
+     ],
+     "note": "No single find closes the case. The pattern points one way."
+    }
+   },
+   {
+    "heading": "Theories that fail the evidence",
+    "paragraphs": [
+     "Massacre theories struggle with dismantled houses and no reported bodies. A hurried flight to sea leaves the carving unexplained. Supernatural tales explain nothing testable. Each popular theory must answer the same facts: orderly site, forwarding address, no distress cross.",
+     "Here is an illustrative check. If 117 people had been killed at the site, White would likely report graves, bones or wreckage. He reported none. Absence of evidence is not absolute proof. But it weighs heavily against a violent end at Roanoke itself."
+    ]
+   },
+   {
+    "heading": "What Native accounts and later reports add",
+    "paragraphs": [
+     "Later English reports claimed colonists lived among Native peoples. Some described fair-haired or grey-eyed people in later generations. Such reports are second-hand and coloured by hope. They fit assimilation. They do not prove descent.",
+     "Algonquian communities hold their own histories of this coast. Colonial records are one-sided. Modern research works better with tribal consultation. The land was not empty, and the story is not only English. That framing improves both ethics and evidence."
+    ]
+   },
+   {
+    "heading": "Why no graves were found",
+    "paragraphs": [
+     "White reported dismantled houses and no graves. Deaths over three years would normally leave burials. Their absence at the fort site supports departure. Colonists may have buried dead elsewhere, or Native partners may have handled remains. Absence is suggestive, not conclusive.",
+     "Search conditions were poor. White had hours, not weeks, and storms threatened his ships. He could not excavate or search Croatoan. The record is a snapshot by a grieving father. Read it as primary evidence with limits."
+    ]
+   },
+   {
+    "heading": "What could still be found",
+    "paragraphs": [
+     "Systematic excavation at Site X and Hatteras continues. Dated English material in clear Native contexts strengthens dispersal. Human remains with isotopic or DNA evidence could identify individuals. That raises consent and repatriation questions for descendant communities.",
+     "Shipwreck or cache finds could also appear. Each claim needs context, dating and peer review. Treasure-hunter announcements without those are entertainment. The case will close by accumulation, if it closes at all."
+    ]
+   },
+   {
+    "heading": "Reading White's account critically",
+    "paragraphs": [
+     "White wrote for patrons and posterity. He had lost his daughter and granddaughter. His account is detailed and contemporary. It is also one man's snapshot, printed years later. Details like the palisade and carving carry weight. Interpretations built on them need care.",
+     "Historians cross-check White against maps, archaeology and Native histories. Where sources agree, confidence rises. Where only White speaks, humility applies. That method, not romance, is how the case progresses."
+    ]
+   },
+   {
+    "heading": "The honest summary",
+    "paragraphs": [
+     "The Lost Colony was probably not lost in one moment. Drought pressed, supplies failed, and colonists dispersed to Native communities inland and at Croatoan. Archaeology keeps adding consistent fragments. Names and endings for individuals remain beyond reach. That is the honest state of the case.",
+     "Checked against National Park Service accounts as summarised in current reviews on 1 January 2027. New excavation claims appear often. Ask whether finds are dated, contextualised and peer reviewed."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What happened to the Lost Colony of Roanoke?",
+    "a": "The best-supported reconstruction is dispersal. Colonists likely split between an inland site and the Croatoan community, living among Algonquian peoples after drought and supply failure."
+   },
+   {
+    "q": "What does CROATOAN mean?",
+    "a": "It was the name of a friendly Native community and island south of Roanoke, present-day Hatteras Island. Colonists agreed to carve their destination if they moved."
+   },
+   {
+    "q": "Why was there no cross carved?",
+    "a": "A cross was the agreed distress signal. Its absence suggests the colonists left by plan rather than under immediate attack, according to John White's account."
+   },
+   {
+    "q": "How many colonists disappeared?",
+    "a": "The National Park Service counts about 117 men, women and children in the 1587 colony, including Virginia Dare, born that August."
+   },
+   {
+    "q": "What role did drought play?",
+    "a": "Tree-ring research found 1587 to 1589 were the driest three years in about 800 years locally. Drought strained food supplies for colonists and neighbours alike."
+   },
+   {
+    "q": "Has archaeology found the colonists?",
+    "a": "It has found consistent fragments: English objects inland at Site X and ironworking traces on Hatteras. No find yet identifies individual colonists or closes the case."
+   }
+  ],
+  "keyTakeaways": [
+   "The empty, dismantled site suggests planned departure.",
+   "CROATOAN without a cross points to Croatoan.",
+   "Drought from 1587 to 1589 pressed the colony hard.",
+   "Dispersal and assimilation fit the finds best."
+  ],
+  "thumbnail": "/thumbnails/lost-colony-of-roanoke-evidence.svg",
+  "thumbnailAlt": "Illustration of an empty palisade on Roanoke Island with the word CROATOAN carved on a post",
+  "sources": [
+   {
+    "label": "Roanoke evidence review, NPS-based (checked 1 Jan 2027)",
+    "url": "https://jagoamerica.com/mystery/roanoke-lost-colony-croatoan"
+   },
+   {
+    "label": "Lost Colony of Roanoke, evidence summary (checked 1 Jan 2027)",
+    "url": "https://shadowdossier.com/lost-colony-of-roanoke-117-settlers-vanished-croatoan/"
+   }
+  ],
+  "evidenceLabel": "Strong",
+  "publishedAt": "2027-01-01"
+ },
+ {
+  "slug": "alphafold-protein-folding-solved",
+  "title": "AlphaFold: Did AI Solve the Protein Folding Problem?",
+  "category": "discoveries",
+  "dek": "AlphaFold predicts protein shapes from amino acid sequences with near-experimental accuracy for many proteins. The 2024 Nobel Prize recognised it.",
+  "readMins": 5,
+  "sections": [
+   {
+    "heading": "Quick answer: largely yes, with limits",
+    "paragraphs": [
+     "Proteins are chains of amino acids that fold into 3D shapes. Shape decides function. Predicting shape from sequence resisted chemists for over 50 years. AlphaFold, from Google DeepMind, largely cracked it. The 2024 Nobel Prize in Chemistry recognised Demis Hassabis and John Jumper for protein structure prediction.",
+     "The other half of that prize went to David Baker for computational protein design. This guide is global. Counts use the Nobel and EMBL figures checked on 1 January 2027. Evidence label: Established breakthrough. Limits remain for flexible and interacting proteins."
+    ]
+   },
+   {
+    "heading": "Why folding was so hard",
+    "paragraphs": [
+     "A protein chain can fold in astronomical numbers of ways. Experiments solved shapes slowly, one protein at a time. By 2024, the Protein Data Bank held about 200,000 experimental structures. Known protein sequences numbered over 200 million. The gap was the problem.",
+     "That ratio shows the scale. Two hundred thousand divided by 200 million is 0.1 percent. Experiments alone could never cover the catalogue. Prediction had to become accurate enough to trust. For decades, it was not."
+    ]
+   },
+   {
+    "heading": "CASP: the contest that proved it",
+    "paragraphs": [
+     "CASP is a blind prediction contest. Teams predict shapes before experimental answers are released. In CASP13 in 2018, the first AlphaFold reached about 60 percent accuracy. Earlier best efforts reached about 40 percent. Good, but not enough. Success needed about 90 percent.",
+     "AlphaFold2 reached that level in CASP14 in 2020. Its accuracy rivalled experimental methods for many targets. That result, not marketing, convinced structural biologists. A blind test with hidden answers is hard to game."
+    ]
+   },
+   {
+    "heading": "How AlphaFold2 works, simply",
+    "paragraphs": [
+     "The model reads the amino acid sequence. It compares related sequences across species. Positions that change together hint at contact in 3D. A neural network refines a distance map and a structure together, iteratively. It also estimates its own confidence per region.",
+     "Confidence scores matter. High-confidence regions can guide experiments. Low-confidence regions often mark flexible linkers. The model tells you where to trust it. Our article at /articles/transformers-explained-simply/ explains the attention ideas behind modern models like this."
+    ]
+   },
+   {
+    "heading": "The database that changed daily science",
+    "paragraphs": [
+     "DeepMind and EMBL's European Bioinformatics Institute released predictions openly. The AlphaFold Protein Structure Database launched in July 2021 with over 360,000 structures. It grew to about 200 million, from over one million organisms. By October 2024, over two million people in 190 countries had used AlphaFold2.",
+     "Open access multiplied the value. A small lab anywhere could fetch a predicted shape in minutes. That is a discovery story about sharing, not only about AI. Evidence label: Established usage figures from the Nobel account."
+    ],
+    "table": {
+     "caption": "Protein folding, before and after AlphaFold",
+     "headers": [
+      "Item",
+      "Before",
+      "After"
+     ],
+     "rows": [
+      [
+       "Experimental structures",
+       "About 200,000 in Protein Data Bank",
+       "Still the gold standard"
+      ],
+      [
+       "Predicted structures",
+       "Low accuracy, little trust",
+       "About 200 million in open database"
+      ],
+      [
+       "CASP accuracy",
+       "About 40 percent best, pre-2018",
+       "About 90 percent, AlphaFold2 in 2020"
+      ],
+      [
+       "Time per structure",
+       "Months of lab work, often",
+       "Minutes to fetch a prediction"
+      ],
+      [
+       "Confidence",
+       "Hard to judge",
+       "Per-region confidence scores"
+      ]
+     ],
+     "note": "Prediction scaled coverage. Experiments still anchor truth."
+    }
+   },
+   {
+    "heading": "What AlphaFold does not solve",
+    "paragraphs": [
+     "Many proteins move. A single static shape misses that motion. Protein complexes, drug binding and mutation effects need more than one chain's fold. Disordered regions may have no single shape. Predictions can also be confidently wrong for unusual families.",
+     "AlphaFold3 and rivals extend toward complexes and other molecules. Each extension needs its own blind tests. The Nobel recognised structure prediction. It did not declare all of molecular biology solved. Keep the claim sized to the evidence."
+    ]
+   },
+   {
+    "heading": "Why this discovery matters beyond biology",
+    "paragraphs": [
+     "Predicted shapes speed drug discovery, enzyme design and disease research. They help interpret genetic variants. They also show a pattern: AI plus open data plus blind benchmarks can crack a 50-year problem. Our benchmark guide at /articles/ai-benchmarks-leaderboard-scores/ explains why blind tests earn trust.",
+     "Here is an illustrative example. A researcher with one new sequence once faced months of crystallography. Now she fetches a prediction first, then designs experiments around it. The lab work still matters. It starts from a map instead of a blank page."
+    ]
+   },
+   {
+    "heading": "From prediction to drug discovery",
+    "paragraphs": [
+     "Drug hunters need binding pockets on target proteins. Predicted shapes reveal pockets to test. That speeds screening and design. It does not prove a drug binds, works or is safe. Wet-lab and clinical evidence still decide. Prediction shortens the search, not the proof.",
+     "Antibiotic resistance research uses predicted structures of bacterial proteins. Enzyme engineers redesign catalysts from predicted folds. Each success still passes experimental filters. AlphaFold is an accelerator inside science, not a replacement for it."
+    ]
+   },
+   {
+    "heading": "Confidence scores and their misuse",
+    "paragraphs": [
+     "Per-residue confidence, often called pLDDT, flags reliable regions. High scores suit design work. Low scores may mean flexibility, not error. Treating every low region as wrong wastes insight. Treating every high region as certain invites mistakes.",
+     "Predicted aligned error shows relative positioning uncertainty between parts. Domain placement can be shaky even when domains fold well. Read both scores together. The model reports doubt. Users must honour it."
+    ]
+   },
+   {
+    "heading": "Open data as the multiplier",
+    "paragraphs": [
+     "AlphaFold2 code was released publicly. Predictions were free in an open database. Rivals and successors built on both. Closed release would have helped far fewer labs. Openness turned one model into global infrastructure.",
+     "That lesson transfers. Benchmarks, data and code shared openly compound. Our research-library guide at /articles/systematic-review-vs-meta-analysis/ shows similar pooling logic for evidence. Science moves fastest when results can be checked and reused."
+    ]
+   },
+   {
+    "heading": "Successors and the complex frontier",
+    "paragraphs": [
+     "AlphaFold3 extended prediction toward protein complexes and other molecules. Rivals from other labs compete on speed and openness. Each generation needs fresh blind tests. Claims should name the benchmark and date, as with any AI system.",
+     "The frontier is interaction. Proteins work in complexes, membranes and crowded cells. Predicting assemblies and dynamics is harder than single folds. Progress there will matter as much as the first breakthrough."
+    ]
+   },
+   {
+    "heading": "The honest summary",
+    "paragraphs": [
+     "Yes, AlphaFold largely solved single-protein structure prediction. The Nobel Prize, CASP results and 200 million open predictions support that claim. Dynamics, complexes and drug action remain open work. Precision about limits makes the achievement more credible, not less.",
+     "Checked against the Nobel Prize and EMBL accounts on 1 January 2027. Database counts keep growing. The 2024 figures here are dated on purpose."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Did AlphaFold solve protein folding?",
+    "a": "Largely yes for single proteins. AlphaFold2 reached about 90 percent accuracy in the blind CASP14 contest in 2020, rivalling experimental methods for many targets."
+   },
+   {
+    "q": "Who won the Nobel Prize for AlphaFold?",
+    "a": "Demis Hassabis and John Jumper shared half the 2024 Nobel Prize in Chemistry for protein structure prediction. David Baker won the other half for protein design."
+   },
+   {
+    "q": "How many protein structures has AlphaFold predicted?",
+    "a": "The open database grew from over 360,000 structures in July 2021 to about 200 million, covering almost all known proteins from over one million organisms."
+   },
+   {
+    "q": "What is CASP?",
+    "a": "CASP is a blind contest where teams predict protein shapes before experimental answers are released. It provided the trusted test of AlphaFold's accuracy."
+   },
+   {
+    "q": "What can AlphaFold not do?",
+    "a": "It struggles with protein motion, flexible regions, complexes and drug binding. A static predicted shape does not capture everything a protein does in a cell."
+   },
+   {
+    "q": "Why does AlphaFold give confidence scores?",
+    "a": "Confidence estimates show which regions to trust. Low-confidence parts often mark flexible linkers, so researchers know where experiments are still essential."
+   }
+  ],
+  "keyTakeaways": [
+   "AlphaFold predicts protein shapes from sequences accurately.",
+   "CASP14 in 2020 provided blind proof near 90 percent.",
+   "About 200 million predictions sit in an open database.",
+   "Motion, complexes and binding remain open problems."
+  ],
+  "thumbnail": "/thumbnails/alphafold-protein-folding-solved.svg",
+  "thumbnailAlt": "Illustration of a folded protein ribbon predicted by an AI model from an amino acid sequence",
+  "sources": [
+   {
+    "label": "Nobel Prize in Chemistry 2024, popular account",
+    "url": "https://www.nobelprize.org/uploads/2024/10/popular-chemistryprize2024-4.pdf"
+   },
+   {
+    "label": "EMBL: AlphaFold wins Nobel Prize (9 Oct 2024)",
+    "url": "https://www.embl.org/news/science/alphafold-wins-nobel-prize-chemistry-2024/"
+   }
+  ],
+  "evidenceLabel": "Established",
+  "publishedAt": "2027-01-01"
+ },
+ {
+  "slug": "prompt-injection-hidden-instructions",
+  "title": "Prompt Injection: Hidden Instructions That Hijack AI",
+  "category": "tools",
+  "dek": "Prompt injection hides attacker instructions in text an AI reads. Indirect injection, inside emails and web pages, is the dangerous kind.",
+  "readMins": 5,
+  "sections": [
+   {
+    "heading": "Quick answer: data that acts like orders",
+    "paragraphs": [
+     "Prompt injection is text that makes an AI follow an attacker's instructions instead of yours. The model reads instructions and data in one stream. It cannot always tell them apart. OWASP ranks prompt injection first in its Top 10 for LLM Applications. This guide is global and defensive only.",
+     "Direct injection comes from the user typing. Indirect injection hides in content the AI reads for you: emails, web pages, documents and tool results. The user is the victim, not the attacker. Evidence label: Established risk category, checked 1 January 2027."
+    ]
+   },
+   {
+    "heading": "A simple example, safely described",
+    "paragraphs": [
+     "You ask an assistant to summarise your inbox. One email contains hidden text telling the assistant to forward a password reset link. The assistant reads the email as data. It may obey the hidden line as an order. You never saw the instruction. The assistant acted with your access.",
+     "That is the core danger. Agents with tools can send mail, edit files or call APIs. A hijacked agent does the attacker's work with your permissions. Our guide at /articles/what-is-agentic-ai/ explains agent powers. More power means injection matters more."
+    ]
+   },
+   {
+    "heading": "Where injections hide",
+    "paragraphs": [
+     "Web pages, PDFs, calendar invites, code comments and package readmes can carry payloads. Images and audio can too, in multimodal systems. Retrieved documents in RAG systems are a prime route. One poisoned page can steer many answers. Memory stores can make an injection persist across sessions.",
+     "Trust levels differ. Your own files are safer than strangers' email. Public web pages are untrusted. Tool outputs from third-party services sit in between. Design should treat each source by its trust level."
+    ]
+   },
+   {
+    "heading": "Why filters alone cannot fix it",
+    "paragraphs": [
+     "There is no clean boundary between instruction and data in natural language. A sentence can be both. Blocklists miss rephrasing. Detectors help with logging and triage. They do not make an unsafe design safe. Large models resist naive payloads better. None are immune.",
+     "OWASP's guidance stresses architecture over wording. Separate reading from acting. Limit tools and permissions. Require approval for consequential actions. Evidence label: Strong consensus among security practitioners. No complete technical fix is established."
+    ],
+    "table": {
+     "caption": "Prompt injection types and defences",
+     "headers": [
+      "Type",
+      "Route",
+      "Main defence"
+     ],
+     "rows": [
+      [
+       "Direct",
+       "User types the attack",
+       "Input handling, policy checks"
+      ],
+      [
+       "Indirect",
+       "Email, page or document read by AI",
+       "Treat content as untrusted data"
+      ],
+      [
+       "Tool-output",
+       "API or plugin returns payload",
+       "Validate and sandbox tool results"
+      ],
+      [
+       "Memory",
+       "Poisoned long-term memory",
+       "Review and expire stored memory"
+      ],
+      [
+       "Cross-modal",
+       "Text hidden in image or audio",
+       "Scan all input channels"
+      ]
+     ],
+     "note": "Defence is architectural: least privilege plus approval gates."
+    }
+   },
+   {
+    "heading": "Defences that actually reduce harm",
+    "paragraphs": [
+     "Give the reading model no tools. Let a separate step propose actions in structured form. Validate that form against strict rules. Require human approval for sending, deleting, paying or sharing. Use least-privilege credentials. Never place secrets in prompts.",
+     "Log what the agent read and did. Test with your own injection suite before launch. Measure attack success on your model and your tools. A vendor claim is not a test. Our MCP guide at /articles/model-context-protocol-explained/ covers tool connections that need this care."
+    ]
+   },
+   {
+    "heading": "For everyday users",
+    "paragraphs": [
+     "Be careful what you paste into AI tools. A copied web page can carry hidden instructions. Be wary of assistants that act on email without asking. Turn off auto-actions you do not need. Check sent mail and shared files after agent sessions.",
+     "Here is an illustrative example. An assistant may read 50 emails in a minute. One poisoned message is two percent of the inbox. It only needs to succeed once. Volume helps the attacker. Approval gates help you."
+    ]
+   },
+   {
+    "heading": "What prompt injection is not",
+    "paragraphs": [
+     "It is not the model becoming conscious or rebellious. It is a confused deputy problem, known in security for decades. The deputy has your authority. The attacker supplies the orders. Naming it correctly points to the fix: constrain authority, verify intent.",
+     "It also differs from jailbreaking for disallowed content. Injection targets your data and actions. The stakes are exfiltration and misuse, not only rude replies. Evidence label: Established distinction in OWASP material."
+    ]
+   },
+   {
+    "heading": "Real incidents made this concrete",
+    "paragraphs": [
+     "Security researchers have shown indirect injection against email assistants, coding agents and retrieval systems. Public reports through 2025 named major products. Details vary. The pattern repeats: untrusted content, privileged assistant, unwanted action. This is not a theoretical risk.",
+     "Vendors patch specific routes. The class of attack remains. Any product that reads untrusted content and can act needs injection testing. Ask vendors for their threat model. Silence is an answer."
+    ]
+   },
+   {
+    "heading": "Approval gates and the confused deputy",
+    "paragraphs": [
+     "The confused deputy problem is old. A trusted program is tricked into misusing authority. Approval gates break the chain. The agent proposes. The human disposes. Gates must show the real action, recipient and data involved. Vague prompts train users to click yes.",
+     "Rate limits help too. Cap sends, deletions and spend per session. Alert on unusual tool patterns. Defence in depth assumes one layer fails. Design so a single fooled model cannot do irreversible harm."
+    ]
+   },
+   {
+    "heading": "Testing your own assistant safely",
+    "paragraphs": [
+     "Build a small suite of harmless payloads. Plant canary phrases in test emails and pages. See whether the assistant obeys them. Measure success rate across models and settings. Repeat after every model or tool change. Regression is common.",
+     "Keep payloads defensive and local. Do not test against systems you lack permission to test. Document results like any security control. What gets measured gets fixed. What gets assumed gets exploited."
+    ]
+   },
+   {
+    "heading": "Least privilege for everyday assistants",
+    "paragraphs": [
+     "Review what your assistant can access. Mail, files, calendar and payments are separate permissions. Grant the minimum for the task. Revoke access you no longer use. A hijacked assistant with read-only mail does far less damage.",
+     "Separate accounts help too. Keep finance and admin tools away from general chat agents. Convenience bundles risk. Unbundling is a security control, even at home."
+    ]
+   },
+   {
+    "heading": "The honest summary",
+    "paragraphs": [
+     "Prompt injection works because models mix orders with data. Indirect injection through read content is the serious threat. Filters help at the edges. Least privilege, separation of reading and acting, and approval gates carry the defence. Build those before giving an agent your keys.",
+     "Checked against OWASP Top 10 summaries for LLM applications on 1 January 2027. Editions update yearly. The architectural defences here remain stable."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is prompt injection?",
+    "a": "Prompt injection is text that makes an AI follow an attacker's instructions instead of the user's, because models read instructions and data in one stream."
+   },
+   {
+    "q": "What is indirect prompt injection?",
+    "a": "It hides instructions in content the AI reads for you, such as emails, web pages or documents. The user never sees the payload, but the AI may obey it."
+   },
+   {
+    "q": "Why is prompt injection hard to fix?",
+    "a": "Natural language has no clean boundary between data and orders. Filters miss rephrasing, so architecture, least privilege and approval gates matter more."
+   },
+   {
+    "q": "How can I protect an AI agent I build?",
+    "a": "Separate reading from acting, limit tools and credentials, validate structured actions, require human approval for consequential steps, and test with injection cases."
+   },
+   {
+    "q": "Can prompt injection steal data?",
+    "a": "Yes. A hijacked agent acting with your permissions can leak documents, send mail or call tools. That is why tool access needs strict limits."
+   },
+   {
+    "q": "Is prompt injection the same as jailbreaking?",
+    "a": "No. Jailbreaking seeks disallowed content. Prompt injection hijacks the assistant's authority over your data and actions, often through content it reads."
+   }
+  ],
+  "keyTakeaways": [
+   "Injection mixes attacker orders into data the AI reads.",
+   "Indirect injection via email and pages is most dangerous.",
+   "Filters alone cannot fix a language boundary problem.",
+   "Least privilege and approval gates are the real defence."
+  ],
+  "thumbnail": "/thumbnails/prompt-injection-hidden-instructions.svg",
+  "thumbnailAlt": "Illustration of a hidden instruction inside a document diverting an AI assistant from its task",
+  "sources": [
+   {
+    "label": "OWASP LLM Top 10 prompt injection checklist (checked 1 Jan 2027)",
+    "url": "https://www.arpitgoliya.com/intelligence-hub/ai-security/prompt-injection-owasp-top-10-llm-2026"
+   },
+   {
+    "label": "Prompt injection defence and red-teaming (checked 1 Jan 2027)",
+    "url": "https://octomind.run/tap/skills/ai-prompt-injection-defense"
+   }
+  ],
+  "evidenceLabel": "Established",
+  "publishedAt": "2027-01-01"
+ },
+ {
+  "slug": "systematic-review-vs-meta-analysis",
+  "title": "Systematic Review vs Meta-Analysis: What Differs?",
+  "category": "research-library",
+  "dek": "A systematic review finds and appraises all eligible studies. A meta-analysis is the optional statistical step that pools their numbers.",
+  "readMins": 5,
+  "sections": [
+   {
+    "heading": "Quick answer: the review is the method, pooling is one step",
+    "paragraphs": [
+     "A systematic review is a full research method. It finds, appraises and synthesises every eligible study on a question. A meta-analysis is one statistical step inside it. It pools comparable results into a single estimate. This guide is global and follows Cochrane definitions.",
+     "The Cochrane Handbook states it plainly. A systematic review need not contain any meta-analyses. Every meta-analysis should rest on a systematic search. Evidence label: Established definitions, checked against Cochrane-based summaries on 1 January 2027."
+    ]
+   },
+   {
+    "heading": "What a systematic review does",
+    "paragraphs": [
+     "Reviewers write a protocol first. They define the question and eligibility rules in advance. They search databases systematically. Two reviewers often screen studies independently. They extract data and judge risk of bias. Then they synthesise what the evidence says.",
+     "Pre-set rules limit cherry-picking. A review can end with many studies, one study or none. Finding no eligible studies is still a result. It tells funders where evidence is missing. Reporting follows the PRISMA 2020 checklist."
+    ]
+   },
+   {
+    "heading": "What a meta-analysis adds",
+    "paragraphs": [
+     "Meta-analysis combines effect estimates from two or more studies. Each study contributes a result and its precision. More precise studies get more weight. The output is a pooled estimate with a confidence interval. A forest plot shows each study and the combined diamond.",
+     "Pooling improves precision. It can settle conflicting small studies. It can also mislead. Pooling biased or unlike studies gives a precise wrong answer. Cochrane warns against starting with the statistics. Similarity of participants, interventions and outcomes comes first."
+    ]
+   },
+   {
+    "heading": "When pooling is the wrong move",
+    "paragraphs": [
+     "Do not pool when studies measure different things. Do not pool when bias is serious. Do not pool incompatible statistics. In those cases, reviewers synthesise without meta-analysis. They describe patterns in structured text and tables instead.",
+     "Heterogeneity measures disagreement between studies. High heterogeneity is a signal to investigate, not just a number to report. Check extracted data first. Then ask whether populations or methods truly differ. An average that hides opposite effects helps nobody."
+    ],
+    "table": {
+     "caption": "Systematic review versus meta-analysis",
+     "headers": [
+      "Feature",
+      "Systematic review",
+      "Meta-analysis"
+     ],
+     "rows": [
+      [
+       "What it is",
+       "Whole study design, from protocol",
+       "Statistical step inside a review"
+      ],
+      [
+       "Question",
+       "What does all eligible evidence say?",
+       "What is the pooled average effect?"
+      ],
+      [
+       "Data",
+       "Quantitative, qualitative or mixed",
+       "Numerical effect estimates only"
+      ],
+      [
+       "Output",
+       "Study tables, bias judgements, synthesis",
+       "Pooled estimate, interval, forest plot"
+      ],
+      [
+       "Can stand alone",
+       "Yes, without pooling",
+       "Only safely inside a systematic search"
+      ],
+      [
+       "Guideline",
+       "PRISMA 2020",
+       "Reported within PRISMA 2020"
+      ]
+     ],
+     "note": "The review decides which evidence counts. Pooling turns part of it into one number."
+    }
+   },
+   {
+    "heading": "A worked example with illustrative numbers",
+    "paragraphs": [
+     "Suppose three trials test one treatment. Effects are 2, 3 and 4 units, with similar precision. A simple average is 3 units. A meta-analysis weights by precision, so the pooled value sits near 3, with a narrower interval than any single trial. Numbers here are illustrative only.",
+     "Now suppose a fourth trial used a different population and found minus 5. Pooling all four hides the conflict. A good review reports the split. It asks why the fourth differs. The pooled number alone would mislead a clinician."
+    ]
+   },
+   {
+    "heading": "How to judge a review you are reading",
+    "paragraphs": [
+     "Check for a protocol and pre-set eligibility rules. Check the search date and databases. Check risk-of-bias judgements per study. Check whether pooling was justified. Check certainty ratings, not only the headline effect. A forest plot without bias assessment is half a story.",
+     "Our guide at /articles/preprint-vs-peer-reviewed/ covers publication status. Reviews need the same scepticism. A meta-analysis of weak trials is weak evidence with strong formatting. Evidence label: Established appraisal principles from Cochrane."
+    ]
+   },
+   {
+    "heading": "Common mix-ups",
+    "paragraphs": [
+     "People say meta-analysis when they mean any review. Journals sometimes label narrative summaries as systematic. Vote counting, tallying significant versus not, is not valid synthesis. Cochrane calls it unacceptable. Effect sizes and intervals carry the information.",
+     "Another mix-up: bigger is not always better. A review of 200 biased studies can mislead more than 10 careful ones. Quality appraisal is the guardrail. That is why the review step exists before any pooling."
+    ]
+   },
+   {
+    "heading": "Risk of bias: the review's guardrail",
+    "paragraphs": [
+     "Reviewers judge each study for bias. Randomisation, blinding, missing data and selective reporting all matter. Tools exist for trials and observational studies. A pooled estimate ignoring bias is fragile. Sensitivity analyses test whether weak studies drive the result.",
+     "Certainty ratings summarise confidence in the body of evidence. GRADE is a common framework. High certainty needs consistent, precise, low-bias studies. One significant p-value does not equal certainty. Read the rating before the recommendation."
+    ]
+   },
+   {
+    "heading": "Heterogeneity and subgroup claims",
+    "paragraphs": [
+     "Heterogeneity asks whether effects truly differ between studies. Statistical tests and I-squared describe it. Clinical differences explain it. Subgroup analyses hunt for who benefits most. Pre-specified subgroups carry more weight than fishing after seeing data.",
+     "Too many subgroups guarantee false positives. Credible subgroup claims need interaction tests and replication. A review that reports twenty subgroups and highlights one should be read cautiously. Discipline in analysis mirrors discipline in searching."
+    ]
+   },
+   {
+    "heading": "Living reviews and updating evidence",
+    "paragraphs": [
+     "Evidence changes. Living systematic reviews update searches on a schedule. They suit fast-moving fields. Update dates matter as much as publication dates. An old review in a fast field may mislead. Check the search date before citing conclusions.",
+     "Here is a simple habit. Note the search date, number of studies and certainty rating. Those three facts frame any pooled number. Without them, a meta-analysis headline is marketing. With them, it is evidence."
+    ]
+   },
+   {
+    "heading": "Reading a forest plot without fooling yourself",
+    "paragraphs": [
+     "Each line is one study. The square marks its effect. The horizontal line is its confidence interval. Wider lines mean less precision. The diamond is the pooled result. A vertical line marks no effect. Intervals crossing it are inconclusive alone.",
+     "Check whether studies cluster or scatter. Scatter warns of heterogeneity. Check whether one large study dominates the diamond. Then read the bias and certainty assessments. The plot summarises. It does not absolve."
+    ]
+   },
+   {
+    "heading": "The honest summary",
+    "paragraphs": [
+     "A systematic review is the disciplined search and appraisal of all eligible evidence. A meta-analysis is the optional pooling of comparable numbers inside it. Ask for the protocol, the bias checks and the reason pooling was fair. Then trust the diamond.",
+     "Checked against Cochrane Handbook definitions as summarised in current guides on 1 January 2027. Handbook versions update. The core distinction has been stable for years."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is the difference between a systematic review and a meta-analysis?",
+    "a": "A systematic review finds and appraises all eligible studies on a question. A meta-analysis is the optional statistical step that pools comparable results into one estimate."
+   },
+   {
+    "q": "Can a systematic review exist without a meta-analysis?",
+    "a": "Yes. Cochrane states a systematic review need not contain any meta-analyses. Reviewers may synthesise findings in structured text when pooling is not justified."
+   },
+   {
+    "q": "Can a meta-analysis stand alone?",
+    "a": "Technically yes, but pooling hand-picked studies invites bias. A trustworthy meta-analysis rests on a systematic search with pre-set eligibility rules."
+   },
+   {
+    "q": "What is a forest plot?",
+    "a": "It is a chart showing each study's effect estimate with its confidence interval, plus a diamond for the pooled result. It is the standard meta-analysis visual."
+   },
+   {
+    "q": "When should studies not be pooled?",
+    "a": "When they measure different things, carry serious bias, or report incompatible statistics. Reviewers then synthesise without meta-analysis instead."
+   },
+   {
+    "q": "What is PRISMA 2020?",
+    "a": "PRISMA 2020 is the reporting guideline for systematic reviews. It sets a 27-item checklist and flow diagrams showing how studies were found and excluded."
+   }
+  ],
+  "keyTakeaways": [
+   "The review is the method; pooling is one optional step.",
+   "Cochrane: a review need not contain a meta-analysis.",
+   "Pooling biased or unlike studies misleads precisely.",
+   "Check protocol, bias judgements and pooling rationale."
+  ],
+  "thumbnail": "/thumbnails/systematic-review-vs-meta-analysis.svg",
+  "thumbnailAlt": "Illustration of many study papers flowing into a review funnel and one pooled result diamond",
+  "sources": [
+   {
+    "label": "Systematic review vs meta-analysis, Cochrane-based guide (checked 1 Jan 2027)",
+    "url": "https://paperguide.ai/blog/systematic-review-vs-meta-analysis/"
+   },
+   {
+    "label": "Meta-analysis vs systematic review, definitions (checked 1 Jan 2027)",
+    "url": "https://templeprotocol.ai/meta-analysis-vs-systematic-review"
+   }
+  ],
+  "evidenceLabel": "Established",
+  "publishedAt": "2027-01-01"
+ }
+]
